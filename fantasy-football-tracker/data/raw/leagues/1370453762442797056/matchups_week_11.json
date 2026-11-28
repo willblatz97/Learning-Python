@@ -2,7 +2,7 @@
   {
     "custom_points": null,
     "matchup_id": 1,
-    "players": [],
+    "players": null,
     "players_points": {},
     "points": 0.0,
     "roster_id": 1,
@@ -32,7 +32,7 @@
   {
     "custom_points": null,
     "matchup_id": 2,
-    "players": [],
+    "players": null,
     "players_points": {},
     "points": 0.0,
     "roster_id": 2,
@@ -62,7 +62,7 @@
   {
     "custom_points": null,
     "matchup_id": 3,
-    "players": [],
+    "players": null,
     "players_points": {},
     "points": 0.0,
     "roster_id": 3,
@@ -154,7 +154,7 @@
   {
     "custom_points": null,
     "matchup_id": 5,
-    "players": [],
+    "players": null,
     "players_points": {},
     "points": 0.0,
     "roster_id": 5,
@@ -248,7 +248,7 @@
   {
     "custom_points": null,
     "matchup_id": 7,
-    "players": [],
+    "players": null,
     "players_points": {},
     "points": 0.0,
     "roster_id": 7,
@@ -282,7 +282,6 @@
       "12501",
       "12506",
       "12514",
-      "13286",
       "1466",
       "2216",
       "3294",
@@ -299,7 +298,6 @@
       "12501": 0.0,
       "12506": 0.0,
       "12514": 3.8,
-      "13286": 0.0,
       "1466": 28.4,
       "2216": 26.9,
       "3294": 47.7,
@@ -356,7 +354,8 @@
       "8408",
       "9493",
       "9500",
-      "9502"
+      "9502",
+      "9753"
     ],
     "players_points": {
       "11533": 11.0,
@@ -374,7 +373,8 @@
       "8408": 8.4,
       "9493": 0.0,
       "9500": 9.9,
-      "9502": 5.7
+      "9502": 5.7,
+      "9753": 0.0
     },
     "points": 153.16,
     "roster_id": 9,
@@ -404,7 +404,7 @@
   {
     "custom_points": null,
     "matchup_id": 10,
-    "players": [],
+    "players": null,
     "players_points": {},
     "points": 0.0,
     "roster_id": 10,
@@ -628,7 +628,7 @@
   {
     "custom_points": null,
     "matchup_id": 14,
-    "players": [],
+    "players": null,
     "players_points": {},
     "points": 0.0,
     "roster_id": 14,
@@ -658,7 +658,7 @@
   {
     "custom_points": null,
     "matchup_id": 15,
-    "players": [],
+    "players": null,
     "players_points": {},
     "points": 0.0,
     "roster_id": 15,
@@ -688,7 +688,7 @@
   {
     "custom_points": null,
     "matchup_id": 16,
-    "players": [],
+    "players": null,
     "players_points": {},
     "points": 0.0,
     "roster_id": 16,
@@ -784,7 +784,7 @@
   {
     "custom_points": null,
     "matchup_id": 18,
-    "players": [],
+    "players": null,
     "players_points": {},
     "points": 0.0,
     "roster_id": 18,

@@ -4,9 +4,9 @@
   "season": 2026,
   "team_context_rows": 32,
   "week": 12,
-  "weekly_ranking_rows": 566,
+  "weekly_ranking_rows": 936,
   "weekly_ranking_scrape_dates": [
-    "2026-11-24"
+    "2026-11-28"
   ],
   "weekly_rankings_current_season": true,
   "weekly_source": "DynastyProcess FantasyPros weekly consensus mirror"

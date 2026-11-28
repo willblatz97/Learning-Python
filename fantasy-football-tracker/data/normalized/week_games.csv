@@ -1,17 +1,17 @@
 game_id,season,week,gameday,weekday,gametime,home_team,away_team,spread_line,total_line,roof,surface,temp,wind,stadium,location
-2026_12_GB_LA,2026,12,2026-11-25,Wednesday,20:00,LAR,GB,2.5,43.5,dome,matrixturf,,,SoFi Stadium,Home
-2026_12_CHI_DET,2026,12,2026-11-26,Thursday,13:00,DET,CHI,-1.5,55.5,dome,fieldturf,,,Ford Field,Home
-2026_12_PHI_DAL,2026,12,2026-11-26,Thursday,16:30,DAL,PHI,8.5,48.5,,matrixturf,,,AT&T Stadium,Home
-2026_12_KC_BUF,2026,12,2026-11-26,Thursday,20:20,BUF,KC,3,47.5,outdoors,a_turf,,,Highmark Stadium,Home
-2026_12_DEN_PIT,2026,12,2026-11-27,Friday,15:00,PIT,DEN,-3,38.5,outdoors,grass,,,Acrisure Stadium,Home
-2026_12_NO_CIN,2026,12,2026-11-29,Sunday,13:00,CIN,NO,10,50.5,outdoors,fieldturf,,,Paycor Stadium,Home
-2026_12_BAL_HOU,2026,12,2026-11-29,Sunday,13:00,HOU,BAL,7,47.5,,astroturf,,,Reliant Stadium,Home
-2026_12_NYG_IND,2026,12,2026-11-29,Sunday,13:00,IND,NYG,-6.5,41.5,,fieldturf,,,Lucas Oil Stadium,Home
-2026_12_TEN_JAX,2026,12,2026-11-29,Sunday,13:00,JAX,TEN,14.5,48.5,outdoors,grass,,,EverBank Stadium,Home
-2026_12_NYJ_MIA,2026,12,2026-11-29,Sunday,13:00,MIA,NYJ,-3.5,40.5,outdoors,grass,,,Hard Rock Stadium,Home
+2026_12_GB_LA,2026,12,2026-11-25,Wednesday,20:00,LAR,GB,2.5,43.5,dome,,,,SoFi Stadium,Home
+2026_12_CHI_DET,2026,12,2026-11-26,Thursday,13:00,DET,CHI,-1.5,56.5,dome,,,,Ford Field,Home
+2026_12_PHI_DAL,2026,12,2026-11-26,Thursday,16:30,DAL,PHI,8.5,49.5,closed,,,,AT&T Stadium,Home
+2026_12_KC_BUF,2026,12,2026-11-26,Thursday,20:20,BUF,KC,3,46.5,outdoors,,,,Highmark Stadium,Home
+2026_12_DEN_PIT,2026,12,2026-11-27,Friday,15:00,PIT,DEN,-4.5,36.5,outdoors,,,,Acrisure Stadium,Home
+2026_12_NO_CIN,2026,12,2026-11-29,Sunday,13:00,CIN,NO,9.5,48.5,outdoors,fieldturf,,,Paycor Stadium,Home
+2026_12_BAL_HOU,2026,12,2026-11-29,Sunday,13:00,HOU,BAL,6.5,47.5,,astroturf,,,Reliant Stadium,Home
+2026_12_NYG_IND,2026,12,2026-11-29,Sunday,13:00,IND,NYG,-5.5,41.5,,fieldturf,,,Lucas Oil Stadium,Home
+2026_12_TEN_JAX,2026,12,2026-11-29,Sunday,13:00,JAX,TEN,14,48.5,outdoors,grass,,,EverBank Stadium,Home
+2026_12_NYJ_MIA,2026,12,2026-11-29,Sunday,13:00,MIA,NYJ,-5.5,39.5,outdoors,grass,,,Hard Rock Stadium,Home
 2026_12_ATL_MIN,2026,12,2026-11-29,Sunday,13:00,MIN,ATL,7,41.5,dome,sportturf,,,U.S. Bank Stadium,Home
-2026_12_NE_LAC,2026,12,2026-11-29,Sunday,16:05,LAC,NE,1.5,35.5,dome,matrixturf,,,SoFi Stadium,Home
-2026_12_WAS_ARI,2026,12,2026-11-29,Sunday,16:25,ARI,WAS,-7,41.5,,grass,,,State Farm Stadium,Home
-2026_12_SEA_SF,2026,12,2026-11-29,Sunday,16:25,SF,SEA,3.5,45.5,outdoors,grass,,,Levi's Stadium,Home
-2026_12_LV_CLE,2026,12,2026-11-29,Sunday,20:20,CLE,LV,4.5,40.5,outdoors,grass,,,Huntington Bank Field,Home
+2026_12_NE_LAC,2026,12,2026-11-29,Sunday,16:05,LAC,NE,-3,35.5,dome,matrixturf,,,SoFi Stadium,Home
+2026_12_WAS_ARI,2026,12,2026-11-29,Sunday,16:25,ARI,WAS,-6.5,41.5,,grass,,,State Farm Stadium,Home
+2026_12_SEA_SF,2026,12,2026-11-29,Sunday,16:25,SF,SEA,-1.5,42.5,outdoors,grass,,,Levi's Stadium,Home
+2026_12_LV_CLE,2026,12,2026-11-29,Sunday,20:20,CLE,LV,4.5,38.5,outdoors,grass,,,Huntington Bank Field,Home
 2026_12_CAR_TB,2026,12,2026-11-30,Monday,20:15,TB,CAR,3,43.5,outdoors,grass,,,Raymond James Stadium,Home

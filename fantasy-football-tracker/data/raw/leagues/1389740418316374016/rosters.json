@@ -42,7 +42,7 @@
       "ties": 0,
       "total_moves": 0,
       "waiver_budget_used": 0,
-      "waiver_position": 9,
+      "waiver_position": 7,
       "wins": 9
     },
     "starters": [
@@ -50,10 +50,10 @@
       "7588",
       "12495",
       "7525",
-      "11610",
+      "9488",
       "8131",
       "8148",
-      "12507",
+      "8112",
       "7839",
       "JAX"
     ],
@@ -70,21 +70,21 @@
     "owner_id": "996120449870385152",
     "player_map": null,
     "players": [
+      "10219",
       "10229",
       "11620",
       "12519",
       "12527",
-      "13274",
-      "13293",
+      "13301",
       "13345",
       "3451",
+      "4017",
       "5872",
       "7543",
       "7547",
       "8130",
       "8183",
-      "8408",
-      "KC"
+      "WAS"
     ],
     "reserve": null,
     "roster_id": 2,
@@ -99,11 +99,11 @@
       "ties": 0,
       "total_moves": 0,
       "waiver_budget_used": 0,
-      "waiver_position": 4,
+      "waiver_position": 10,
       "wins": 3
     },
     "starters": [
-      "8183",
+      "4017",
       "13345",
       "12527",
       "7547",
@@ -112,7 +112,7 @@
       "10229",
       "11620",
       "3451",
-      "KC"
+      "WAS"
     ],
     "taxi": null
   },
@@ -164,12 +164,12 @@
     },
     "starters": [
       "3163",
+      "9509",
       "11584",
-      "3198",
       "11632",
       "13281",
       "5012",
-      "13279",
+      "3198",
       "8146",
       "2020",
       "HOU"
@@ -192,18 +192,21 @@
       "12492",
       "12517",
       "12526",
+      "12540",
       "13337",
       "7021",
       "7564",
       "8134",
       "8138",
       "8151",
-      "9482",
+      "9480",
       "9500",
       "9758",
-      "CIN"
+      "TB"
     ],
-    "reserve": null,
+    "reserve": [
+      "8151"
+    ],
     "roster_id": 4,
     "settings": {
       "fpts": 1606,
@@ -216,7 +219,7 @@
       "ties": 0,
       "total_moves": 0,
       "waiver_budget_used": 0,
-      "waiver_position": 8,
+      "waiver_position": 6,
       "wins": 9
     },
     "starters": [
@@ -229,7 +232,7 @@
       "8138",
       "9500",
       "11533",
-      "CIN"
+      "TB"
     ],
     "taxi": null
   },
@@ -276,18 +279,18 @@
       "ties": 0,
       "total_moves": 0,
       "waiver_budget_used": 0,
-      "waiver_position": 10,
+      "waiver_position": 8,
       "wins": 3
     },
     "starters": [
       "1166",
       "9224",
-      "4035",
+      "8132",
       "2449",
       "13296",
       "7600",
       "8137",
-      "4037",
+      "7526",
       "11786",
       "DEN"
     ],
@@ -370,10 +373,10 @@
       "4866",
       "5844",
       "5850",
+      "5892",
       "5967",
       "7002",
       "7594",
-      "9493",
       "9756",
       "9997",
       "CHI"
@@ -393,7 +396,7 @@
       "ties": 0,
       "total_moves": 0,
       "waiver_budget_used": 0,
-      "waiver_position": 3,
+      "waiver_position": 9,
       "wins": 4
     },
     "starters": [
@@ -424,7 +427,6 @@
     "players": [
       "11539",
       "11560",
-      "11563",
       "12501",
       "12512",
       "12514",
@@ -436,11 +438,12 @@
       "6794",
       "8126",
       "8150",
+      "8408",
       "9484",
       "LAR"
     ],
     "reserve": [
-      "12534"
+      "13287"
     ],
     "roster_id": 8,
     "settings": {
@@ -454,7 +457,7 @@
       "ties": 0,
       "total_moves": 0,
       "waiver_budget_used": 0,
-      "waiver_position": 6,
+      "waiver_position": 4,
       "wins": 4
     },
     "starters": [
@@ -464,7 +467,7 @@
       "6786",
       "6794",
       "9484",
-      "12518",
+      "12514",
       "12501",
       "11539",
       "LAR"
@@ -514,7 +517,7 @@
       "ties": 0,
       "total_moves": 0,
       "waiver_budget_used": 0,
-      "waiver_position": 5,
+      "waiver_position": 3,
       "wins": 5
     },
     "starters": [
@@ -522,10 +525,10 @@
       "6813",
       "12490",
       "8144",
-      "5846",
+      "11635",
       "10859",
       "8155",
-      "11783",
+      "4199",
       "7042",
       "MIN"
     ],
@@ -571,7 +574,7 @@
       "ties": 0,
       "total_moves": 0,
       "waiver_budget_used": 0,
-      "waiver_position": 7,
+      "waiver_position": 5,
       "wins": 8
     },
     "starters": [

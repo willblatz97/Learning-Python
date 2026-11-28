@@ -71,7 +71,7 @@
     "user_id": "854202549119594496"
   },
   {
-    "avatar": "fce08e431ff4d785441b2f2772609044",
+    "avatar": "fa8389a539ce073662f9f59e7781b384",
     "display_name": "taybasco",
     "is_bot": false,
     "is_owner": null,
@@ -79,6 +79,7 @@
     "metadata": {
       "allow_pn": "on",
       "allow_sms": "on",
+      "archived": "off",
       "mention_pn": "on",
       "team_name": "League is rigged"
     },
