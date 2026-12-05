@@ -1,12 +1,12 @@
 {
-  "games_this_week": 16,
+  "games_this_week": 14,
   "schedule_source": "nflverse/nfldata games.csv",
   "season": 2026,
-  "team_context_rows": 32,
-  "week": 12,
-  "weekly_ranking_rows": 936,
+  "team_context_rows": 28,
+  "week": 13,
+  "weekly_ranking_rows": 767,
   "weekly_ranking_scrape_dates": [
-    "2026-11-28"
+    "2026-12-05"
   ],
   "weekly_rankings_current_season": true,
   "weekly_source": "DynastyProcess FantasyPros weekly consensus mirror"

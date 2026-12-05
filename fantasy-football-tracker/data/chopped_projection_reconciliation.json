@@ -98,15 +98,15 @@
       "nonreturn_chop_line": 0.0,
       "nonreturn_margin": 0.0,
       "nonreturn_projection": 0.0,
-      "nonreturn_rank": 8,
+      "nonreturn_rank": 7,
       "note": "Nonreturn projection uses the same league-scored weekly player projections and all non-return context, but removes the tracker return-role projection. Treat it as a conservative return-independent anchor, not a statistical floor. Return-adjusted projection adds the confidence-weighted return model.",
       "projected_return_points_added": 0.0,
       "return_adjusted_chop_line": 0.0,
       "return_adjusted_margin": 0.0,
       "return_adjusted_projection": 0.0,
-      "return_adjusted_rank": 8,
+      "return_adjusted_rank": 7,
       "team": "Third Reich & Long"
     }
   },
-  "week": 12
+  "week": 13
 }

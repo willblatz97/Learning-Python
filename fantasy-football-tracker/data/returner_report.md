@@ -10,33 +10,33 @@ Current KR/PR role + 2025 return baseline. Dual-role status uses Sleeper offensi
 - 12-Team 2-Keeper — League Is Rigged V2: KR 0.0 pts/yd; PR 0.0 pts/yd; return TD 6.0 pts
 
 ## Primary returners with offensive role
-- Chimere Dike (WR TEN) — KR+PR; offensive depth SWR 3; proj return yds 116.8/g; HIGH confidence; yours: 10-Team Redraft — Big Tiger Takeover
 - Ronnie Rivers (RB LAR) — KR; offensive depth RB 3; proj return yds 69.7/g; HIGH confidence
-- Isaiah Williams (WR NYJ) — KR+PR; offensive depth SWR 3; proj return yds 45.9/g; HIGH confidence
+- Keaton Mitchell (RB LAC) — KR; offensive depth RB 2; proj return yds 45.5/g; HIGH confidence
 - Rashid Shaheed (WR SEA) — KR+PR; offensive depth RWR 3; proj return yds 43.6/g; HIGH confidence
 - Ameer Abdullah (RB JAX) — KR+PR; offensive depth RB 2; proj return yds 43.3/g; HIGH confidence
-- Malik Washington (WR MIA) — KR+PR; offensive depth SWR 2; proj return yds 35.2/g; HIGH confidence; yours: 10-Team Dynasty — Dynasty V2
-- Sean Tucker (RB TB) — KR; offensive depth RB 3; proj return yds 35.1/g; HIGH confidence
-- Dohnte Meyers (WR CIN) — KR+PR; offensive depth SWR 3; proj return yds 29.0/g; MEDIUM confidence
-- Deebo Samuel Sr. (WR SF) — KR; offensive depth SWR 2; proj return yds 28.2/g; HIGH confidence
-- Trevor Etienne (RB CAR) — KR+PR; offensive depth RB 2; proj return yds 24.7/g; HIGH confidence
-- Emmett Johnson (RB KC) — KR+PR; offensive depth RB 1; proj return yds 22.0/g; MEDIUM confidence; yours: 10-Team Dynasty — Dynasty V2 | 10-Team Redraft — Big Tiger Takeover
+- Sean Tucker (RB TB) — KR; offensive depth RB 2; proj return yds 35.1/g; HIGH confidence
+- Trevor Etienne (RB CAR) — KR+PR; offensive depth RB 3; proj return yds 24.7/g; HIGH confidence
+- Xavier Smith (WR LAR) — KR+PR; offensive depth SWR 3; proj return yds 22.3/g; HIGH confidence
+- Emmett Johnson (RB KC) — KR+PR; offensive depth RB 2; proj return yds 22.0/g; MEDIUM confidence; yours: 10-Team Dynasty — Dynasty V2 | 10-Team Redraft — Big Tiger Takeover
 - Jaylen Wright (RB MIA) — KR; offensive depth RB 2; proj return yds 22.0/g; MEDIUM confidence
+- Raheim Sanders (RB CLE) — KR; offensive depth RB 3; proj return yds 22.0/g; MEDIUM confidence; yours: 12-Team Dynasty — One League to Rule Them All
 - Kalif Raymond (WR CHI) — KR+PR; offensive depth SWR 3; proj return yds 17.7/g; HIGH confidence
+- Kevin Coleman Jr. (WR MIA) — KR+PR; offensive depth SWR 3; proj return yds 9.8/g; MEDIUM confidence
+- Zachariah Branch (WR ATL) — KR+PR; offensive depth SWR 3; proj return yds 9.8/g; MEDIUM confidence
+- Isaiah Davis (RB NYJ) — KR+PR; offensive depth RB 3; proj return yds 7.1/g; HIGH confidence
 - KC Concepcion (WR CLE) — PR; offensive depth SWR 1; proj return yds 7.0/g; MEDIUM confidence
-- Tez Johnson (WR TB) — KR+PR; offensive depth SWR 3; proj return yds 7.0/g; MEDIUM confidence
+- Julius Chestnut (RB TEN) — KR; offensive depth RB 3; proj return yds 5.1/g; HIGH confidence
 - Khalil Herbert (RB ATL) — KR; offensive depth RB 2; proj return yds 4.4/g; HIGH confidence
-- Josh Downs (WR KC) — PR; offensive depth LWR 2; proj return yds 4.2/g; HIGH confidence; yours: 10-Team Redraft — Big Tiger Takeover | 12-Team Dynasty — One League to Rule Them All
+- Josh Downs (WR KC) — PR; offensive depth LWR 2; proj return yds 4.2/g; HIGH confidence; yours: 12-Team Dynasty — One League to Rule Them All
 
 ## Chopped / return-yard league value
 ### 18-Team Chopped — Surviving the Chamber
 - KaVontae Turpin — +12.46 return pts/g (KR+PR, HIGH) — FA
-- Chimere Dike — +11.68 return pts/g (KR+PR + OFF, HIGH) — OWNED
 - Myles Price — +11.1 return pts/g (KR+PR, HIGH) — FA
 - Luke McCaffrey — +8.54 return pts/g (KR+PR, HIGH) — FA
 - Greg Dortch — +8.3 return pts/g (KR+PR, HIGH) — FA
 - DeAndre Carter — +8.25 return pts/g (KR+PR, HIGH) — FA
-- Devin Duvernay — +7.65 return pts/g (KR+PR, HIGH) — FA
+- Ke'Shawn Williams — +7.59 return pts/g (KR+PR, HIGH) — FA
 - Marvin Mims Jr. — +7.4 return pts/g (KR+PR, HIGH) — FA
 - Skyy Moore — +7.05 return pts/g (KR+PR, HIGH) — FA
 - Ronnie Rivers — +6.97 return pts/g (KR + OFF, HIGH) — FA
@@ -44,9 +44,10 @@ Current KR/PR role + 2025 return baseline. Dual-role status uses Sleeper offensi
 - Nikko Remigio — +6.65 return pts/g (KR+PR, HIGH) — FA
 - Kene Nwangwu — +6.04 return pts/g (KR, HIGH) — FA
 - Dylan Laube — +5.03 return pts/g (KR+PR, HIGH) — FA
-- Isaiah Williams — +4.59 return pts/g (KR+PR + OFF, HIGH) — FA
-- Keaton Mitchell — +4.55 return pts/g (KR, HIGH) — FA
+- Keaton Mitchell — +4.55 return pts/g (KR + OFF, HIGH) — FA
 - Rashid Shaheed — +4.36 return pts/g (KR+PR + OFF, HIGH) — FA
 - Ameer Abdullah — +4.33 return pts/g (KR+PR + OFF, HIGH) — FA
 - Britain Covey — +4.15 return pts/g (KR+PR, HIGH) — FA
-- Malik Washington — +3.52 return pts/g (KR+PR + OFF, HIGH) — FA
+- Sean Tucker — +3.51 return pts/g (KR + OFF, HIGH) — FA
+- Anthony Gould — +3.25 return pts/g (KR+PR, HIGH) — FA
+- Barion Brown — +2.9 return pts/g (KR+PR, MEDIUM) — FA
