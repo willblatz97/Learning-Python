@@ -1,28 +1,26 @@
-# Saturday Lineup & Matchup Board — Week 13
+# Saturday Lineup & Matchup Board — Week 14
 
 ## 10-Team Redraft — Big Tiger Takeover
 Team: Third Reich & Long
-Opponent: Mac Daddys — lineup proxy 149.28 vs 168.89; margin -19.61
+Opponent: Purdy Cooked — lineup proxy 145.95 vs 165.90; margin -19.95
 
 ### Lineup actions
-No lineup changes clear the current action threshold.
+- CHANGE FLEX: Devin Singletary (3.29) -> Pat Bryant (10.35); delta 7.06; injury clear
 
 ### Your injury / practice watch
 No monitor-level starter flags.
 
 ### Opponent threats
-- Jahmyr Gibbs (RB DET) — 31.51 vs ATL
-- Joe Burrow (QB CIN) — 25.72 vs CLE
-- Christian Watson (WR GB) — 18.98 vs NO
+- Brock Purdy (QB SF) — 24.99 vs LAR
+- Amon-Ra St. Brown (WR DET) — 24.54 vs TEN
+- Trey McBride (TE ARI) — 21.37 vs TBD
 
 ### Opponent injury leverage
-- Joe Burrow — QUESTIONABLE; current lineup score 25.72
-- Christian Watson — QUESTIONABLE; current lineup score 18.98
-- Tee Higgins — QUESTIONABLE; current lineup score 14.31
+No opponent starter injury/practice flags currently detected.
 
 ## 18-Team Chopped — Surviving the Chamber
 Team: Third Reich & Long
-Projected rank 7/18 — lineup proxy 0.00; projected chop line 0.00; safety margin +0.00
+Projected rank 6/18 — lineup proxy 0.00; projected chop line 0.00; safety margin +0.00
 
 ### Lineup actions
 No lineup changes clear the current action threshold.
@@ -31,67 +29,67 @@ No lineup changes clear the current action threshold.
 No monitor-level starter flags.
 
 ### Chop-field injury leverage
-- Brock Purdy (QB SF) — QUESTIONABLE; could lower another roster's floor
-- Joe Burrow (QB CIN) — QUESTIONABLE; could lower another roster's floor
-- Josh Jacobs (RB GB) — QUESTIONABLE; could lower another roster's floor
-- Matthew Golden (WR GB) — QUESTIONABLE; could lower another roster's floor
-- Christian Watson (WR GB) — QUESTIONABLE; could lower another roster's floor
+- Jahmyr Gibbs (RB DET) — QUESTIONABLE; could lower another roster's floor
+- Caleb Williams (QB CHI) — QUESTIONABLE; could lower another roster's floor
+- CeeDee Lamb (WR DAL) — QUESTIONABLE; could lower another roster's floor
+- Matthew Stafford (QB LAR) — QUESTIONABLE; could lower another roster's floor
+- Ollie Gordon II (RB MIA) — QUESTIONABLE; could lower another roster's floor
 
 ## 12-Team Dynasty — One League to Rule Them All
 Team: Nazgûl Nation
-Opponent: Sauron’s Commisioner — lineup proxy 152.32 vs 115.79; margin +36.53
+Opponent: Spoonfed7 — lineup proxy 141.01 vs 142.13; margin -1.12
 
 ### Lineup actions
-- CHANGE WR: Tank Dell (6.28) -> Devaughn Vele (8.6); delta 2.32; injury QUESTIONABLE
+- CHANGE WR: Tank Dell (4.94) -> Devaughn Vele (8.46); delta 3.52; injury QUESTIONABLE
+- LEAN CHANGE TE: AJ Barner (8.9) -> Dalton Schultz (9.93); delta 1.03; injury clear
 
 ### Your injury / practice watch
-- Joe Burrow — QUESTIONABLE; best legal bench option: Geno Smith
+No monitor-level starter flags.
 
 ### Opponent threats
-- Jayden Daniels (QB WAS) — 21.56 vs TEN
-- Jonah Coleman (RB DEN) — 19.23 vs MIA
-- Carnell Tate (WR TEN) — 14.17 vs WAS
+- Caleb Williams (QB CHI) — 23.47 vs MIA
+- Amon-Ra St. Brown (WR DET) — 23.06 vs TEN
+- Trevor Lawrence (QB JAX) — 20.21 vs PIT
 
 ### Opponent injury leverage
-- Carnell Tate — QUESTIONABLE; current lineup score 14.17
-- Denzel Boston — QUESTIONABLE; current lineup score 9.20
+- Caleb Williams — QUESTIONABLE; current lineup score 23.47
 
 ## 10-Team Dynasty — Dynasty V2
 Team: Route 66ers
-Opponent: Jesus is God Amen! — lineup proxy 150.10 vs 164.47; margin -14.37
+Opponent: TheANT2 — lineup proxy 136.30 vs 111.76; margin +24.54
 
 ### Lineup actions
-- CHANGE WR: Luther Burden III (16.49) -> Zay Flowers (23.66); delta 7.17; injury clear
-- CHANGE FLEX: Tetairoa McMillan (16.72) -> Zay Flowers (23.66); delta 6.94; injury clear
-- CHANGE FLEX: Pat Bryant (7.28) -> Zay Flowers (23.66); delta 16.38; injury clear
-- LEAN CHANGE SUPER_FLEX: Jayden Daniels (22.38) -> Zay Flowers (23.66); delta 1.28; injury clear
+- CHANGE WR: Luther Burden III (14.26) -> Zay Flowers (20.35); delta 6.09; injury clear
+- CHANGE FLEX: Tetairoa McMillan (17.27) -> Zay Flowers (20.35); delta 3.08; injury clear
+- CHANGE FLEX: Chris Rodriguez Jr. (4.93) -> Zay Flowers (20.35); delta 15.42; injury clear
+- MUST CHANGE SUPER_FLEX: Jayden Daniels (4.17) -> Zay Flowers (20.35); delta 16.18; injury OUT
 
 ### Your injury / practice watch
 No monitor-level starter flags.
 
 ### Opponent threats
-- Bijan Robinson (RB ATL) — 23.54 vs DET
-- Bucky Irving (RB TB) — 23.31 vs LAC
-- C.J. Stroud (QB HOU) — 20.04 vs PIT
+- Fernando Mendoza (QB LV) — 22.41 vs LAC
+- James Cook III (RB BUF) — 18.99 vs GB
+- Jonah Coleman (RB DEN) — 16.47 vs NYJ
 
 ### Opponent injury leverage
-- Matthew Golden — QUESTIONABLE; current lineup score 18.66
-- Malik Nabers — QUESTIONABLE; current lineup score 17.74
+No opponent starter injury/practice flags currently detected.
 
 ## 12-Team 2-Keeper — League Is Rigged V2
 Team: Third Reich & Long
-Opponent: jblatz — lineup proxy 202.75 vs 176.86; margin +25.89
+Opponent: Brock Bottom — lineup proxy 165.38 vs 153.95; margin +11.43
 
 ### Lineup actions
-- CHANGE TE: Tucker Kraft (13.73) -> Michael Mayer (16.44); delta 2.71; injury clear
+- MUST CHANGE LB: Blake Cashman (0.0) -> Payton Wilson (16.89); delta 16.89; injury OUT
 
 ### Your injury / practice watch
-No monitor-level starter flags.
+- Drake London — QUESTIONABLE; best legal bench option: Keenan Allen
+- David Bailey — QUESTIONABLE; best legal bench option: none
 
 ### Opponent threats
-- Josh Allen (QB BUF) — 30.15 vs NE
-- Arvell Reese (LB NYG) — 18.69 vs SF
-- Christian Watson (WR GB) — 18.55 vs NO
+- Jared Goff (QB DET) — 29.54 vs TEN
+- Justin Jefferson (WR MIN) — 22.66 vs NE
+- Tetairoa McMillan (WR CAR) — 17.29 vs NO
 
 ### Opponent injury leverage
-- Christian Watson — QUESTIONABLE; current lineup score 18.55
+- Brock Bowers — OUT; current lineup score 3.62

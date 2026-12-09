@@ -1,6 +1,6 @@
 league_id,league,league_type,team,opponent_or_chop_rank,my_lineup_score,opponent_or_chop_line,projected_margin,recommended_changes,injury_monitors,score_mode,return_adjusted_projection,projected_return_points_added,nonreturn_projection,return_adjusted_chop_line,nonreturn_chop_line,return_adjusted_margin,nonreturn_margin,return_adjusted_rank,nonreturn_rank
-1389740418316374016,10-Team Redraft — Big Tiger Takeover,redraft,Third Reich & Long,Mac Daddys,149.28,168.89,-19.61,0,0,weekly consensus + return scoring,,,,,,,,,
-1370453762442797056,18-Team Chopped — Surviving the Chamber,chopped,Third Reich & Long,Projected rank 7/18,0.0,0.0,0.0,0,0,league-scored weekly projection + separate return reconciliation,0.0,0.0,0.0,0.0,0.0,0.0,0.0,7,7
-1370218620990263296,12-Team Dynasty — One League to Rule Them All,dynasty,Nazgûl Nation,Sauron’s Commisioner,152.32,115.79,36.53,1,1,weekly consensus + return scoring,,,,,,,,,
-1366076769534251008,10-Team Dynasty — Dynasty V2,dynasty,Route 66ers,Jesus is God Amen!,150.1,164.47,-14.37,4,0,weekly consensus + return scoring,,,,,,,,,
-1359546418284494848,12-Team 2-Keeper — League Is Rigged V2,keeper,Third Reich & Long,jblatz,202.75,176.86,25.89,1,0,weekly consensus + return scoring,,,,,,,,,
+1389740418316374016,10-Team Redraft — Big Tiger Takeover,redraft,Third Reich & Long,Purdy Cooked,145.95,165.9,-19.95,1,0,weekly consensus + return scoring,,,,,,,,,
+1370453762442797056,18-Team Chopped — Surviving the Chamber,chopped,Third Reich & Long,Projected rank 6/18,0.0,0.0,0.0,0,0,league-scored weekly projection + separate return reconciliation,0.0,0.0,0.0,0.0,0.0,0.0,0.0,6,6
+1370218620990263296,12-Team Dynasty — One League to Rule Them All,dynasty,Nazgûl Nation,Spoonfed7,141.01,142.13,-1.12,2,0,weekly consensus + return scoring,,,,,,,,,
+1366076769534251008,10-Team Dynasty — Dynasty V2,dynasty,Route 66ers,TheANT2,136.3,111.76,24.54,4,0,weekly consensus + return scoring,,,,,,,,,
+1359546418284494848,12-Team 2-Keeper — League Is Rigged V2,keeper,Third Reich & Long,Brock Bottom,165.38,153.95,11.43,1,2,weekly consensus + return scoring,,,,,,,,,

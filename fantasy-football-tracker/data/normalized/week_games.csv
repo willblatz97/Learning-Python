@@ -1,15 +1,16 @@
 game_id,season,week,gameday,weekday,gametime,home_team,away_team,spread_line,total_line,roof,surface,temp,wind,stadium,location
-2026_13_KC_LA,2026,13,2026-12-03,Thursday,20:15,LAR,KC,1.5,43.5,dome,,,,SoFi Stadium,Home
-2026_13_DET_ATL,2026,13,2026-12-06,Sunday,13:00,ATL,DET,-6.5,53.5,,fieldturf,,,Mercedes-Benz Stadium,Home
-2026_13_JAX_CHI,2026,13,2026-12-06,Sunday,13:00,CHI,JAX,3,43.5,outdoors,grass,,,Soldier Field,Home
-2026_13_CIN_CLE,2026,13,2026-12-06,Sunday,13:00,CLE,CIN,-7,40.5,outdoors,grass,,,Huntington Bank Field,Home
-2026_13_GB_NO,2026,13,2026-12-06,Sunday,13:00,NO,GB,-5.5,43.5,dome,sportturf,,,Caesars Superdome,Home
-2026_13_SF_NYG,2026,13,2026-12-06,Sunday,13:00,NYG,SF,-7,46.5,outdoors,fieldturf,,,MetLife Stadium,Home
-2026_13_LAC_TB,2026,13,2026-12-06,Sunday,13:00,TB,LAC,6,41.5,outdoors,grass,,,Raymond James Stadium,Home
-2026_13_WAS_TEN,2026,13,2026-12-06,Sunday,13:00,TEN,WAS,-3.5,42.5,outdoors,grass,,,Nissan Stadium,Home
-2026_13_PHI_ARI,2026,13,2026-12-06,Sunday,16:05,ARI,PHI,-3.5,37.5,,grass,,,State Farm Stadium,Home
-2026_13_MIA_DEN,2026,13,2026-12-06,Sunday,16:05,DEN,MIA,16.5,36.5,outdoors,grass,,,Empower Field at Mile High,Home
-2026_13_CAR_MIN,2026,13,2026-12-06,Sunday,16:25,MIN,CAR,7,44.5,dome,sportturf,,,U.S. Bank Stadium,Home
-2026_13_BUF_NE,2026,13,2026-12-06,Sunday,16:25,NE,BUF,-8.5,44.5,outdoors,fieldturf,,,Gillette Stadium,Home
-2026_13_HOU_PIT,2026,13,2026-12-06,Sunday,20:20,PIT,HOU,-1.5,36.5,outdoors,grass,,,Acrisure Stadium,Home
-2026_13_DAL_SEA,2026,13,2026-12-07,Monday,20:15,SEA,DAL,7,51.5,outdoors,fieldturf,,,Lumen Field,Home
+2026_14_MIN_NE,2026,14,2026-12-10,Thursday,20:15,NE,MIN,-4.5,39.5,outdoors,fieldturf,,,Gillette Stadium,Home
+2026_14_TB_BAL,2026,14,2026-12-13,Sunday,13:00,BAL,TB,2.5,43.5,outdoors,grass,,,M&T Bank Stadium,Home
+2026_14_NO_CAR,2026,14,2026-12-13,Sunday,13:00,CAR,NO,5.5,45.5,outdoors,grass,,,Bank of America Stadium,Home
+2026_14_KC_CIN,2026,14,2026-12-13,Sunday,13:00,CIN,KC,-2.5,47.5,outdoors,fieldturf,,,Paycor Stadium,Home
+2026_14_ATL_CLE,2026,14,2026-12-13,Sunday,13:00,CLE,ATL,3.5,36.5,outdoors,grass,,,Huntington Bank Field,Home
+2026_14_TEN_DET,2026,14,2026-12-13,Sunday,13:00,DET,TEN,7.5,54.5,dome,fieldturf,,,Ford Field,Home
+2026_14_CHI_MIA,2026,14,2026-12-13,Sunday,13:00,MIA,CHI,-16.5,43.5,outdoors,grass,,,Hard Rock Stadium,Home
+2026_14_DEN_NYJ,2026,14,2026-12-13,Sunday,13:00,NYJ,DEN,-3,42.5,outdoors,fieldturf,,,MetLife Stadium,Home
+2026_14_IND_PHI,2026,14,2026-12-13,Sunday,13:00,PHI,IND,2.5,41.5,outdoors,grass,,,Lincoln Financial Field,Home
+2026_14_HOU_WAS,2026,14,2026-12-13,Sunday,13:00,WAS,HOU,-3,44.5,outdoors,grass,,,Northwest Stadium,Home
+2026_14_LAC_LV,2026,14,2026-12-13,Sunday,16:05,LV,LAC,3,43.5,dome,grass,,,Allegiant Stadium,Home
+2026_14_NYG_SEA,2026,14,2026-12-13,Sunday,16:25,SEA,NYG,7,40.5,outdoors,fieldturf,,,Lumen Field,Home
+2026_14_LA_SF,2026,14,2026-12-13,Sunday,16:25,SF,LAR,5.5,46.5,outdoors,grass,,,Levi's Stadium,Home
+2026_14_BUF_GB,2026,14,2026-12-13,Sunday,20:20,GB,BUF,-2.5,49.5,outdoors,grass,,,Lambeau Field,Home
+2026_14_PIT_JAX,2026,14,2026-12-14,Monday,20:15,JAX,PIT,6.5,39.5,outdoors,grass,,,EverBank Stadium,Home

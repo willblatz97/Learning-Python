@@ -8,8 +8,8 @@
       "p_nick_12718": "27 3rd / 28 2nd",
       "p_nick_2505": "27 3rd / 28 2nd",
       "p_nick_96": "MID 27 3rd / 28 2nd",
-      "record": "LLLLLLLLWLWL",
-      "streak": "1L"
+      "record": "LLLLLLLLWLWLL",
+      "streak": "2L"
     },
     "owner_id": "978483609717858304",
     "player_map": null,
@@ -46,24 +46,22 @@
       "96",
       "11618",
       "13400",
-      "11571",
-      "8119"
+      "11571"
     ],
     "reserve": [
-      "11618",
       "11655",
       "13287",
       "13392"
     ],
     "roster_id": 1,
     "settings": {
-      "fpts": 1278,
-      "fpts_against": 1669,
-      "fpts_against_decimal": 60,
-      "fpts_decimal": 24,
-      "losses": 10,
-      "ppts": 1594,
-      "ppts_decimal": 8,
+      "fpts": 1371,
+      "fpts_against": 1793,
+      "fpts_against_decimal": 62,
+      "fpts_decimal": 64,
+      "losses": 11,
+      "ppts": 1693,
+      "ppts_decimal": 78,
       "ties": 0,
       "total_moves": 0,
       "waiver_budget_used": 25,
@@ -95,8 +93,8 @@
     "keepers": null,
     "league_id": "1370218620990263296",
     "metadata": {
-      "record": "WLLWWLWWLLLW",
-      "streak": "1W"
+      "record": "WLLWWLWWLLLWL",
+      "streak": "1L"
     },
     "owner_id": "1241276722213564416",
     "player_map": null,
@@ -138,13 +136,13 @@
     ],
     "roster_id": 2,
     "settings": {
-      "fpts": 1463,
-      "fpts_against": 1554,
-      "fpts_against_decimal": 70,
-      "fpts_decimal": 16,
-      "losses": 6,
-      "ppts": 1788,
-      "ppts_decimal": 28,
+      "fpts": 1604,
+      "fpts_against": 1727,
+      "fpts_against_decimal": 40,
+      "fpts_decimal": 86,
+      "losses": 7,
+      "ppts": 1943,
+      "ppts_decimal": 18,
       "ties": 0,
       "total_moves": 0,
       "waiver_budget_used": 0,
@@ -176,8 +174,8 @@
     "keepers": null,
     "league_id": "1370218620990263296",
     "metadata": {
-      "record": "LWWLWLWWWLLL",
-      "streak": "3L"
+      "record": "LWWLWLWWWLLLW",
+      "streak": "1W"
     },
     "owner_id": "779583277362245632",
     "player_map": null,
@@ -224,18 +222,18 @@
     ],
     "roster_id": 3,
     "settings": {
-      "fpts": 1778,
-      "fpts_against": 1706,
-      "fpts_against_decimal": 60,
-      "fpts_decimal": 34,
+      "fpts": 1902,
+      "fpts_against": 1800,
+      "fpts_against_decimal": 0,
+      "fpts_decimal": 36,
       "losses": 6,
-      "ppts": 2165,
-      "ppts_decimal": 78,
+      "ppts": 2313,
+      "ppts_decimal": 64,
       "ties": 0,
       "total_moves": 0,
       "waiver_budget_used": 0,
       "waiver_position": 2,
-      "wins": 6
+      "wins": 7
     },
     "starters": [
       "1166",
@@ -261,8 +259,8 @@
     "keepers": null,
     "league_id": "1370218620990263296",
     "metadata": {
-      "record": "LWWWLLWLLWLW",
-      "streak": "1W"
+      "record": "LWWWLLWLLWLWL",
+      "streak": "1L"
     },
     "owner_id": "458310882858889216",
     "player_map": null,
@@ -312,13 +310,13 @@
     ],
     "roster_id": 4,
     "settings": {
-      "fpts": 1541,
-      "fpts_against": 1643,
-      "fpts_against_decimal": 86,
-      "fpts_decimal": 76,
-      "losses": 6,
-      "ppts": 1846,
-      "ppts_decimal": 94,
+      "fpts": 1644,
+      "fpts_against": 1775,
+      "fpts_against_decimal": 72,
+      "fpts_decimal": 20,
+      "losses": 7,
+      "ppts": 1987,
+      "ppts_decimal": 56,
       "ties": 0,
       "total_moves": 0,
       "waiver_budget_used": 60,
@@ -327,14 +325,14 @@
     },
     "starters": [
       "4892",
-      "8150",
+      "11586",
       "12512",
       "11635",
       "9488",
       "12526",
-      "8127",
+      "12498",
       "11646",
-      "11586",
+      "12534",
       "4943"
     ],
     "taxi": [
@@ -350,8 +348,8 @@
     "keepers": null,
     "league_id": "1370218620990263296",
     "metadata": {
-      "record": "WWLWWWLLWWWW",
-      "streak": "4W"
+      "record": "WWLWWWLLWWWWW",
+      "streak": "5W"
     },
     "owner_id": "1369507540269809664",
     "player_map": null,
@@ -387,34 +385,35 @@
       "9758"
     ],
     "reserve": [
+      "12540",
       "7567",
       "7670",
       "9226"
     ],
     "roster_id": 5,
     "settings": {
-      "fpts": 1887,
-      "fpts_against": 1674,
-      "fpts_against_decimal": 26,
-      "fpts_decimal": 80,
+      "fpts": 2060,
+      "fpts_against": 1815,
+      "fpts_against_decimal": 96,
+      "fpts_decimal": 50,
       "losses": 3,
-      "ppts": 2073,
-      "ppts_decimal": 16,
+      "ppts": 2253,
+      "ppts_decimal": 6,
       "ties": 0,
       "total_moves": 0,
       "waiver_budget_used": 17,
       "waiver_position": 8,
-      "wins": 9
+      "wins": 10
     },
     "starters": [
       "4984",
       "7594",
       "7543",
-      "8137",
+      "5947",
       "7525",
       "8167",
       "8131",
-      "11577",
+      "11625",
       "9753",
       "9758"
     ],
@@ -428,8 +427,8 @@
     "keepers": null,
     "league_id": "1370218620990263296",
     "metadata": {
-      "record": "LLLWLWLLLWWW",
-      "streak": "3W"
+      "record": "LLLWLWLLLWWWL",
+      "streak": "1L"
     },
     "owner_id": "998103180779155456",
     "player_map": null,
@@ -464,7 +463,6 @@
       "7569",
       "13349",
       "6797",
-      "3286",
       "7812",
       "12529",
       "8134",
@@ -472,20 +470,19 @@
     ],
     "reserve": [
       "11564",
-      "12489",
       "12529",
       "13417",
       "8142"
     ],
     "roster_id": 6,
     "settings": {
-      "fpts": 1611,
-      "fpts_against": 1618,
-      "fpts_against_decimal": 92,
-      "fpts_decimal": 46,
-      "losses": 7,
-      "ppts": 1921,
-      "ppts_decimal": 70,
+      "fpts": 1720,
+      "fpts_against": 1756,
+      "fpts_against_decimal": 78,
+      "fpts_decimal": 66,
+      "losses": 8,
+      "ppts": 2048,
+      "ppts_decimal": 40,
       "ties": 0,
       "total_moves": 0,
       "waiver_budget_used": 31,
@@ -494,13 +491,13 @@
     },
     "starters": [
       "11559",
-      "4663",
+      "12489",
       "13337",
       "7569",
       "8148",
-      "13296",
-      "12506",
       "8134",
+      "12506",
+      "13296",
       "7553",
       "9228"
     ],
@@ -517,8 +514,8 @@
     "keepers": null,
     "league_id": "1370218620990263296",
     "metadata": {
-      "record": "WWWLLWWLLLLW",
-      "streak": "1W"
+      "record": "WWWLLWWLLLLWW",
+      "streak": "2W"
     },
     "owner_id": "1241249556683821056",
     "player_map": null,
@@ -560,27 +557,27 @@
     ],
     "roster_id": 7,
     "settings": {
-      "fpts": 1791,
-      "fpts_against": 1803,
-      "fpts_against_decimal": 14,
-      "fpts_decimal": 36,
+      "fpts": 1917,
+      "fpts_against": 1891,
+      "fpts_against_decimal": 16,
+      "fpts_decimal": 40,
       "losses": 6,
-      "ppts": 1917,
-      "ppts_decimal": 26,
+      "ppts": 2047,
+      "ppts_decimal": 10,
       "ties": 0,
       "total_moves": 0,
       "waiver_budget_used": 0,
       "waiver_position": 1,
-      "wins": 6
+      "wins": 7
     },
     "starters": [
       "3163",
-      "7021",
+      "6813",
       "4034",
+      "9997",
       "9756",
-      "13274",
       "11620",
-      "8130",
+      "5012",
       "8408",
       "12509",
       "11565"
@@ -598,8 +595,8 @@
     "keepers": null,
     "league_id": "1370218620990263296",
     "metadata": {
-      "record": "WWWWWWWWWLWL",
-      "streak": "1L"
+      "record": "WWWWWWWWWLWLW",
+      "streak": "1W"
     },
     "owner_id": "725564023889817600",
     "player_map": null,
@@ -641,26 +638,25 @@
     ],
     "reserve": [
       "5854",
-      "8121",
       "8154",
       "8161",
       "8698"
     ],
     "roster_id": 8,
     "settings": {
-      "fpts": 1894,
-      "fpts_against": 1447,
-      "fpts_against_decimal": 0,
-      "fpts_decimal": 74,
+      "fpts": 2032,
+      "fpts_against": 1556,
+      "fpts_against_decimal": 20,
+      "fpts_decimal": 60,
       "locked": 0,
       "losses": 2,
-      "ppts": 2235,
-      "ppts_decimal": 12,
+      "ppts": 2441,
+      "ppts_decimal": 64,
       "ties": 0,
       "total_moves": 0,
       "waiver_budget_used": 63,
       "waiver_position": 10,
-      "wins": 10
+      "wins": 11
     },
     "starters": [
       "11563",
@@ -687,8 +683,8 @@
     "keepers": null,
     "league_id": "1370218620990263296",
     "metadata": {
-      "record": "WLLLWWLWLWLW",
-      "streak": "1W"
+      "record": "WLLLWWLWLWLWL",
+      "streak": "1L"
     },
     "owner_id": "1225654710162182144",
     "player_map": null,
@@ -729,13 +725,13 @@
     ],
     "roster_id": 9,
     "settings": {
-      "fpts": 1447,
-      "fpts_against": 1563,
-      "fpts_against_decimal": 86,
-      "fpts_decimal": 90,
-      "losses": 6,
-      "ppts": 1729,
-      "ppts_decimal": 88,
+      "fpts": 1535,
+      "fpts_against": 1689,
+      "fpts_against_decimal": 90,
+      "fpts_decimal": 92,
+      "losses": 7,
+      "ppts": 1830,
+      "ppts_decimal": 4,
       "ties": 0,
       "total_moves": 0,
       "waiver_budget_used": 23,
@@ -749,9 +745,9 @@
       "5846",
       "7547",
       "11631",
-      "12502",
+      "12518",
       "12533",
-      "9511",
+      "12483",
       "7523"
     ],
     "taxi": [
@@ -766,8 +762,8 @@
     "keepers": null,
     "league_id": "1370218620990263296",
     "metadata": {
-      "record": "LLWLLWWLWWWL",
-      "streak": "1L"
+      "record": "LLWLLWWLWWWLL",
+      "streak": "2L"
     },
     "owner_id": "1087855749369339904",
     "player_map": null,
@@ -809,13 +805,13 @@
     ],
     "roster_id": 10,
     "settings": {
-      "fpts": 1632,
-      "fpts_against": 1675,
-      "fpts_against_decimal": 76,
-      "fpts_decimal": 70,
-      "losses": 6,
-      "ppts": 1917,
-      "ppts_decimal": 99,
+      "fpts": 1758,
+      "fpts_against": 1807,
+      "fpts_against_decimal": 98,
+      "fpts_decimal": 46,
+      "losses": 7,
+      "ppts": 2076,
+      "ppts_decimal": 92,
       "ties": 0,
       "total_moves": 0,
       "waiver_budget_used": 100,
@@ -825,12 +821,12 @@
     "starters": [
       "8183",
       "12495",
-      "12481",
+      "12527",
       "8112",
+      "8146",
       "13298",
-      "2449",
       "8210",
-      "13294",
+      "2449",
       "10236",
       "421"
     ],
@@ -846,8 +842,8 @@
     "keepers": null,
     "league_id": "1370218620990263296",
     "metadata": {
-      "record": "WLLLWLLWLLLL",
-      "streak": "4L"
+      "record": "WLLLWLLWLLLLW",
+      "streak": "1W"
     },
     "owner_id": "214141231750443008",
     "player_map": null,
@@ -888,7 +884,6 @@
       "5995"
     ],
     "reserve": [
-      "11583",
       "12487",
       "12536",
       "5927",
@@ -896,18 +891,18 @@
     ],
     "roster_id": 11,
     "settings": {
-      "fpts": 1572,
-      "fpts_against": 1717,
-      "fpts_against_decimal": 78,
-      "fpts_decimal": 60,
+      "fpts": 1704,
+      "fpts_against": 1820,
+      "fpts_against_decimal": 22,
+      "fpts_decimal": 46,
       "losses": 9,
-      "ppts": 1829,
-      "ppts_decimal": 46,
+      "ppts": 1969,
+      "ppts_decimal": 2,
       "ties": 0,
       "total_moves": 0,
       "waiver_budget_used": 67,
       "waiver_position": 6,
-      "wins": 3
+      "wins": 4
     },
     "starters": [
       "6804",
@@ -934,8 +929,8 @@
     "keepers": null,
     "league_id": "1370218620990263296",
     "metadata": {
-      "record": "LWWWLLLWWWWL",
-      "streak": "1L"
+      "record": "LWWWLLLWWWWLW",
+      "streak": "1W"
     },
     "owner_id": "895461742359175168",
     "player_map": null,
@@ -976,36 +971,37 @@
     ],
     "reserve": [
       "12484",
+      "5872",
       "8188",
-      "8207",
-      "9225"
+      "9225",
+      "9480"
     ],
     "roster_id": 12,
     "settings": {
-      "fpts": 1986,
-      "fpts_against": 1811,
-      "fpts_against_decimal": 40,
-      "fpts_decimal": 82,
+      "fpts": 2119,
+      "fpts_against": 1937,
+      "fpts_against_decimal": 16,
+      "fpts_decimal": 4,
       "losses": 5,
-      "ppts": 2262,
-      "ppts_decimal": 12,
+      "ppts": 2408,
+      "ppts_decimal": 92,
       "ties": 0,
       "total_moves": 0,
       "waiver_budget_used": 39,
       "waiver_position": 7,
-      "wins": 7
+      "wins": 8
     },
     "starters": [
       "4046",
       "9221",
       "4866",
-      "6786",
-      "5872",
+      "8135",
+      "6801",
       "7526",
       "1466",
-      "9480",
-      "6801",
-      "3294"
+      "10218",
+      "5892",
+      "7002"
     ],
     "taxi": [
       "11596",

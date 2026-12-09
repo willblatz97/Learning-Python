@@ -1,25 +1,7 @@
 {
-  "current_week": 13,
+  "current_week": 14,
   "leagues": 5,
   "market_signal_players": [
-    {
-      "free_agent_leagues": 1,
-      "full_name": "A.J. Brown",
-      "my_leagues": 0,
-      "nfl_team": "NE",
-      "player_id": "5859",
-      "position": "WR",
-      "rostered_leagues": 4
-    },
-    {
-      "free_agent_leagues": 1,
-      "full_name": "AJ Barner",
-      "my_leagues": 1,
-      "nfl_team": "SEA",
-      "player_id": "11603",
-      "position": "TE",
-      "rostered_leagues": 4
-    },
     {
       "free_agent_leagues": 1,
       "full_name": "Aaron Jones Sr.",
@@ -85,6 +67,15 @@
     },
     {
       "free_agent_leagues": 1,
+      "full_name": "Dak Prescott",
+      "my_leagues": 1,
+      "nfl_team": "DAL",
+      "player_id": "3294",
+      "position": "QB",
+      "rostered_leagues": 4
+    },
+    {
+      "free_agent_leagues": 1,
       "full_name": "Dalton Kincaid",
       "my_leagues": 0,
       "nfl_team": "BUF",
@@ -121,11 +112,11 @@
     },
     {
       "free_agent_leagues": 1,
-      "full_name": "Devin Singletary",
+      "full_name": "Drake London",
       "my_leagues": 1,
-      "nfl_team": "NYG",
-      "player_id": "6130",
-      "position": "RB",
+      "nfl_team": "ATL",
+      "player_id": "8112",
+      "position": "WR",
       "rostered_leagues": 4
     },
     {
@@ -135,6 +126,24 @@
       "nfl_team": "NE",
       "player_id": "11564",
       "position": "QB",
+      "rostered_leagues": 4
+    },
+    {
+      "free_agent_leagues": 1,
+      "full_name": "Emeka Egbuka",
+      "my_leagues": 1,
+      "nfl_team": "TB",
+      "player_id": "12514",
+      "position": "WR",
+      "rostered_leagues": 4
+    },
+    {
+      "free_agent_leagues": 1,
+      "full_name": "Harold Fannin Jr.",
+      "my_leagues": 0,
+      "nfl_team": "CLE",
+      "player_id": "12506",
+      "position": "TE",
       "rostered_leagues": 4
     },
     {
@@ -175,6 +184,15 @@
     },
     {
       "free_agent_leagues": 1,
+      "full_name": "Javonte Williams",
+      "my_leagues": 0,
+      "nfl_team": "DAL",
+      "player_id": "7588",
+      "position": "RB",
+      "rostered_leagues": 4
+    },
+    {
+      "free_agent_leagues": 1,
       "full_name": "Jaylen Waddle",
       "my_leagues": 0,
       "nfl_team": "DEN",
@@ -188,6 +206,24 @@
       "my_leagues": 1,
       "nfl_team": "ARI",
       "player_id": "13287",
+      "position": "RB",
+      "rostered_leagues": 4
+    },
+    {
+      "free_agent_leagues": 1,
+      "full_name": "Joe Burrow",
+      "my_leagues": 1,
+      "nfl_team": "CIN",
+      "player_id": "6770",
+      "position": "QB",
+      "rostered_leagues": 4
+    },
+    {
+      "free_agent_leagues": 1,
+      "full_name": "Jonathan Taylor",
+      "my_leagues": 0,
+      "nfl_team": "IND",
+      "player_id": "6813",
       "position": "RB",
       "rostered_leagues": 4
     },
@@ -238,6 +274,15 @@
     },
     {
       "free_agent_leagues": 1,
+      "full_name": "Kyren Williams",
+      "my_leagues": 0,
+      "nfl_team": "LAR",
+      "player_id": "8150",
+      "position": "RB",
+      "rostered_leagues": 4
+    },
+    {
+      "free_agent_leagues": 1,
       "full_name": "Ladd McConkey",
       "my_leagues": 0,
       "nfl_team": "LAC",
@@ -256,6 +301,15 @@
     },
     {
       "free_agent_leagues": 1,
+      "full_name": "Matthew Golden",
+      "my_leagues": 0,
+      "nfl_team": "GB",
+      "player_id": "12501",
+      "position": "WR",
+      "rostered_leagues": 4
+    },
+    {
+      "free_agent_leagues": 1,
       "full_name": "Michael Wilson",
       "my_leagues": 0,
       "nfl_team": "ARI",
@@ -265,11 +319,20 @@
     },
     {
       "free_agent_leagues": 1,
-      "full_name": "Mike Gesicki",
+      "full_name": "Mike Evans",
       "my_leagues": 0,
-      "nfl_team": "CIN",
-      "player_id": "4993",
-      "position": "TE",
+      "nfl_team": "SF",
+      "player_id": "2216",
+      "position": "WR",
+      "rostered_leagues": 4
+    },
+    {
+      "free_agent_leagues": 1,
+      "full_name": "Nico Collins",
+      "my_leagues": 0,
+      "nfl_team": "HOU",
+      "player_id": "7569",
+      "position": "WR",
       "rostered_leagues": 4
     },
     {
@@ -337,20 +400,29 @@
     },
     {
       "free_agent_leagues": 1,
-      "full_name": "Romeo Doubs",
-      "my_leagues": 0,
-      "nfl_team": "NE",
-      "player_id": "8121",
-      "position": "WR",
-      "rostered_leagues": 4
-    },
-    {
-      "free_agent_leagues": 1,
       "full_name": "Ryan Flournoy",
       "my_leagues": 0,
       "nfl_team": "DAL",
       "player_id": "11783",
       "position": "WR",
+      "rostered_leagues": 4
+    },
+    {
+      "free_agent_leagues": 1,
+      "full_name": "Samaje Perine",
+      "my_leagues": 1,
+      "nfl_team": "CIN",
+      "player_id": "4147",
+      "position": "RB",
+      "rostered_leagues": 4
+    },
+    {
+      "free_agent_leagues": 1,
+      "full_name": "Saquon Barkley",
+      "my_leagues": 0,
+      "nfl_team": "PHI",
+      "player_id": "4866",
+      "position": "RB",
       "rostered_leagues": 4
     },
     {
@@ -373,105 +445,33 @@
     },
     {
       "free_agent_leagues": 1,
-      "full_name": "Tucker Kraft",
-      "my_leagues": 1,
-      "nfl_team": "GB",
-      "player_id": "9484",
+      "full_name": "Travis Kelce",
+      "my_leagues": 0,
+      "nfl_team": "KC",
+      "player_id": "1466",
       "position": "TE",
       "rostered_leagues": 4
-    },
-    {
-      "free_agent_leagues": 1,
-      "full_name": "Tyler Allgeier",
-      "my_leagues": 0,
-      "nfl_team": "ARI",
-      "player_id": "8132",
-      "position": "RB",
-      "rostered_leagues": 4
-    },
-    {
-      "free_agent_leagues": 1,
-      "full_name": "Tyler Shough",
-      "my_leagues": 0,
-      "nfl_team": "NO",
-      "player_id": "12545",
-      "position": "QB",
-      "rostered_leagues": 4
-    },
-    {
-      "free_agent_leagues": 1,
-      "full_name": "Tyler Warren",
-      "my_leagues": 0,
-      "nfl_team": "IND",
-      "player_id": "12518",
-      "position": "TE",
-      "rostered_leagues": 4
-    },
-    {
-      "free_agent_leagues": 2,
-      "full_name": "Alec Pierce",
-      "my_leagues": 0,
-      "nfl_team": "IND",
-      "player_id": "8142",
-      "position": "WR",
-      "rostered_leagues": 3
-    },
-    {
-      "free_agent_leagues": 2,
-      "full_name": "Alvin Kamara",
-      "my_leagues": 1,
-      "nfl_team": "NO",
-      "player_id": "4035",
-      "position": "RB",
-      "rostered_leagues": 3
-    },
-    {
-      "free_agent_leagues": 2,
-      "full_name": "Braelon Allen",
-      "my_leagues": 0,
-      "nfl_team": "NYJ",
-      "player_id": "11576",
-      "position": "RB",
-      "rostered_leagues": 3
-    },
-    {
-      "free_agent_leagues": 2,
-      "full_name": "Brandon Aiyuk",
-      "my_leagues": 0,
-      "nfl_team": "WAS",
-      "player_id": "6803",
-      "position": "WR",
-      "rostered_leagues": 3
-    },
-    {
-      "free_agent_leagues": 2,
-      "full_name": "Brian Thomas Jr.",
-      "my_leagues": 0,
-      "nfl_team": "JAX",
-      "player_id": "11631",
-      "position": "WR",
-      "rostered_leagues": 3
     }
   ],
   "opponent_roster_ids": {
     "1359546418284494848": [
-      "4"
+      "10"
     ],
     "1366076769534251008": [
-      "3"
+      "9"
     ],
     "1370218620990263296": [
-      "1"
+      "9"
     ],
     "1370453762442797056": [],
     "1389740418316374016": [
-      "10"
+      "2"
     ]
   },
-  "players_faced_in_multiple_leagues": 2,
-  "players_owned_in_multiple_leagues": 13,
+  "players_faced_in_multiple_leagues": 9,
+  "players_owned_in_multiple_leagues": 14,
   "players_started_in_multiple_leagues": 6,
-  "snapshot_utc": "2026-12-05T21:03:23+00:00",
+  "snapshot_utc": "2026-12-09T06:28:55+00:00",
   "top_nfl_team_exposure": [
     {
       "nfl_team": "TB",
@@ -538,12 +538,12 @@
       "unique_players_owned": 3
     },
     {
-      "nfl_team": "DEN",
-      "players_owned": "Courtland Sutton | Jonah Coleman | Pat Bryant",
-      "players_started": "Jonah Coleman | Pat Bryant",
+      "nfl_team": "JAX",
+      "players_owned": "Chris Rodriguez Jr. | Jakobi Meyers | LeQuint Allen Jr. | Parker Washington",
+      "players_started": "Chris Rodriguez Jr. | Jakobi Meyers",
       "roster_slots_across_leagues": 4,
       "starting_slots_across_leagues": 2,
-      "unique_players_owned": 3
+      "unique_players_owned": 4
     },
     {
       "nfl_team": "KC",
@@ -554,18 +554,18 @@
       "unique_players_owned": 4
     },
     {
-      "nfl_team": "JAX",
-      "players_owned": "Chris Rodriguez Jr. | Jakobi Meyers | LeQuint Allen Jr. | Parker Washington",
-      "players_started": "Jakobi Meyers",
+      "nfl_team": "DEN",
+      "players_owned": "Courtland Sutton | Jonah Coleman | Pat Bryant",
+      "players_started": "Jonah Coleman",
       "roster_slots_across_leagues": 4,
       "starting_slots_across_leagues": 1,
-      "unique_players_owned": 4
+      "unique_players_owned": 3
     },
     {
-      "nfl_team": "MIN",
-      "players_owned": "Blake Cashman | Carson Wentz | Kirk Cousins",
-      "players_started": "Kirk Cousins",
-      "roster_slots_across_leagues": 3,
+      "nfl_team": "NYG",
+      "players_owned": "Cam Skattebo | Devin Singletary | Jameis Winston",
+      "players_started": "Devin Singletary",
+      "roster_slots_across_leagues": 4,
       "starting_slots_across_leagues": 1,
       "unique_players_owned": 3
     }
@@ -627,21 +627,21 @@
     },
     {
       "exposure_pct": 40.0,
+      "full_name": "Devin Singletary",
+      "leagues_owned": 2,
+      "leagues_started": 1,
+      "nfl_team": "NYG",
+      "player_id": "6130",
+      "position": "RB"
+    },
+    {
+      "exposure_pct": 40.0,
       "full_name": "Dalton Schultz",
       "leagues_owned": 2,
       "leagues_started": 1,
       "nfl_team": "HOU",
       "player_id": "5001",
       "position": "TE"
-    },
-    {
-      "exposure_pct": 40.0,
-      "full_name": "Pat Bryant",
-      "leagues_owned": 2,
-      "leagues_started": 1,
-      "nfl_team": "DEN",
-      "player_id": "12492",
-      "position": "WR"
     },
     {
       "exposure_pct": 40.0,
@@ -686,6 +686,15 @@
       "leagues_started": 0,
       "nfl_team": "NYJ",
       "player_id": "13276",
+      "position": "WR"
+    },
+    {
+      "exposure_pct": 40.0,
+      "full_name": "Pat Bryant",
+      "leagues_owned": 2,
+      "leagues_started": 0,
+      "nfl_team": "DEN",
+      "player_id": "12492",
       "position": "WR"
     },
     {
@@ -741,15 +750,6 @@
       "nfl_team": "PIT",
       "player_id": "11727",
       "position": "LB"
-    },
-    {
-      "exposure_pct": 20.0,
-      "full_name": "C.J. Stroud",
-      "leagues_owned": 1,
-      "leagues_started": 1,
-      "nfl_team": "HOU",
-      "player_id": "9758",
-      "position": "QB"
     }
   ],
   "unique_players_owned": 88

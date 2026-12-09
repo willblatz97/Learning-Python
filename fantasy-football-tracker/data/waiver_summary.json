@@ -56,11 +56,22 @@
           "consensus_ecr": "",
           "faab_high": "20",
           "faab_low": "12",
+          "nfl_team": "WAS",
+          "player": "Jeremy Reaves",
+          "position": "DB",
+          "priority": "MUST ADD",
+          "reasons": "current-season IDP value proxy 17.0 pts/g; keeper value ignored",
+          "waiver_score": "95"
+        },
+        {
+          "consensus_ecr": "",
+          "faab_high": "20",
+          "faab_low": "12",
           "nfl_team": "TEN",
           "player": "Anthony Hill Jr.",
           "position": "LB",
           "priority": "MUST ADD",
-          "reasons": "current-season IDP value proxy 16.8 pts/g; keeper value ignored",
+          "reasons": "current-season IDP value proxy 17.0 pts/g; keeper value ignored",
           "waiver_score": "95"
         },
         {
@@ -78,67 +89,56 @@
           "consensus_ecr": "",
           "faab_high": "20",
           "faab_low": "12",
-          "nfl_team": "PHI",
-          "player": "Jeremiah Trotter Jr.",
+          "nfl_team": "SF",
+          "player": "Dre Greenlaw",
           "position": "LB",
           "priority": "MUST ADD",
-          "reasons": "current-season IDP value proxy 18.2 pts/g; keeper value ignored",
+          "reasons": "current-season IDP value proxy 17.0 pts/g; keeper value ignored",
           "waiver_score": "95"
         },
         {
           "consensus_ecr": "",
           "faab_high": "20",
           "faab_low": "12",
-          "nfl_team": "PIT",
-          "player": "Patrick Queen",
+          "nfl_team": "ARI",
+          "player": "Mack Wilson Sr.",
           "position": "LB",
           "priority": "MUST ADD",
-          "reasons": "current-season IDP value proxy 17.4 pts/g; keeper value ignored",
+          "reasons": "current-season IDP value proxy 17.1 pts/g; keeper value ignored",
           "waiver_score": "95"
         },
         {
           "consensus_ecr": "",
           "faab_high": "20",
           "faab_low": "12",
-          "nfl_team": "NO",
-          "player": "Kaden Elliss",
+          "nfl_team": "CLE",
+          "player": "Quincy Williams",
           "position": "LB",
           "priority": "MUST ADD",
-          "reasons": "current-season IDP value proxy 16.2 pts/g; keeper value ignored",
-          "waiver_score": "94.8"
+          "reasons": "current-season IDP value proxy 17.0 pts/g; keeper value ignored",
+          "waiver_score": "95"
         },
         {
           "consensus_ecr": "",
           "faab_high": "20",
           "faab_low": "12",
-          "nfl_team": "ATL",
-          "player": "Kendal Daniels",
+          "nfl_team": "GB",
+          "player": "Ty'Ron Hopper",
           "position": "LB",
           "priority": "MUST ADD",
-          "reasons": "current-season IDP value proxy 15.8 pts/g; keeper value ignored",
-          "waiver_score": "93.3"
+          "reasons": "current-season IDP value proxy 17.6 pts/g; keeper value ignored",
+          "waiver_score": "95"
         },
         {
           "consensus_ecr": "",
           "faab_high": "20",
           "faab_low": "12",
-          "nfl_team": "MIA",
-          "player": "Jordyn Brooks",
+          "nfl_team": "CAR",
+          "player": "Tyrel Dodson",
           "position": "LB",
-          "priority": "MUST ADD",
-          "reasons": "current-season IDP value proxy 15.8 pts/g; keeper value ignored",
-          "waiver_score": "93.2"
-        },
-        {
-          "consensus_ecr": "",
-          "faab_high": "20",
-          "faab_low": "12",
-          "nfl_team": "NYG",
-          "player": "Jev\u00f3n Holland",
-          "position": "DB",
           "priority": "MUST ADD",
           "reasons": "current-season IDP value proxy 15.7 pts/g; keeper value ignored",
-          "waiver_score": "92.9"
+          "waiver_score": "92.7"
         }
       ],
       "type": "keeper"
@@ -173,22 +173,22 @@
           "reasons": "surplus QB depth"
         },
         {
-          "consensus_ecr": "179.6",
-          "cut_score": "13.8",
-          "cut_tier": "HOLD",
-          "nfl_team": "MIA",
-          "player": "Malik Washington",
-          "position": "WR",
-          "reasons": "consensus ECR 179.6 protected | buried on depth chart | strong cross-league market demand | surplus WR depth | young dynasty asset protected | inactive"
-        },
-        {
           "consensus_ecr": "162.4",
-          "cut_score": "13.1",
+          "cut_score": "9.9",
           "cut_tier": "HOLD",
           "nfl_team": "CLE",
           "player": "Deshaun Watson",
           "position": "QB",
           "reasons": "consensus ECR 162.4 protected | surplus QB depth | inactive"
+        },
+        {
+          "consensus_ecr": "179.6",
+          "cut_score": "8.6",
+          "cut_tier": "HOLD",
+          "nfl_team": "MIA",
+          "player": "Malik Washington",
+          "position": "WR",
+          "reasons": "consensus ECR 179.6 protected | buried on depth chart | strong cross-league market demand | surplus WR depth | young dynasty asset protected | inactive"
         }
       ],
       "faab_remaining": 95,
@@ -196,26 +196,26 @@
       "recommended_cuts": [],
       "top_adds": [
         {
-          "consensus_ecr": "282.2",
+          "consensus_ecr": "333.0",
           "faab_high": "1",
           "faab_low": "0",
-          "nfl_team": "NYG",
-          "player": "Devin Singletary",
-          "position": "RB",
-          "priority": "WATCH",
-          "reasons": "consensus ECR 282.2 | rostered in most comparable leagues | depth-chart starter | 2 recent cross-league add(s) | 2026 usage FALLING \u2014 snaps L3 23.3%, opps 4.0/g",
-          "waiver_score": "37.8"
-        },
-        {
-          "consensus_ecr": "275.5",
-          "faab_high": "1",
-          "faab_low": "0",
-          "nfl_team": "JAX",
-          "player": "Nate Boerkircher",
+          "nfl_team": "DAL",
+          "player": "Brevyn Spann-Ford",
           "position": "TE",
           "priority": "WATCH",
-          "reasons": "consensus ECR 275.5 | depth-chart starter | young dynasty stash value",
-          "waiver_score": "30.6"
+          "reasons": "consensus ECR 333 | depth-chart starter | young dynasty stash value | 2026 usage RISING \u2014 snaps L3 73.0%, opps 2.0/g",
+          "waiver_score": "31.1"
+        },
+        {
+          "consensus_ecr": "268.38",
+          "faab_high": "1",
+          "faab_low": "0",
+          "nfl_team": "TB",
+          "player": "Sean Tucker",
+          "position": "RB",
+          "priority": "WATCH",
+          "reasons": "consensus ECR 268.38 | primary backup | 1 recent cross-league add(s) | 2026 usage STABLE \u2014 snaps L3 3.7%, opps 0.33/g",
+          "waiver_score": "24.3"
         },
         {
           "consensus_ecr": "",
@@ -225,8 +225,8 @@
           "player": "Spencer Rattler",
           "position": "QB",
           "priority": "WATCH",
-          "reasons": "depth-chart starter | 1 recent cross-league add(s) | young dynasty stash value | 2026 usage STABLE \u2014 snaps L3 6.5%, opps 0.0/g",
-          "waiver_score": "20.4"
+          "reasons": "depth-chart starter | young dynasty stash value",
+          "waiver_score": "21.6"
         }
       ],
       "type": "dynasty"
@@ -279,28 +279,51 @@
           "reasons": "consensus ECR 277.57 protected | buried on depth chart | strong cross-league market demand | surplus RB depth | inactive"
         }
       ],
-      "faab_remaining": 0,
+      "faab_remaining": 100,
       "league": "12-Team Dynasty \u2014 One League to Rule Them All",
       "recommended_cuts": [],
-      "top_adds": [],
+      "top_adds": [
+        {
+          "consensus_ecr": "487.0",
+          "faab_high": "1",
+          "faab_low": "0",
+          "nfl_team": "ARI",
+          "player": "Harrison Wallace III",
+          "position": "WR",
+          "priority": "WATCH",
+          "reasons": "consensus ECR 487 | primary backup | 1 recent cross-league add(s) | young dynasty stash value | 2026 usage RISING \u2014 snaps L3 56.7%, opps 7.33/g",
+          "waiver_score": "29.9"
+        },
+        {
+          "consensus_ecr": "",
+          "faab_high": "1",
+          "faab_low": "0",
+          "nfl_team": "ARI",
+          "player": "Kedon Slovis",
+          "position": "QB",
+          "priority": "WATCH",
+          "reasons": "depth-chart starter | young dynasty stash value",
+          "waiver_score": "18.9"
+        }
+      ],
       "type": "dynasty"
     },
     "1370453762442797056": {
       "cut_watchlist": [],
-      "faab_remaining": 778,
+      "faab_remaining": 1000,
       "league": "18-Team Chopped \u2014 Surviving the Chamber",
       "recommended_cuts": [],
       "top_adds": [
         {
-          "consensus_ecr": "56.2",
-          "faab_high": "351",
-          "faab_low": "218",
-          "nfl_team": "CLE",
-          "player": "KC Concepcion Jr.",
+          "consensus_ecr": "14.2",
+          "faab_high": "450",
+          "faab_low": "280",
+          "nfl_team": "GB",
+          "player": "Matthew Golden",
           "position": "WR",
           "priority": "MUST ADD",
-          "reasons": "consensus ECR 56.2 | rostered in most comparable leagues | depth-chart starter | thin WR depth on your roster | 2026 usage RISING \u2014 snaps L3 85.3%, opps 7.33/g | return role PR +0.56 pts/g | offense+return dual role",
-          "waiver_score": "89.9"
+          "reasons": "return-scoring league candidate injected before final ranking | 2026 usage STABLE \u2014 snaps L3 80.0%, opps 7.67/g | return role PR +0.06 pts/g | offense+return dual role",
+          "waiver_score": "94.6"
         },
         {
           "consensus_ecr": "85.8",
@@ -310,8 +333,8 @@
           "player": "Khalil Shakir",
           "position": "WR",
           "priority": "MUST ADD",
-          "reasons": "return-scoring league candidate injected before final ranking | 2026 usage STABLE \u2014 snaps L3 69.3%, opps 6.0/g | return role KR+PR +0.1 pts/g | offense+return dual role",
-          "waiver_score": "89.2"
+          "reasons": "return-scoring league candidate injected before final ranking | 2026 usage STABLE \u2014 snaps L3 71.7%, opps 7.33/g | return role KR+PR +0.1 pts/g | offense+return dual role",
+          "waiver_score": "90.7"
         },
         {
           "consensus_ecr": "69.4",
@@ -321,7 +344,40 @@
           "player": "Jalen Coker",
           "position": "WR",
           "priority": "MUST ADD",
-          "reasons": "return-scoring league candidate injected before final ranking | 2026 usage STABLE \u2014 snaps L3 79.7%, opps 6.0/g | return role PR +0.04 pts/g | offense+return dual role",
+          "reasons": "return-scoring league candidate injected before final ranking | 2026 usage STABLE \u2014 snaps L3 84.7%, opps 6.33/g | return role PR +0.04 pts/g | offense+return dual role",
+          "waiver_score": "90.6"
+        },
+        {
+          "consensus_ecr": "56.2",
+          "faab_high": "450",
+          "faab_low": "280",
+          "nfl_team": "CLE",
+          "player": "KC Concepcion",
+          "position": "WR",
+          "priority": "MUST ADD",
+          "reasons": "return-scoring league candidate injected before final ranking | 2026 usage STABLE \u2014 snaps L3 83.7%, opps 6.33/g | return role PR +0.04 pts/g | offense+return dual role",
+          "waiver_score": "90.6"
+        },
+        {
+          "consensus_ecr": "26.6",
+          "faab_high": "351",
+          "faab_low": "218",
+          "nfl_team": "BAL",
+          "player": "Zay Flowers",
+          "position": "WR",
+          "priority": "MUST ADD",
+          "reasons": "consensus ECR 26.6 | rostered in most comparable leagues | depth-chart starter | thin WR depth on your roster | 2026 usage RISING \u2014 snaps L3 86.7%, opps 8.33/g",
+          "waiver_score": "90.6"
+        },
+        {
+          "consensus_ecr": "29.8",
+          "faab_high": "351",
+          "faab_low": "218",
+          "nfl_team": "HOU",
+          "player": "Nico Collins",
+          "position": "WR",
+          "priority": "MUST ADD",
+          "reasons": "consensus ECR 29.8 | rostered in most comparable leagues | depth-chart starter | thin WR depth on your roster | 2026 usage RISING \u2014 snaps L3 87.7%, opps 6.67/g",
           "waiver_score": "89.1"
         },
         {
@@ -332,52 +388,19 @@
           "player": "Ladd McConkey",
           "position": "WR",
           "priority": "MUST ADD",
-          "reasons": "consensus ECR 66 | rostered in most comparable leagues | depth-chart starter | thin WR depth on your roster | 2026 usage RISING \u2014 snaps L3 81.7%, opps 6.67/g | return role PR +0.02 pts/g | offense+return dual role",
+          "reasons": "consensus ECR 66 | rostered in most comparable leagues | depth-chart starter | thin WR depth on your roster | 2026 usage RISING \u2014 snaps L3 77.7%, opps 7.67/g | return role PR +0.02 pts/g | offense+return dual role",
           "waiver_score": "87.1"
         },
         {
-          "consensus_ecr": "67.6",
-          "faab_high": "300",
-          "faab_low": "170",
-          "nfl_team": "CLE",
-          "player": "Denzel Boston",
-          "position": "WR",
-          "priority": "HIGH",
-          "reasons": "return-scoring league candidate injected before final ranking | 2026 usage STABLE \u2014 snaps L3 87.0%, opps 6.67/g | return role PR +0.04 pts/g | offense+return dual role",
-          "waiver_score": "83.6"
-        },
-        {
-          "consensus_ecr": "51.6",
-          "faab_high": "300",
-          "faab_low": "170",
-          "nfl_team": "KC",
-          "player": "Josh Downs",
-          "position": "WR",
-          "priority": "HIGH",
-          "reasons": "return-scoring league candidate injected before final ranking | 2026 usage FALLING \u2014 snaps L3 32.3%, opps 6.33/g | return role PR +0.42 pts/g | offense+return dual role",
-          "waiver_score": "82.2"
-        },
-        {
-          "consensus_ecr": "62.4",
-          "faab_high": "234",
-          "faab_low": "133",
-          "nfl_team": "JAX",
-          "player": "Jakobi Meyers",
-          "position": "WR",
-          "priority": "HIGH",
-          "reasons": "consensus ECR 62.4 | rostered in most comparable leagues | depth-chart starter | 2 recent cross-league add(s) | thin WR depth on your roster | 2026 usage STABLE \u2014 snaps L3 84.0%, opps 8.0/g",
-          "waiver_score": "82.0"
-        },
-        {
-          "consensus_ecr": "77.0",
-          "faab_high": "234",
-          "faab_low": "133",
-          "nfl_team": "MIA",
-          "player": "Caleb Douglas",
-          "position": "WR",
-          "priority": "HIGH",
-          "reasons": "consensus ECR 77 | rostered in most comparable leagues | depth-chart starter | thin WR depth on your roster | 2026 usage STABLE \u2014 snaps L3 81.7%, opps 9.0/g",
-          "waiver_score": "80.0"
+          "consensus_ecr": "29.4",
+          "faab_high": "351",
+          "faab_low": "218",
+          "nfl_team": "IND",
+          "player": "Jonathan Taylor",
+          "position": "RB",
+          "priority": "MUST ADD",
+          "reasons": "consensus ECR 29.4 | rostered in most comparable leagues | depth-chart starter | thin RB depth on your roster | 2026 usage STABLE \u2014 snaps L3 75.0%, opps 20.33/g",
+          "waiver_score": "86.1"
         }
       ],
       "type": "chopped"
@@ -409,7 +432,7 @@
           "nfl_team": "NYG",
           "player": "Cam Skattebo",
           "position": "RB",
-          "reasons": "consensus ECR 56 protected | buried on depth chart | strong cross-league market demand"
+          "reasons": "consensus ECR 56 protected | strong cross-league market demand"
         },
         {
           "consensus_ecr": "115.8",
@@ -446,17 +469,6 @@
           "waiver_score": "63.4"
         },
         {
-          "consensus_ecr": "133.2",
-          "faab_high": "7",
-          "faab_low": "3",
-          "nfl_team": "CIN",
-          "player": "Mike Gesicki",
-          "position": "TE",
-          "priority": "MEDIUM",
-          "reasons": "consensus ECR 133.2 | rostered in most comparable leagues | depth-chart starter | thin TE depth on your roster",
-          "waiver_score": "62.1"
-        },
-        {
           "consensus_ecr": "122.6",
           "faab_high": "7",
           "faab_low": "3",
@@ -464,19 +476,30 @@
           "player": "Kyle Pitts Sr.",
           "position": "TE",
           "priority": "MEDIUM",
-          "reasons": "consensus ECR 122.6 | depth-chart starter | thin TE depth on your roster | 2026 usage RISING \u2014 snaps L3 76.0%, opps 5.0/g",
+          "reasons": "consensus ECR 122.6 | depth-chart starter | thin TE depth on your roster | 2026 usage RISING \u2014 snaps L3 78.0%, opps 5.33/g",
           "waiver_score": "62.0"
         },
         {
-          "consensus_ecr": "167.0",
+          "consensus_ecr": "133.2",
           "faab_high": "7",
           "faab_low": "3",
+          "nfl_team": "CIN",
+          "player": "Mike Gesicki",
+          "position": "TE",
+          "priority": "SPECULATIVE",
+          "reasons": "consensus ECR 133.2 | rostered in most comparable leagues | depth-chart starter | thin TE depth on your roster",
+          "waiver_score": "56.8"
+        },
+        {
+          "consensus_ecr": "167.0",
+          "faab_high": "3",
+          "faab_low": "1",
           "nfl_team": "SEA",
           "player": "AJ Barner",
           "position": "TE",
           "priority": "SPECULATIVE",
-          "reasons": "consensus ECR 167 | rostered in most comparable leagues | depth-chart starter | 1 recent cross-league add(s) | thin TE depth on your roster | 2026 usage STABLE \u2014 snaps L3 85.3%, opps 4.33/g",
-          "waiver_score": "60.5"
+          "reasons": "consensus ECR 167 | rostered in most comparable leagues | depth-chart starter | 1 recent cross-league add(s) | thin TE depth on your roster | 2026 usage STABLE \u2014 snaps L3 91.3%, opps 3.67/g",
+          "waiver_score": "53.6"
         },
         {
           "consensus_ecr": "153.6",
@@ -486,19 +509,8 @@
           "player": "Michael Mayer",
           "position": "TE",
           "priority": "SPECULATIVE",
-          "reasons": "consensus ECR 153.6 | rostered in most comparable leagues | depth-chart starter | thin TE depth on your roster | 2026 usage STABLE \u2014 snaps L3 75.3%, opps 4.0/g",
-          "waiver_score": "53.8"
-        },
-        {
-          "consensus_ecr": "205.67",
-          "faab_high": "3",
-          "faab_low": "1",
-          "nfl_team": "CHI",
-          "player": "Sam Roush",
-          "position": "TE",
-          "priority": "SPECULATIVE",
-          "reasons": "consensus ECR 205.67 | rostered in most comparable leagues | depth-chart starter | 2 recent cross-league add(s) | thin TE depth on your roster | 2026 usage RISING \u2014 snaps L3 63.0%, opps 2.67/g",
-          "waiver_score": "51.2"
+          "reasons": "consensus ECR 153.6 | rostered in most comparable leagues | primary backup | thin TE depth on your roster | 2026 usage STABLE \u2014 snaps L3 75.3%, opps 4.0/g",
+          "waiver_score": "50.6"
         },
         {
           "consensus_ecr": "150.4",
@@ -521,6 +533,17 @@
           "priority": "SPECULATIVE",
           "reasons": "consensus ECR 142 | depth-chart starter | 2026 usage RISING \u2014 snaps L3 100.0%, opps 0.0/g | QB room already covered (1 rostered)",
           "waiver_score": 50.0
+        },
+        {
+          "consensus_ecr": "205.67",
+          "faab_high": "3",
+          "faab_low": "1",
+          "nfl_team": "CHI",
+          "player": "Sam Roush",
+          "position": "TE",
+          "priority": "WATCH",
+          "reasons": "consensus ECR 205.67 | rostered in most comparable leagues | depth-chart starter | 1 recent cross-league add(s) | thin TE depth on your roster | 2026 usage RISING \u2014 snaps L3 71.7%, opps 2.67/g",
+          "waiver_score": "49.4"
         }
       ],
       "type": "redraft"
@@ -532,6 +555,6 @@
   ],
   "ranking_source": "DynastyProcess ffverse FantasyPros consensus mirror",
   "skipped_predraft_leagues": [],
-  "snapshot_utc": "2026-12-05T21:03:23+00:00",
-  "week": 13
+  "snapshot_utc": "2026-12-09T06:28:55+00:00",
+  "week": 14
 }

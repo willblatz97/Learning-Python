@@ -1,11 +1,11 @@
 {
   "max_player_adjustment": 2.25,
-  "negative_players": 14,
+  "negative_players": 15,
   "note": "Soft Questionable/DNP/Limited signals are damped until official weekly injury reports exist. Defensive CB1-to-WR1 is matchup leverage, not a confirmed shadow assignment.",
   "official_injury_reports": true,
-  "players_affected": 86,
-  "positive_players": 71,
-  "raw_ripple_events": 102,
-  "snapshot_utc": "2026-12-05T21:03:44+00:00",
+  "players_affected": 82,
+  "positive_players": 67,
+  "raw_ripple_events": 88,
+  "snapshot_utc": "2026-12-09T06:29:17+00:00",
   "soft_flag_weight": 0.45
 }

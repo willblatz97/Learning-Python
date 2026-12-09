@@ -1,5 +1,110 @@
 [
   {
+    "adds": null,
+    "consenter_ids": [
+      10
+    ],
+    "created": 1796753296620,
+    "creator": "1129803532904914944",
+    "draft_picks": [],
+    "drops": {
+      "3973": 10
+    },
+    "leg": 13,
+    "metadata": null,
+    "roster_ids": [
+      10
+    ],
+    "settings": null,
+    "status": "complete",
+    "status_updated": 1796753296620,
+    "transaction_id": "1436091048815235072",
+    "type": "free_agent",
+    "waiver_budget": []
+  },
+  {
+    "adds": {
+      "13294": 10,
+      "7543": 3,
+      "9502": 10
+    },
+    "consenter_ids": [
+      3,
+      10
+    ],
+    "created": 1796718301510,
+    "creator": "779583497248550912",
+    "draft_picks": [],
+    "drops": {
+      "13294": 3,
+      "7543": 10,
+      "9502": 3
+    },
+    "leg": 13,
+    "metadata": {
+      "poll_id": "1436051443399270400",
+      "veto_msg_id": "1436051443466395648"
+    },
+    "roster_ids": [
+      3,
+      10
+    ],
+    "settings": null,
+    "status": "complete",
+    "status_updated": 1796743944187,
+    "transaction_id": "1435944268681199616",
+    "type": "trade",
+    "waiver_budget": []
+  },
+  {
+    "adds": {
+      "11557": 2
+    },
+    "consenter_ids": [
+      2
+    ],
+    "created": 1796580705475,
+    "creator": "609154836893601792",
+    "draft_picks": [],
+    "drops": {
+      "11603": 2
+    },
+    "leg": 13,
+    "metadata": null,
+    "roster_ids": [
+      2
+    ],
+    "settings": null,
+    "status": "complete",
+    "status_updated": 1796580705475,
+    "transaction_id": "1435367149085396992",
+    "type": "free_agent",
+    "waiver_budget": []
+  },
+  {
+    "adds": null,
+    "consenter_ids": [
+      11
+    ],
+    "created": 1796575455750,
+    "creator": "1128436496693874688",
+    "draft_picks": [],
+    "drops": {
+      "11682": 11
+    },
+    "leg": 13,
+    "metadata": null,
+    "roster_ids": [
+      11
+    ],
+    "settings": null,
+    "status": "complete",
+    "status_updated": 1796575455750,
+    "transaction_id": "1435345130142851072",
+    "type": "free_agent",
+    "waiver_budget": []
+  },
+  {
     "adds": {
       "6130": 2
     },

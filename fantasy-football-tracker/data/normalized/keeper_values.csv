@@ -15,8 +15,8 @@ league_id,roster_id,is_my_roster,player_id,player,position,nfl_team,keeper_eligi
 1359546418284494848,6,False,8138,James Cook III,RB,BUF,True,3,draft round,5.0,1,2,21.7,secondary tiebreaker only
 1359546418284494848,10,False,13298,KC Concepcion Jr.,WR,CLE,True,10,draft round,56.2,5,5,21.6,secondary tiebreaker only
 1359546418284494848,4,False,4217,George Kittle,TE,SF,True,8,draft round,41.0,4,4,21.5,secondary tiebreaker only
-1359546418284494848,3,False,9502,Tank Dell,WR,HOU,True,15,draft round,95.0,8,7,21.3,secondary tiebreaker only
 1359546418284494848,6,False,8131,Isaiah Likely,TE,NYG,True,13,draft round,78.6,7,6,21.3,secondary tiebreaker only
+1359546418284494848,10,False,9502,Tank Dell,WR,HOU,True,15,draft round,95.0,8,7,21.3,secondary tiebreaker only
 1359546418284494848,10,False,3163,Jared Goff,QB,DET,True,11,draft round,63.4,6,5,21.2,secondary tiebreaker only
 1359546418284494848,12,False,5967,Tony Pollard,RB,TEN,True,9,draft round,49.8,5,4,21.0,secondary tiebreaker only
 1359546418284494848,2,False,9500,Josh Downs,WR,KC,True,9,draft round,51.6,5,4,20.9,secondary tiebreaker only
@@ -56,7 +56,7 @@ league_id,roster_id,is_my_roster,player_id,player,position,nfl_team,keeper_eligi
 1359546418284494848,10,False,11604,Brock Bowers,TE,LV,True,2,draft round,26.8,3,-1,18.4,secondary tiebreaker only
 1359546418284494848,11,False,6813,Jonathan Taylor,RB,IND,True,2,draft round,29.4,3,-1,18.2,secondary tiebreaker only
 1359546418284494848,12,False,7569,Nico Collins,WR,HOU,True,2,draft round,29.8,3,-1,18.2,secondary tiebreaker only
-1359546418284494848,3,False,13294,Makai Lemon,WR,PHI,True,10,draft round,82.2,7,3,18.1,secondary tiebreaker only
+1359546418284494848,10,False,13294,Makai Lemon,WR,PHI,True,10,draft round,82.2,7,3,18.1,secondary tiebreaker only
 1359546418284494848,2,False,8146,Garrett Wilson,WR,NYJ,True,3,draft round,33.6,3,0,18.0,secondary tiebreaker only
 1359546418284494848,7,False,12534,Kyle Monangai,RB,CHI,True,13,draft round,99.4,9,4,18.0,secondary tiebreaker only
 1359546418284494848,11,False,12527,Ashton Jeanty,RB,LV,True,1,draft round,34.0,3,-2,18.0,secondary tiebreaker only
@@ -102,7 +102,7 @@ league_id,roster_id,is_my_roster,player_id,player,position,nfl_team,keeper_eligi
 1359546418284494848,4,False,13285,Malachi Fields,WR,NYG,True,7,FA/default round,104.6,9,-2,13.7,secondary tiebreaker only
 1359546418284494848,11,False,12518,Tyler Warren,TE,IND,True,9,draft round,105.2,9,0,13.7,secondary tiebreaker only
 1359546418284494848,3,False,421,Matthew Stafford,QB,LAR,True,6,draft round,110.6,10,-4,13.4,secondary tiebreaker only
-1359546418284494848,10,False,7543,Travis Etienne Jr.,RB,NO,True,3,draft round,110.6,10,-7,13.4,secondary tiebreaker only
+1359546418284494848,3,False,7543,Travis Etienne Jr.,RB,NO,True,3,draft round,110.6,10,-7,13.4,secondary tiebreaker only
 1359546418284494848,1,True,9484,Tucker Kraft,TE,GB,True,5,draft round,111.0,10,-5,13.3,secondary tiebreaker only
 1359546418284494848,10,False,5892,David Montgomery,RB,HOU,True,4,draft round,111.6,10,-6,13.3,secondary tiebreaker only
 1359546418284494848,12,False,10236,Dalton Kincaid,TE,BUF,True,10,draft round,113.4,10,0,13.2,secondary tiebreaker only
@@ -125,9 +125,9 @@ league_id,roster_id,is_my_roster,player_id,player,position,nfl_team,keeper_eligi
 1359546418284494848,1,True,9482,Michael Mayer,TE,LV,True,7,FA/default round,153.6,13,-6,10.8,secondary tiebreaker only
 1359546418284494848,3,False,13286,Jadarian Price,RB,SEA,True,5,draft round,155.0,13,-8,10.7,secondary tiebreaker only
 1359546418284494848,1,True,13287,Jeremiyah Love,RB,ARI,True,3,draft round,160.8,14,-11,10.4,secondary tiebreaker only
+1359546418284494848,2,False,11557,Joe Milton,QB,PHI,True,7,FA/default round,159.6,14,-7,10.4,secondary tiebreaker only
 1359546418284494848,6,False,11637,Keon Coleman,WR,BUF,True,7,FA/default round,164.0,14,-7,10.2,secondary tiebreaker only
 1359546418284494848,10,False,8132,Tyler Allgeier,RB,ARI,True,12,draft round,163.4,14,-2,10.2,secondary tiebreaker only
-1359546418284494848,2,False,11603,AJ Barner,TE,SEA,True,7,FA/default round,167.0,14,-7,10.0,secondary tiebreaker only
 1359546418284494848,5,False,10219,Chris Rodriguez Jr.,RB,JAX,True,13,draft round,166.6,14,-1,10.0,secondary tiebreaker only
 1359546418284494848,7,False,5001,Dalton Schultz,TE,HOU,True,14,draft round,166.8,14,0,10.0,secondary tiebreaker only
 1359546418284494848,5,False,12474,Woody Marks,RB,HOU,True,13,draft round,170.0,15,-2,9.8,secondary tiebreaker only
@@ -138,7 +138,7 @@ league_id,roster_id,is_my_roster,player_id,player,position,nfl_team,keeper_eligi
 1359546418284494848,9,False,8142,Alec Pierce,WR,IND,True,17,draft round,211.33,17,0,7.3,secondary tiebreaker only
 1359546418284494848,12,False,8136,Rachaad White,RB,WAS,True,10,draft round,217.4,17,-7,7.0,secondary tiebreaker only
 1359546418284494848,2,False,5995,Justice Hill,RB,BAL,True,7,FA/default round,219.8,17,-10,6.8,secondary tiebreaker only
-1359546418284494848,7,False,6806,J.K. Dobbins,RB,,True,10,draft round,242.4,17,-7,5.5,secondary tiebreaker only
+1359546418284494848,7,False,6806,J.K. Dobbins,RB,JAX,True,10,draft round,242.4,17,-7,5.5,secondary tiebreaker only
 1359546418284494848,2,False,6130,Devin Singletary,RB,NYG,True,7,FA/default round,254.6,17,-10,4.7,secondary tiebreaker only
 1359546418284494848,9,False,9506,Sean Tucker,RB,TB,True,7,FA/default round,282.2,17,-10,3.1,secondary tiebreaker only
 1359546418284494848,1,True,11564,Drake Maye,QB,NE,True,14,known override,288.8,17,-3,2.7,secondary tiebreaker only
@@ -198,9 +198,7 @@ league_id,roster_id,is_my_roster,player_id,player,position,nfl_team,keeper_eligi
 1359546418284494848,10,False,11678,Cooper DeJean,DB,PHI,False,,not keeper eligible,51.5,,,0.0,redraft-only; keeper ignored
 1359546418284494848,10,False,13375,Sonny Styles,LB,WAS,False,,not keeper eligible,18.5,,,0.0,redraft-only; keeper ignored
 1359546418284494848,10,False,2747,Jason Myers,K,SEA,False,,not keeper eligible,218.4,,,0.0,redraft-only; keeper ignored
-1359546418284494848,10,False,3973,Myles Garrett,DE,LAR,False,,not keeper eligible,58.0,,,0.0,redraft-only; keeper ignored
 1359546418284494848,10,False,8392,Nick Cross,DB,WAS,False,,not keeper eligible,40.5,,,0.0,redraft-only; keeper ignored
-1359546418284494848,11,False,11682,Cole Bishop,DB,BUF,False,,not keeper eligible,66.0,,,0.0,redraft-only; keeper ignored
 1359546418284494848,11,False,11705,Tykee Smith,DB,TB,False,,not keeper eligible,47.5,,,0.0,redraft-only; keeper ignored
 1359546418284494848,11,False,13968,Drew Stevens,K,WAS,False,,not keeper eligible,,,,0.0,redraft-only; keeper ignored
 1359546418284494848,11,False,4070,T.J. Watt,LB,PIT,False,,not keeper eligible,72.0,,,0.0,redraft-only; keeper ignored
