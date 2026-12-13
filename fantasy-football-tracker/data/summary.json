@@ -1,5 +1,5 @@
 {
-  "all_ownership_rows": 1142,
+  "all_ownership_rows": 1145,
   "configured_leagues": 5,
   "league_names": {
     "1359546418284494848": "League Is Rigged V2",
@@ -19,7 +19,7 @@
   },
   "my_rosters_found": 5,
   "nfl_state": {
-    "display_week": 13,
+    "display_week": 14,
     "league_create_season": "2027",
     "league_season": "2026",
     "leg": 14,
@@ -33,6 +33,6 @@
   "owned_player_rows": 102,
   "sleeper_user_id": "779583277362245632",
   "sleeper_username": "blatzzy",
-  "snapshot_utc": "2026-12-09T06:28:55+00:00",
-  "transactions_rows": 54
+  "snapshot_utc": "2026-12-13T04:58:55+00:00",
+  "transactions_rows": 118
 }

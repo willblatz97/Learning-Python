@@ -1,45 +1,45 @@
 league_id,league,roster_id,team,is_my_roster,power_score,power_percentile,league_power_rank,season_power_confidence,raw_power_z,effective_power_z,injury_flags,depth_bonus,current_wins,current_losses,expected_wins,projected_seed,most_likely_seed,finish_range_low,finish_range_high,playoff_odds,schedule_strength,schedule_difficulty_percentile,schedule_label,schedule_coverage_pct
-1389740418316374016,10-Team Redraft — Big Tiger Takeover,1,The Herban Legends,False,166.56,65.0,4,1.0,0.751,0.751,3,4.33,11.0,2.0,11.89,1.1,1,1,1,100.0,146.9,5.0,EASY,100.0
-1389740418316374016,10-Team Redraft — Big Tiger Takeover,2,Purdy Cooked,False,170.33,85.0,2,1.0,1.204,1.204,0,4.43,5.0,8.0,5.82,5.4,5,4,6,80.7,155.84,35.0,AVERAGE,100.0
-1389740418316374016,10-Team Redraft — Big Tiger Takeover,3,Jesus is God Amen!,False,165.59,55.0,5,1.0,0.634,0.634,0,3.47,6.0,7.0,6.45,4.7,4,4,6,98.2,167.81,75.0,HARD,100.0
-1389740418316374016,10-Team Redraft — Big Tiger Takeover,4,Third Reich & Long,True,155.84,35.0,7,1.0,-0.538,-0.538,0,2.83,9.0,4.0,9.18,3.0,3,3,3,100.0,170.33,85.0,HARD,100.0
-1389740418316374016,10-Team Redraft — Big Tiger Takeover,5,Sutton My Face,False,146.9,5.0,10,1.0,-1.612,-1.612,0,2.94,3.0,10.0,3.11,10.0,10,10,10,0.0,166.56,65.0,AVERAGE,100.0
-1389740418316374016,10-Team Redraft — Big Tiger Takeover,6,My Step-Burrow Is Brown,False,151.06,15.0,9,1.0,-1.112,-1.112,0,3.45,6.0,7.0,6.11,7.1,8,7,8,16.6,170.46,95.0,HARD,100.0
-1389740418316374016,10-Team Redraft — Big Tiger Takeover,7,Hurts Locker,False,167.81,75.0,3,1.0,0.901,0.901,1,4.5,4.0,9.0,4.55,8.8,9,8,9,0.0,165.59,55.0,AVERAGE,100.0
-1389740418316374016,10-Team Redraft — Big Tiger Takeover,8,I got a fag qb,False,156.3,45.0,6,1.0,-0.482,-0.482,4,3.59,5.0,8.0,5.61,6.9,6,6,9,55.4,152.29,25.0,EASY,100.0
-1389740418316374016,10-Team Redraft — Big Tiger Takeover,9,Downs Kids,False,152.29,25.0,8,1.0,-0.964,-0.964,0,3.78,6.0,7.0,6.39,6.0,7,4,7,49.1,156.3,45.0,AVERAGE,100.0
-1389740418316374016,10-Team Redraft — Big Tiger Takeover,10,Mac Daddys,False,170.46,95.0,1,1.0,1.219,1.219,1,4.33,10.0,3.0,10.89,1.9,2,2,2,100.0,151.06,15.0,EASY,100.0
-1370218620990263296,12-Team Dynasty — One League to Rule Them All,1,Sauron’s Commisioner,False,118.82,4.2,12,1.0,-2.263,-2.263,1,2.0,2.0,11.0,2.07,12.0,12,12,12,0.0,164.65,62.5,AVERAGE,100.0
-1370218620990263296,12-Team Dynasty — One League to Rule Them All,2,ASSton Martin ,False,169.67,79.2,3,1.0,0.866,0.866,0,3.34,6.0,7.0,6.49,6.4,5,5,8,55.5,171.01,87.5,HARD,100.0
-1370218620990263296,12-Team Dynasty — One League to Rule Them All,3,Nazgûl Nation,True,150.34,29.2,9,1.0,-0.323,-0.323,0,4.78,7.0,6.0,7.44,6.3,5,5,8,52.2,154.91,54.2,AVERAGE,100.0
-1370218620990263296,12-Team Dynasty — One League to Rule Them All,4,RoboJVB,False,154.03,45.8,7,1.0,-0.096,-0.096,1,4.58,6.0,7.0,6.66,7.0,6,6,8,34.4,141.95,20.8,EASY,100.0
-1370218620990263296,12-Team Dynasty — One League to Rule Them All,5,Average at Best,False,180.88,95.8,1,1.0,1.556,1.556,0,3.06,10.0,3.0,10.84,1.9,2,2,2,100.0,150.58,37.5,AVERAGE,100.0
-1370218620990263296,12-Team Dynasty — One League to Rule Them All,6,scarberryt,False,141.95,20.8,10,1.0,-0.84,-0.84,1,3.56,5.0,8.0,5.34,10.0,10,10,10,0.0,154.03,45.8,AVERAGE,100.0
-1370218620990263296,12-Team Dynasty — One League to Rule Them All,7,sneekyn33ks,False,164.65,62.5,5,1.0,0.557,0.557,1,2.83,7.0,6.0,7.93,4.1,4,4,4,100.0,118.82,4.2,EASY,100.0
-1370218620990263296,12-Team Dynasty — One League to Rule Them All,8,Shaboomaboom,False,169.57,70.8,4,1.0,0.86,0.86,2,4.5,11.0,2.0,11.83,1.1,1,1,1,100.0,140.7,12.5,EASY,100.0
-1370218620990263296,12-Team Dynasty — One League to Rule Them All,9,Spoonfed7,False,154.91,54.2,6,1.0,-0.042,-0.042,1,3.67,6.0,7.0,6.56,6.5,5,5,8,55.6,150.34,29.2,EASY,100.0
-1370218620990263296,12-Team Dynasty — One League to Rule Them All,10,JimmyJames2027,False,150.58,37.5,8,1.0,-0.308,-0.308,3,4.83,6.0,7.0,6.16,8.7,9,9,9,2.3,180.88,95.8,HARD,100.0
-1370218620990263296,12-Team Dynasty — One League to Rule Them All,11,The J-Squad,False,140.7,12.5,11,1.0,-0.917,-0.917,1,1.93,4.0,9.0,4.17,11.0,11,11,11,0.0,169.57,70.8,HARD,100.0
-1370218620990263296,12-Team Dynasty — One League to Rule Them All,12,Sonic & Knuckles,False,171.01,87.5,2,1.0,0.949,0.949,2,3.92,8.0,5.0,8.51,3.0,3,3,3,100.0,169.67,79.2,HARD,100.0
-1366076769534251008,10-Team Dynasty — Dynasty V2,1,Route 66ers,True,171.98,75.0,3,1.0,0.839,0.839,0,4.28,10.0,3.0,10.86,1.1,1,1,1,100.0,141.91,15.0,EASY,100.0
-1366076769534251008,10-Team Dynasty — Dynasty V2,2,cburt31,False,131.01,5.0,10,1.0,-1.918,-1.918,2,2.9,3.0,10.0,3.17,9.1,9,9,9,0.0,157.97,35.0,AVERAGE,100.0
-1366076769534251008,10-Team Dynasty — Dynasty V2,3,Jesus is God Amen!,False,172.03,85.0,2,1.0,0.842,0.842,1,4.32,9.0,4.0,9.58,2.7,2,2,4,100.0,167.08,65.0,AVERAGE,100.0
-1366076769534251008,10-Team Dynasty — Dynasty V2,4,ArogersAchilles,False,183.96,95.0,1,1.0,1.645,1.645,2,5.05,8.0,5.0,8.89,3.2,3,3,3,100.0,149.05,25.0,EASY,100.0
-1366076769534251008,10-Team Dynasty — Dynasty V2,5,jblatz,False,158.21,45.0,6,1.0,-0.088,-0.088,2,6.31,4.0,9.0,4.44,8.0,8,8,8,0.0,161.91,55.0,AVERAGE,100.0
-1366076769534251008,10-Team Dynasty — Dynasty V2,6,zthompson1533,False,149.05,25.0,8,1.0,-0.704,-0.704,1,6.03,6.0,7.0,6.11,7.0,7,7,7,4.7,183.96,95.0,HARD,100.0
-1366076769534251008,10-Team Dynasty — Dynasty V2,7,Manson,False,161.91,55.0,5,1.0,0.161,0.161,0,5.16,6.0,7.0,6.56,6.0,6,6,6,95.3,158.21,45.0,AVERAGE,100.0
-1366076769534251008,10-Team Dynasty — Dynasty V2,8,Stutterboyzzzz,False,167.08,65.0,4,1.0,0.509,0.509,2,4.17,9.0,4.0,9.42,3.1,4,2,4,100.0,172.03,85.0,HARD,100.0
-1366076769534251008,10-Team Dynasty — Dynasty V2,9,TheANT2,False,141.91,15.0,9,1.0,-1.184,-1.184,0,4.79,2.0,11.0,2.14,9.9,10,10,10,0.0,171.98,75.0,HARD,100.0
-1366076769534251008,10-Team Dynasty — Dynasty V2,10,GOOBERTON,False,157.97,35.0,7,1.0,-0.104,-0.104,1,5.09,8.0,5.0,8.83,4.9,5,5,5,100.0,131.01,5.0,EASY,100.0
-1359546418284494848,12-Team 2-Keeper — League Is Rigged V2,1,Third Reich & Long,True,182.91,70.8,4,1.0,0.535,0.535,0,3.32,7.0,6.0,7.69,5.7,5,5,7,70.9,174.76,29.2,EASY,100.0
-1359546418284494848,12-Team 2-Keeper — League Is Rigged V2,2,Stutterboyzzzz,False,168.45,12.5,11,1.0,-1.062,-1.062,2,3.1,4.0,9.0,4.22,11.1,11,11,12,0.0,181.79,62.5,AVERAGE,100.0
-1359546418284494848,12-Team 2-Keeper — League Is Rigged V2,3,Njigbas in paris,False,189.38,87.5,2,1.0,1.25,1.25,2,4.88,8.0,5.0,8.96,1.4,1,1,2,100.0,157.26,4.2,EASY,100.0
-1359546418284494848,12-Team 2-Keeper — League Is Rigged V2,4,jblatz,False,170.51,20.8,10,1.0,-0.834,-0.834,2,3.06,9.0,4.0,9.25,2.8,4,1,4,100.0,181.32,54.2,AVERAGE,100.0
-1359546418284494848,12-Team 2-Keeper — League Is Rigged V2,5,zthompson1533,False,177.51,45.8,7,1.0,-0.061,-0.061,1,4.49,6.0,7.0,6.28,8.9,9,9,9,0.0,186.96,79.2,HARD,100.0
-1359546418284494848,12-Team 2-Keeper — League Is Rigged V2,6,Daejon love #1 fan,False,176.36,37.5,8,1.0,-0.188,-0.188,0,0.36,4.0,9.0,4.21,10.2,10,10,10,0.0,189.55,95.8,HARD,100.0
-1359546418284494848,12-Team 2-Keeper — League Is Rigged V2,7,GOOBERTON,False,181.32,54.2,6,1.0,0.36,0.36,1,2.88,7.0,6.0,7.75,6.3,6,5,8,72.7,170.51,20.8,EASY,100.0
-1359546418284494848,12-Team 2-Keeper — League Is Rigged V2,8,2kyle,False,189.55,95.8,1,1.0,1.269,1.269,2,5.15,6.0,7.0,6.79,7.6,8,7,8,6.2,176.36,37.5,AVERAGE,100.0
-1359546418284494848,12-Team 2-Keeper — League Is Rigged V2,9,liamblatz,False,157.26,4.2,12,1.0,-2.298,-2.298,1,0.85,8.0,5.0,8.04,6.3,7,6,7,50.2,189.38,87.5,HARD,100.0
-1359546418284494848,12-Team 2-Keeper — League Is Rigged V2,10,Brock Bottom,False,174.76,29.2,9,1.0,-0.365,-0.365,0,3.29,3.0,10.0,3.31,11.8,12,11,12,0.0,182.91,70.8,HARD,100.0
-1359546418284494848,12-Team 2-Keeper — League Is Rigged V2,11,Joe-Burritos,False,186.96,79.2,3,1.0,0.983,0.983,0,6.73,8.0,5.0,8.72,2.7,2,2,4,100.0,177.51,45.8,AVERAGE,100.0
-1359546418284494848,12-Team 2-Keeper — League Is Rigged V2,12,League is rigged,False,181.79,62.5,5,1.0,0.412,0.412,0,1.09,8.0,5.0,8.78,3.3,3,3,4,100.0,168.45,12.5,EASY,100.0
+1389740418316374016,10-Team Redraft — Big Tiger Takeover,1,The Herban Legends,False,167.43,55.0,5,1.0,0.489,0.489,1,4.45,11.0,2.0,11.85,1.1,1,1,1,100.0,148.08,5.0,EASY,100.0
+1389740418316374016,10-Team Redraft — Big Tiger Takeover,2,Purdy Cooked,False,171.48,75.0,3,1.0,0.894,0.894,0,5.6,5.0,8.0,5.71,5.9,5,4,8,69.9,161.5,45.0,AVERAGE,100.0
+1389740418316374016,10-Team Redraft — Big Tiger Takeover,3,Jesus is God Amen!,False,169.0,65.0,4,1.0,0.646,0.646,1,4.89,6.0,7.0,6.35,4.8,4,4,6,97.7,176.04,95.0,HARD,100.0
+1389740418316374016,10-Team Redraft — Big Tiger Takeover,4,Third Reich & Long,True,161.5,45.0,6,1.0,-0.103,-0.103,0,3.73,9.0,4.0,9.29,3.0,3,3,3,100.0,171.48,75.0,HARD,100.0
+1389740418316374016,10-Team Redraft — Big Tiger Takeover,5,Sutton My Face,False,148.08,5.0,10,1.0,-1.442,-1.442,0,3.37,3.0,10.0,3.15,10.0,10,10,10,0.0,167.43,55.0,AVERAGE,100.0
+1389740418316374016,10-Team Redraft — Big Tiger Takeover,6,My Step-Burrow Is Brown,False,151.45,15.0,9,1.0,-1.106,-1.106,1,2.7,6.0,7.0,6.11,7.0,7,6,8,22.9,174.8,85.0,HARD,100.0
+1389740418316374016,10-Team Redraft — Big Tiger Takeover,7,Hurts Locker,False,176.04,95.0,1,1.0,1.349,1.349,2,4.86,4.0,9.0,4.65,8.5,9,8,9,0.0,169.0,65.0,AVERAGE,100.0
+1389740418316374016,10-Team Redraft — Big Tiger Takeover,8,I got a fag qb,False,153.32,35.0,7,1.0,-0.919,-0.919,1,2.71,5.0,8.0,5.53,7.2,6,6,9,48.5,152.19,25.0,EASY,100.0
+1389740418316374016,10-Team Redraft — Big Tiger Takeover,9,Downs Kids,False,152.19,25.0,8,1.0,-1.032,-1.032,1,4.03,6.0,7.0,6.47,5.7,7,4,7,61.1,153.32,35.0,AVERAGE,100.0
+1389740418316374016,10-Team Redraft — Big Tiger Takeover,10,Mac Daddys,False,174.8,85.0,2,1.0,1.225,1.225,1,5.3,10.0,3.0,10.89,1.9,2,2,2,100.0,151.45,15.0,EASY,100.0
+1370218620990263296,12-Team Dynasty — One League to Rule Them All,1,Sauron’s Commisioner,False,143.6,12.5,11,1.0,-1.168,-1.168,2,3.12,2.0,11.0,2.2,12.0,12,12,12,0.0,163.08,62.5,AVERAGE,100.0
+1370218620990263296,12-Team Dynasty — One League to Rule Them All,2,ASSton Martin ,False,163.34,70.8,4,1.0,0.307,0.307,1,2.53,6.0,7.0,6.25,6.8,7,6,8,34.3,179.73,87.5,HARD,100.0
+1370218620990263296,12-Team Dynasty — One League to Rule Them All,3,Nazgûl Nation,True,148.42,20.8,10,1.0,-0.807,-0.807,1,4.7,7.0,6.0,7.44,6.1,5,5,7,55.4,152.66,37.5,AVERAGE,100.0
+1370218620990263296,12-Team Dynasty — One League to Rule Them All,4,RoboJVB,False,152.87,45.8,7,1.0,-0.475,-0.475,0,4.66,6.0,7.0,6.68,6.7,6,5,8,56.4,141.82,4.2,EASY,100.0
+1370218620990263296,12-Team Dynasty — One League to Rule Them All,5,Average at Best,False,184.17,95.8,1,1.0,1.864,1.864,0,3.25,10.0,3.0,10.87,1.9,2,2,2,100.0,156.29,54.2,AVERAGE,100.0
+1370218620990263296,12-Team Dynasty — One League to Rule Them All,6,scarberryt,False,141.82,4.2,12,1.0,-1.301,-1.301,1,3.18,5.0,8.0,5.32,10.1,10,10,10,0.0,152.87,45.8,AVERAGE,100.0
+1370218620990263296,12-Team Dynasty — One League to Rule Them All,7,sneekyn33ks,False,163.08,62.5,5,1.0,0.288,0.288,0,2.73,7.0,6.0,7.8,4.1,4,4,4,100.0,143.6,12.5,EASY,100.0
+1370218620990263296,12-Team Dynasty — One League to Rule Them All,8,Shaboomaboom,False,174.6,79.2,3,1.0,1.149,1.149,1,4.58,11.0,2.0,11.83,1.1,1,1,1,100.0,150.14,29.2,EASY,100.0
+1370218620990263296,12-Team Dynasty — One League to Rule Them All,9,Spoonfed7,False,152.66,37.5,8,1.0,-0.491,-0.491,0,3.21,6.0,7.0,6.56,7.3,9,6,9,42.5,148.42,20.8,EASY,100.0
+1370218620990263296,12-Team Dynasty — One League to Rule Them All,10,JimmyJames2027,False,156.29,54.2,6,1.0,-0.219,-0.219,0,4.25,6.0,7.0,6.13,7.9,8,7,9,11.4,184.17,95.8,HARD,100.0
+1370218620990263296,12-Team Dynasty — One League to Rule Them All,11,The J-Squad,False,150.14,29.2,9,1.0,-0.679,-0.679,2,1.96,4.0,9.0,4.17,10.9,11,11,11,0.0,174.6,79.2,HARD,100.0
+1370218620990263296,12-Team Dynasty — One League to Rule Them All,12,sabatz,False,179.73,87.5,2,1.0,1.532,1.532,3,3.6,8.0,5.0,8.75,3.0,3,3,3,100.0,163.34,70.8,HARD,100.0
+1366076769534251008,10-Team Dynasty — Dynasty V2,1,Route 66ers,True,174.97,85.0,2,1.0,0.871,0.871,2,5.31,10.0,3.0,10.82,1.0,1,1,1,100.0,153.18,15.0,EASY,100.0
+1366076769534251008,10-Team Dynasty — Dynasty V2,2,cburt31,False,134.23,5.0,10,1.0,-2.282,-2.282,2,2.98,3.0,10.0,3.12,9.2,9,9,9,0.0,163.71,35.0,AVERAGE,100.0
+1366076769534251008,10-Team Dynasty — Dynasty V2,3,Jesus is God Amen!,False,171.87,75.0,3,1.0,0.631,0.631,0,4.54,9.0,4.0,9.58,2.8,2,2,4,100.0,167.56,55.0,AVERAGE,100.0
+1366076769534251008,10-Team Dynasty — Dynasty V2,4,ArogersAchilles,False,183.56,95.0,1,1.0,1.536,1.536,2,5.18,8.0,5.0,8.88,3.2,3,3,3,100.0,155.35,25.0,EASY,100.0
+1366076769534251008,10-Team Dynasty — Dynasty V2,5,jblatz,False,167.59,65.0,4,1.0,0.3,0.3,1,5.64,4.0,9.0,4.54,8.0,8,8,8,0.0,165.13,45.0,AVERAGE,100.0
+1366076769534251008,10-Team Dynasty — Dynasty V2,6,zthompson1533,False,155.35,25.0,8,1.0,-0.647,-0.647,0,6.4,6.0,7.0,6.12,6.9,7,7,7,6.5,183.56,95.0,HARD,100.0
+1366076769534251008,10-Team Dynasty — Dynasty V2,7,Manson,False,165.13,45.0,6,1.0,0.11,0.11,0,5.04,6.0,7.0,6.46,6.1,6,6,6,93.5,167.59,65.0,AVERAGE,100.0
+1366076769534251008,10-Team Dynasty — Dynasty V2,8,Stutterboyzzzz,False,167.56,55.0,5,1.0,0.298,0.298,2,3.8,9.0,4.0,9.42,3.1,4,2,4,100.0,171.87,75.0,HARD,100.0
+1366076769534251008,10-Team Dynasty — Dynasty V2,9,TheANT2,False,153.18,15.0,9,1.0,-0.815,-0.815,1,4.72,2.0,11.0,2.18,9.8,10,10,10,0.0,174.97,85.0,HARD,100.0
+1366076769534251008,10-Team Dynasty — Dynasty V2,10,GOOBERTON,False,163.71,35.0,7,1.0,-0.0,-0.0,0,5.05,8.0,5.0,8.88,4.9,5,5,5,100.0,134.23,5.0,EASY,100.0
+1359546418284494848,12-Team 2-Keeper — League Is Rigged V2,1,Third Reich & Long,True,193.37,87.5,2,1.0,0.838,0.838,0,3.79,7.0,6.0,7.66,5.6,5,4,8,66.5,185.87,54.2,AVERAGE,100.0
+1359546418284494848,12-Team 2-Keeper — League Is Rigged V2,2,Stutterboyzzzz,False,171.34,12.5,11,1.0,-1.353,-1.353,0,5.04,4.0,9.0,4.15,11.2,11,11,12,0.0,192.02,79.2,HARD,100.0
+1359546418284494848,12-Team 2-Keeper — League Is Rigged V2,3,Njigbas in paris,False,189.48,62.5,5,1.0,0.451,0.451,1,4.11,8.0,5.0,8.67,3.7,3,2,6,100.0,182.4,29.2,EASY,100.0
+1359546418284494848,12-Team 2-Keeper — League Is Rigged V2,4,jblatz,False,166.84,4.2,12,1.0,-1.801,-1.801,3,3.38,9.0,4.0,9.16,3.1,4,2,4,100.0,185.21,45.8,AVERAGE,100.0
+1359546418284494848,12-Team 2-Keeper — League Is Rigged V2,5,zthompson1533,False,183.58,37.5,8,1.0,-0.136,-0.136,1,5.03,6.0,7.0,6.37,9.0,9,9,9,0.0,189.49,70.8,HARD,100.0
+1359546418284494848,12-Team 2-Keeper — League Is Rigged V2,6,Daejon love #1 fan,False,174.39,20.8,10,1.0,-1.05,-1.05,0,0.86,4.0,9.0,4.06,10.5,10,10,11,0.0,205.37,95.8,HARD,100.0
+1359546418284494848,12-Team 2-Keeper — League Is Rigged V2,7,GOOBERTON,False,185.21,45.8,7,1.0,0.026,0.026,1,3.62,7.0,6.0,7.84,6.3,6,6,7,65.4,166.84,4.2,EASY,100.0
+1359546418284494848,12-Team 2-Keeper — League Is Rigged V2,8,2kyle,False,205.37,95.8,1,1.0,2.031,2.031,2,4.83,6.0,7.0,6.94,7.5,8,7,8,5.2,174.39,20.8,EASY,100.0
+1359546418284494848,12-Team 2-Keeper — League Is Rigged V2,9,liamblatz,False,182.4,29.2,9,1.0,-0.253,-0.253,1,3.7,8.0,5.0,8.33,5.2,7,3,7,62.9,189.48,62.5,AVERAGE,100.0
+1359546418284494848,12-Team 2-Keeper — League Is Rigged V2,10,Brock Bottom,False,185.87,54.2,6,1.0,0.092,0.092,1,3.77,3.0,10.0,3.34,11.4,12,10,12,0.0,193.37,87.5,HARD,100.0
+1359546418284494848,12-Team 2-Keeper — League Is Rigged V2,11,Joe-Burritos,False,189.49,70.8,4,1.0,0.452,0.452,0,6.64,8.0,5.0,8.63,3.0,2,2,5,100.0,183.58,37.5,AVERAGE,100.0
+1359546418284494848,12-Team 2-Keeper — League Is Rigged V2,12,League is rigged,False,192.02,79.2,3,1.0,0.704,0.704,0,4.18,8.0,5.0,8.85,1.6,1,1,2,100.0,171.34,12.5,EASY,100.0

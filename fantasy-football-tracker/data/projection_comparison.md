@@ -5,11 +5,11 @@ Sleeper = Sleeper raw projected stat lines scored through the same league settin
 
 | League | Team | Our model | Sleeper | Delta | Coverage |
 |---|---|---:|---:|---:|---:|
-| League Is Rigged V2 | Third Reich & Long | 165.38 | 172.83 | -7.45 | 100.0% |
-| Dynasty V2 | Route 66ers | 136.30 | 122.26* | — | 88.9% |
-| One League to Rule Them All | Nazgûl Nation | 141.01 | 134.75 | +6.26 | 100.0% |
-| Surviving the Chamber | Third Reich & Long | 0.00 | 139.91* | — | 88.9% |
-| Big Tiger Takeover | Third Reich & Long | 145.95 | 127.32* | — | 90.0% |
+| League Is Rigged V2 | Third Reich & Long | 195.08 | 174.78 | +20.30 | 100.0% |
+| Dynasty V2 | Route 66ers | 165.30 | 151.17 | +14.13 | 100.0% |
+| One League to Rule Them All | Nazgûl Nation | 141.02 | 135.78 | +5.24 | 100.0% |
+| Surviving the Chamber | Third Reich & Long | 0.00 | 0.00* | — | 0.0% |
+| Big Tiger Takeover | Third Reich & Long | 154.12 | 145.32 | +8.80 | 100.0% |
 
 *Partial means Sleeper did not provide a usable weekly stat line for every starter; the total is not a full team comparison.
 
@@ -17,8 +17,8 @@ Sleeper = Sleeper raw projected stat lines scored through the same league settin
 
 | League | League context | IDP | Usage | OL | Weather | Injury ripple | Returns |
 |---|---:|---:|---:|---:|---:|---:|---:|
-| League Is Rigged V2 | +4.10 | -4.89 | +10.54 | -1.53 | -0.80 | +0.56 | +0.00 |
-| Dynasty V2 | -13.40 | +0.00 | +5.88 | -1.71 | -0.50 | +0.25 | +0.00 |
-| One League to Rule Them All | +1.80 | +0.00 | +6.51 | -1.62 | -0.99 | +0.56 | +0.00 |
+| League Is Rigged V2 | +5.30 | -2.03 | +10.54 | -1.28 | +0.00 | +0.73 | +0.00 |
+| Dynasty V2 | +5.10 | +0.00 | +9.12 | -1.05 | -0.05 | +1.01 | +0.00 |
+| One League to Rule Them All | +1.30 | +0.00 | +6.51 | -2.07 | -0.50 | +0.00 | +0.00 |
 | Surviving the Chamber | +0.00 | +0.00 | +0.00 | +0.00 | +0.00 | +0.00 | +0.00 |
-| Big Tiger Takeover | +1.60 | +0.00 | +8.52 | -2.05 | -0.49 | +3.00 | +0.00 |
+| Big Tiger Takeover | +2.80 | +0.00 | +7.72 | -2.17 | +0.00 | +0.45 | +0.00 |

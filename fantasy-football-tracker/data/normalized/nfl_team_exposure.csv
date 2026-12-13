@@ -1,31 +1,30 @@
 nfl_team,roster_slots_across_leagues,starting_slots_across_leagues,unique_players_owned,players_owned,players_started
 TB,5,5,4,Bucky Irving | Chase McLaughlin | Emeka Egbuka | Tampa Bay Buccaneers,Bucky Irving | Chase McLaughlin | Emeka Egbuka | Tampa Bay Buccaneers
 CAR,7,4,5,Chris Brazzell II | Chuba Hubbard | Darren Waller | Jonathon Brooks | Tetairoa McMillan,Chuba Hubbard | Darren Waller | Tetairoa McMillan
-CHI,6,4,4,Cole Kmet | Colston Loveland | D'Andre Swift | Luther Burden III,D'Andre Swift | Luther Burden III
 CIN,6,4,5,Chase Brown | Ja'Marr Chase | Jack Endries | Joe Burrow | Samaje Perine,Chase Brown | Ja'Marr Chase | Joe Burrow
-HOU,6,3,5,C.J. Stroud | Dalton Schultz | Marvin Harrison Jr. | Tank Dell | Woody Marks,C.J. Stroud | Dalton Schultz | Tank Dell
+HOU,7,3,5,C.J. Stroud | Dalton Schultz | Marvin Harrison Jr. | Tank Dell | Woody Marks,C.J. Stroud | Dalton Schultz | Tank Dell
+CHI,6,3,4,Cole Kmet | Colston Loveland | D'Andre Swift | Luther Burden III,D'Andre Swift | Luther Burden III
 GB,5,3,5,Evan Williams | Jayden Reed | Jordan Love | Luke Musgrave | Tucker Kraft,Evan Williams | Jordan Love | Tucker Kraft
-PIT,5,3,4,Jaylen Warren | Pat Freiermuth | Payton Wilson | Rico Dowdle,Jaylen Warren | Payton Wilson
-DAL,4,2,3,Brandon Aubrey | Dak Prescott | Jake Ferguson,Brandon Aubrey | Dak Prescott
-JAX,4,2,4,Chris Rodriguez Jr. | Jakobi Meyers | LeQuint Allen Jr. | Parker Washington,Chris Rodriguez Jr. | Jakobi Meyers
+PIT,4,3,3,Jaylen Warren | Pat Freiermuth | Payton Wilson,Jaylen Warren | Payton Wilson
+DEN,4,2,3,Courtland Sutton | Jonah Coleman | Pat Bryant,Jonah Coleman | Pat Bryant
+BUF,2,2,2,James Cook III | Khalil Shakir,James Cook III | Khalil Shakir
+WAS,2,2,2,Drew Stevens | Jayden Daniels,Drew Stevens | Jayden Daniels
+DET,5,1,3,Amon-Ra St. Brown | Isiah Pacheco | Sione Vaki,Amon-Ra St. Brown
 KC,5,1,4,Emmett Johnson | John Michael Gyllenborg | Josh Downs | Kenneth Walker III,Kenneth Walker III
-DEN,4,1,3,Courtland Sutton | Jonah Coleman | Pat Bryant,Jonah Coleman
-NYG,4,1,3,Cam Skattebo | Devin Singletary | Jameis Winston,Devin Singletary
-MIN,3,1,3,Blake Cashman | Carson Wentz | Kirk Cousins,Kirk Cousins
+NYJ,5,1,4,David Bailey | Garrett Wilson | Geno Smith | Omar Cooper Jr.,Garrett Wilson
+PHI,3,1,3,Eli Stowers | Joe Milton | Will Shipley,Joe Milton
 SEA,3,1,3,AJ Barner | Emanuel Wilson | Tory Horton,AJ Barner
-BUF,2,1,2,James Cook III | Khalil Shakir,James Cook III
-DET,2,1,2,Amon-Ra St. Brown | Isiah Pacheco,Amon-Ra St. Brown
+MIN,2,1,2,Blake Cashman | Kirk Cousins,Kirk Cousins
 ATL,1,1,1,Drake London,Drake London
-LAR,1,1,1,Byron Young,Byron Young
-WAS,1,1,1,Jayden Daniels,Jayden Daniels
-NYJ,5,0,4,David Bailey | Garrett Wilson | Geno Smith | Omar Cooper Jr.,
+BAL,1,1,1,Zay Flowers,Zay Flowers
+JAX,4,0,4,Chris Rodriguez Jr. | Jakobi Meyers | LeQuint Allen Jr. | Parker Washington,
 MIA,4,0,4,De'Von Achane | Greg Dulcich | Kyle McCord | Malik Washington,
 SF,4,0,3,Christian Kirk | Keenan Allen | Mac Jones,
-PHI,3,0,3,Eli Stowers | Joe Milton | Will Shipley,
+DAL,3,0,2,Dak Prescott | Jake Ferguson,
+NYG,3,0,3,Cam Skattebo | Devin Singletary | Jameis Winston,
 ARI,2,0,2,Carson Beck | Jeremiyah Love,
 CLE,2,0,2,Deshaun Watson | Raheim Sanders,
 NE,2,0,2,Drake Maye | Eli Raridon,
 NO,2,0,2,Alvin Kamara | Devaughn Vele,
 TEN,2,0,2,Carnell Tate | Nicholas Singleton,
-BAL,1,0,1,Zay Flowers,
 LV,1,0,1,Michael Mayer,

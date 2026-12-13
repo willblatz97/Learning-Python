@@ -1,13 +1,13 @@
 {
-  "player_id_mappings": 4680,
-  "ranking_rows": 1631,
+  "player_id_mappings": 4682,
+  "ranking_rows": 1615,
   "ranking_types": [
     "do",
     "dsf",
     "ro"
   ],
   "scrape_dates": [
-    "2026-12-04"
+    "2026-12-11"
   ],
   "source": "dynastyprocess/data (FantasyPros consensus mirror)"
 }
