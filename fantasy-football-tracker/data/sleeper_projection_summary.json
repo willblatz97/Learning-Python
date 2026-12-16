@@ -1,13 +1,13 @@
 {
   "idp_stats_excluded_for_idp_layer": true,
   "league_rows_updated": {
-    "1359546418284494848": 143,
-    "1366076769534251008": 222,
-    "1370218620990263296": 261,
-    "1370453762442797056": 71,
-    "1389740418316374016": 137
+    "1359546418284494848": 158,
+    "1366076769534251008": 242,
+    "1370218620990263296": 284,
+    "1370453762442797056": 61,
+    "1389740418316374016": 147
   },
-  "projection_rows": 3305,
+  "projection_rows": 3306,
   "return_stats_excluded_for_return_role_layer": [
     "kr_yd",
     "pr_yd",
@@ -16,11 +16,11 @@
     "st_td",
     "st_tkl_solo"
   ],
-  "rows_updated": 834,
+  "rows_updated": 892,
   "season": 2026,
-  "skipped_no_projection": 46,
-  "skipped_no_statline": 265,
-  "source_url": "https://api.sleeper.com/projections/nfl/2026/14?season_type=regular&position%5B%5D=QB&position%5B%5D=RB&position%5B%5D=WR&position%5B%5D=TE&position%5B%5D=FLEX&position%5B%5D=K&position%5B%5D=DEF",
+  "skipped_no_projection": 45,
+  "skipped_no_statline": 191,
+  "source_url": "https://api.sleeper.com/projections/nfl/2026/15?season_type=regular&position%5B%5D=QB&position%5B%5D=RB&position%5B%5D=WR&position%5B%5D=TE&position%5B%5D=FLEX&position%5B%5D=K&position%5B%5D=DEF",
   "status": "ok",
-  "week": 14
+  "week": 15
 }

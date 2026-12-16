@@ -3,43 +3,43 @@
 IDP values use this league's exact Sleeper scoring. Before 2026 games exist, 2025 league-scored production is a labeled baseline proxy; the feed automatically switches to 2026 regular-season data after kickoff.
 
 ## DL
-- Arvell Reese (NYG) — 19.17 proxy pts/g; tackles 5.0 solo + 3.42 ast; sacks 0.38; PD 0.5
 - Quinnen Williams (DAL) — 17.88 proxy pts/g; tackles 2.77 solo + 2.08 ast; sacks 0.69; PD 0.15
-- George Karlaftis (KC) — 16.03 proxy pts/g; tackles 1.67 solo + 1.83 ast; sacks 0.75; PD 0.92
-- Jeffery Simmons (CHI) — 14.59 proxy pts/g; tackles 2.67 solo + 2.0 ast; sacks 0.83; PD 0.42
-- Mike Green (BAL) — 13.17 proxy pts/g; tackles 2.0 solo + 1.45 ast; sacks 0.91; PD 0.0
+- Arvell Reese (NYG) — 16.21 proxy pts/g; tackles 5.0 solo + 3.46 ast; sacks 0.35; PD 0.46
+- Boye Mafe (CIN) — 15.85 proxy pts/g; tackles 2.38 solo + 1.08 ast; sacks 1.04; PD 0.15
+- George Karlaftis (KC) — 15.15 proxy pts/g; tackles 1.69 solo + 1.92 ast; sacks 0.73; PD 0.92
+- Mike Green (BAL) — 14.03 proxy pts/g; tackles 2.25 solo + 1.5 ast; sacks 0.83; PD 0.0
+- Jeffery Simmons (CHI) — 13.98 proxy pts/g; tackles 2.69 solo + 2.0 ast; sacks 0.77; PD 0.54
+- Chop Robinson (MIA) — 13.03 proxy pts/g; tackles 1.75 solo + 1.25 ast; sacks 0.58; PD 0.25
 - Jalen Redmond (MIN) — 12.98 proxy pts/g; tackles 2.23 solo + 1.31 ast; sacks 0.38; PD 0.38
-- Boye Mafe (CIN) — 12.93 proxy pts/g; tackles 1.83 solo + 1.08 ast; sacks 1.04; PD 0.17
-- Will Anderson Jr. (HOU) — 12.9 proxy pts/g; tackles 2.09 solo + 1.82 ast; sacks 1.05; PD 0.09
-- Jalen Carter (PHI) — 12.17 proxy pts/g; tackles 1.42 solo + 1.33 ast; sacks 0.5; PD 0.42
-- Maxx Crosby (LV) — 11.97 proxy pts/g; tackles 1.58 solo + 1.5 ast; sacks 0.46; PD 0.25
-- T.J. Watt (PIT) — 11.88 proxy pts/g; tackles 1.82 solo + 1.0 ast; sacks 0.77; PD 0.36
-- Chop Robinson (MIA) — 11.63 proxy pts/g; tackles 1.73 solo + 1.18 ast; sacks 0.55; PD 0.18
+- Will Anderson Jr. (HOU) — 12.43 proxy pts/g; tackles 2.0 solo + 1.83 ast; sacks 0.96; PD 0.08
+- Josh Hines-Allen (JAX) — 11.71 proxy pts/g; tackles 1.77 solo + 2.0 ast; sacks 0.42; PD 0.31
+- DJ Wonnum (DET) — 11.36 proxy pts/g; tackles 2.0 solo + 0.9 ast; sacks 0.9; PD 0.2
+- Micah Parsons (GB) — 11.33 proxy pts/g; tackles 2.0 solo + 0.0 ast; sacks 1.0; PD 0.0
 
 ## LB
 - Blake Cashman (MIN) — 22.96 proxy pts/g; tackles 4.7 solo + 4.4 ast; sacks 0.55; PD 0.9
-- Nakobe Dean (LV) — 20.43 proxy pts/g; tackles 4.83 solo + 5.58 ast; sacks 0.21; PD 0.33
-- Alex Singleton (DEN) — 18.91 proxy pts/g; tackles 4.92 solo + 6.25 ast; sacks 0.33; PD 0.25
-- Jacob Rodriguez (MIA) — 18.52 proxy pts/g; tackles 4.5 solo + 4.92 ast; sacks 0.17; PD 0.17
-- Nick Bolton (KC) — 18.33 proxy pts/g; tackles 4.67 solo + 5.08 ast; sacks 0.08; PD 0.25
-- Josiah Trotter (TB) — 17.65 proxy pts/g; tackles 5.18 solo + 4.64 ast; sacks 0.14; PD 0.36
-- Ty'Ron Hopper (GB) — 17.64 proxy pts/g; tackles 2.6 solo + 2.4 ast; sacks 0.2; PD 0.8
+- Nakobe Dean (LV) — 20.84 proxy pts/g; tackles 5.08 solo + 5.31 ast; sacks 0.19; PD 0.31
+- Josiah Trotter (TB) — 18.99 proxy pts/g; tackles 4.92 solo + 4.67 ast; sacks 0.17; PD 0.42
+- Jacob Rodriguez (MIA) — 18.21 proxy pts/g; tackles 4.31 solo + 5.0 ast; sacks 0.15; PD 0.23
+- Alex Singleton (DEN) — 18.11 proxy pts/g; tackles 4.85 solo + 6.31 ast; sacks 0.31; PD 0.31
+- Anthony Hill Jr. (TEN) — 17.71 proxy pts/g; tackles 4.83 solo + 5.25 ast; sacks 0.08; PD 0.25
+- Ernest Jones IV (SEA) — 17.55 proxy pts/g; tackles 4.62 solo + 4.85 ast; sacks 0.23; PD 0.77
+- Nick Bolton (KC) — 17.27 proxy pts/g; tackles 4.69 solo + 5.0 ast; sacks 0.08; PD 0.23
 - Mack Wilson Sr. (ARI) — 17.06 proxy pts/g; tackles 3.15 solo + 3.77 ast; sacks 0.0; PD 0.54
-- Dre Greenlaw (SF) — 17.04 proxy pts/g; tackles 3.8 solo + 4.2 ast; sacks 0.05; PD 0.3
-- Ernest Jones IV (SEA) — 17.01 proxy pts/g; tackles 4.67 solo + 4.92 ast; sacks 0.25; PD 0.67
-- Quincy Williams (CLE) — 16.96 proxy pts/g; tackles 4.0 solo + 3.0 ast; sacks 0.17; PD 0.42
-- Anthony Hill Jr. (TEN) — 16.96 proxy pts/g; tackles 4.55 solo + 5.45 ast; sacks 0.0; PD 0.27
+- Ty'Ron Hopper (GB) — 17.05 proxy pts/g; tackles 2.64 solo + 2.27 ast; sacks 0.18; PD 0.73
+- Payton Wilson (PIT) — 16.31 proxy pts/g; tackles 4.46 solo + 4.46 ast; sacks 0.08; PD 0.31
+- Sonny Styles (WAS) — 16.3 proxy pts/g; tackles 3.69 solo + 4.54 ast; sacks 0.08; PD 0.62
 
 ## DB
-- Evan Williams (GB) — 17.21 proxy pts/g; tackles 5.17 solo + 3.33 ast; sacks 0.08; PD 0.67
-- Jeremy Reaves (WAS) — 16.99 proxy pts/g; tackles 4.25 solo + 2.83 ast; sacks 0.0; PD 0.58
-- Quentin Lake (LAR) — 16.83 proxy pts/g; tackles 4.0 solo + 2.75 ast; sacks 0.0; PD 1.17
-- Jessie Bates III (JAX) — 15.41 proxy pts/g; tackles 4.0 solo + 2.5 ast; sacks 0.08; PD 0.42
-- Amani Hooker (BUF) — 15.37 proxy pts/g; tackles 3.82 solo + 2.09 ast; sacks 0.0; PD 0.91
-- Ji'Ayir Brown (SF) — 15.23 proxy pts/g; tackles 3.33 solo + 2.33 ast; sacks 0.0; PD 0.67
-- Nick Cross (WAS) — 14.99 proxy pts/g; tackles 3.33 solo + 2.33 ast; sacks 0.06; PD 0.56
-- Xavier McKinney (GB) — 14.85 proxy pts/g; tackles 2.75 solo + 1.75 ast; sacks 0.08; PD 0.67
-- Tykee Smith (TB) — 14.79 proxy pts/g; tackles 3.25 solo + 2.67 ast; sacks 0.0; PD 0.5
-- Roger McCreary (DET) — 14.77 proxy pts/g; tackles 3.33 solo + 1.33 ast; sacks 0.08; PD 1.25
-- Jaylon Johnson (CHI) — 14.69 proxy pts/g; tackles 3.09 solo + 0.73 ast; sacks 0.09; PD 0.55
-- Kyle Hamilton (BAL) — 14.63 proxy pts/g; tackles 4.58 solo + 2.33 ast; sacks 0.0; PD 0.5
+- Jeremy Reaves (WAS) — 18.15 proxy pts/g; tackles 4.23 solo + 3.31 ast; sacks 0.0; PD 0.54
+- Ji'Ayir Brown (SF) — 17.54 proxy pts/g; tackles 3.46 solo + 2.38 ast; sacks 0.0; PD 0.69
+- Tykee Smith (TB) — 17.33 proxy pts/g; tackles 3.62 solo + 2.69 ast; sacks 0.0; PD 0.46
+- Xavier McKinney (GB) — 16.79 proxy pts/g; tackles 3.0 solo + 1.69 ast; sacks 0.08; PD 0.69
+- Quentin Lake (LAR) — 16.79 proxy pts/g; tackles 4.15 solo + 2.77 ast; sacks 0.08; PD 1.08
+- Kyle Hamilton (BAL) — 15.79 proxy pts/g; tackles 4.69 solo + 2.38 ast; sacks 0.0; PD 0.54
+- Evan Williams (GB) — 15.66 proxy pts/g; tackles 4.92 solo + 3.31 ast; sacks 0.08; PD 0.62
+- Keisean Nixon (GB) — 14.6 proxy pts/g; tackles 4.23 solo + 1.46 ast; sacks 0.04; PD 0.92
+- Will Lee III (CAR) — 14.57 proxy pts/g; tackles 3.73 solo + 1.82 ast; sacks 0.0; PD 1.0
+- Jessie Bates III (JAX) — 14.5 proxy pts/g; tackles 3.85 solo + 2.46 ast; sacks 0.08; PD 0.38
+- Brian Branch (DET) — 14.42 proxy pts/g; tackles 3.38 solo + 2.25 ast; sacks 0.0; PD 0.75
+- Ar'Darius Washington (NYG) — 14.31 proxy pts/g; tackles 3.08 solo + 1.42 ast; sacks 0.0; PD 0.83

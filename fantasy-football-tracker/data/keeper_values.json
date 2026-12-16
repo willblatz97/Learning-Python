@@ -1586,23 +1586,6 @@
       "keeper_cost_source": "FA/default round",
       "keeper_eligible": true,
       "keeper_round": 7,
-      "keeper_value_score": 14.3,
-      "league_id": "1359546418284494848",
-      "market_round": 8,
-      "nfl_team": "NYG",
-      "player": "Malachi Fields",
-      "player_id": "13285",
-      "position": "WR",
-      "redraft_ecr": 94.8,
-      "roster_id": "4",
-      "round_surplus": -1,
-      "valuation_role": "secondary tiebreaker only"
-    },
-    {
-      "is_my_roster": "False",
-      "keeper_cost_source": "FA/default round",
-      "keeper_eligible": true,
-      "keeper_round": 7,
       "keeper_value_score": 14.2,
       "league_id": "1359546418284494848",
       "market_round": 9,
@@ -1701,6 +1684,23 @@
       "valuation_role": "secondary tiebreaker only"
     },
     {
+      "is_my_roster": "True",
+      "keeper_cost_source": "FA/default round",
+      "keeper_eligible": true,
+      "keeper_round": 7,
+      "keeper_value_score": 13.9,
+      "league_id": "1359546418284494848",
+      "market_round": 9,
+      "nfl_team": "MIN",
+      "player": "T.J. Hockenson",
+      "player_id": "5844",
+      "position": "TE",
+      "redraft_ecr": 101.2,
+      "roster_id": "1",
+      "round_surplus": -2,
+      "valuation_role": "secondary tiebreaker only"
+    },
+    {
       "is_my_roster": "False",
       "keeper_cost_source": "draft round",
       "keeper_eligible": true,
@@ -1715,23 +1715,6 @@
       "redraft_ecr": 101.4,
       "roster_id": "2",
       "round_surplus": -3,
-      "valuation_role": "secondary tiebreaker only"
-    },
-    {
-      "is_my_roster": "False",
-      "keeper_cost_source": "FA/default round",
-      "keeper_eligible": true,
-      "keeper_round": 7,
-      "keeper_value_score": 13.9,
-      "league_id": "1359546418284494848",
-      "market_round": 9,
-      "nfl_team": "MIN",
-      "player": "T.J. Hockenson",
-      "player_id": "5844",
-      "position": "TE",
-      "redraft_ecr": 101.2,
-      "roster_id": "2",
-      "round_surplus": -2,
       "valuation_role": "secondary tiebreaker only"
     },
     {
@@ -1974,23 +1957,6 @@
     },
     {
       "is_my_roster": "False",
-      "keeper_cost_source": "FA/default round",
-      "keeper_eligible": true,
-      "keeper_round": 7,
-      "keeper_value_score": 12.4,
-      "league_id": "1359546418284494848",
-      "market_round": 11,
-      "nfl_team": "WAS",
-      "player": "Brandon Aiyuk",
-      "player_id": "6803",
-      "position": "WR",
-      "redraft_ecr": 126.33,
-      "roster_id": "3",
-      "round_surplus": -4,
-      "valuation_role": "secondary tiebreaker only"
-    },
-    {
-      "is_my_roster": "False",
       "keeper_cost_source": "draft round",
       "keeper_eligible": true,
       "keeper_round": 8,
@@ -2092,23 +2058,6 @@
       "valuation_role": "secondary tiebreaker only"
     },
     {
-      "is_my_roster": "True",
-      "keeper_cost_source": "FA/default round",
-      "keeper_eligible": true,
-      "keeper_round": 7,
-      "keeper_value_score": 11.4,
-      "league_id": "1359546418284494848",
-      "market_round": 12,
-      "nfl_team": "LV",
-      "player": "Michael Mayer",
-      "player_id": "9482",
-      "position": "TE",
-      "redraft_ecr": 143.5,
-      "roster_id": "1",
-      "round_surplus": -5,
-      "valuation_role": "secondary tiebreaker only"
-    },
-    {
       "is_my_roster": "False",
       "keeper_cost_source": "FA/default round",
       "keeper_eligible": true,
@@ -2121,6 +2070,23 @@
       "player_id": "11557",
       "position": "QB",
       "redraft_ecr": 142.6,
+      "roster_id": "2",
+      "round_surplus": -5,
+      "valuation_role": "secondary tiebreaker only"
+    },
+    {
+      "is_my_roster": "False",
+      "keeper_cost_source": "FA/default round",
+      "keeper_eligible": true,
+      "keeper_round": 7,
+      "keeper_value_score": 11.4,
+      "league_id": "1359546418284494848",
+      "market_round": 12,
+      "nfl_team": "LV",
+      "player": "Michael Mayer",
+      "player_id": "9482",
+      "position": "TE",
+      "redraft_ecr": 143.5,
       "roster_id": "2",
       "round_surplus": -5,
       "valuation_role": "secondary tiebreaker only"
@@ -2190,6 +2156,23 @@
       "position": "TE",
       "redraft_ecr": 156.4,
       "roster_id": "11",
+      "round_surplus": -7,
+      "valuation_role": "secondary tiebreaker only"
+    },
+    {
+      "is_my_roster": "False",
+      "keeper_cost_source": "FA/default round",
+      "keeper_eligible": true,
+      "keeper_round": 7,
+      "keeper_value_score": 10.5,
+      "league_id": "1359546418284494848",
+      "market_round": 14,
+      "nfl_team": "TEN",
+      "player": "Elic Ayomanor",
+      "player_id": "12499",
+      "position": "WR",
+      "redraft_ecr": 158.0,
+      "roster_id": "3",
       "round_surplus": -7,
       "valuation_role": "secondary tiebreaker only"
     },
@@ -2283,14 +2266,31 @@
       "keeper_cost_source": "FA/default round",
       "keeper_eligible": true,
       "keeper_round": 7,
-      "keeper_value_score": 9.5,
+      "keeper_value_score": 9.6,
       "league_id": "1359546418284494848",
       "market_round": 15,
-      "nfl_team": "CIN",
-      "player": "Samaje Perine",
-      "player_id": "4147",
+      "nfl_team": "SF",
+      "player": "Kaelon Black",
+      "player_id": "13414",
       "position": "RB",
-      "redraft_ecr": 175.6,
+      "redraft_ecr": 173.4,
+      "roster_id": "5",
+      "round_surplus": -8,
+      "valuation_role": "secondary tiebreaker only"
+    },
+    {
+      "is_my_roster": "False",
+      "keeper_cost_source": "FA/default round",
+      "keeper_eligible": true,
+      "keeper_round": 7,
+      "keeper_value_score": 9.4,
+      "league_id": "1359546418284494848",
+      "market_round": 15,
+      "nfl_team": "CLE",
+      "player": "Dylan Sampson",
+      "player_id": "12469",
+      "position": "RB",
+      "redraft_ecr": 177.2,
       "roster_id": "8",
       "round_surplus": -8,
       "valuation_role": "secondary tiebreaker only"
@@ -2310,6 +2310,23 @@
       "redraft_ecr": 182.25,
       "roster_id": "4",
       "round_surplus": -9,
+      "valuation_role": "secondary tiebreaker only"
+    },
+    {
+      "is_my_roster": "False",
+      "keeper_cost_source": "draft round",
+      "keeper_eligible": true,
+      "keeper_round": 13,
+      "keeper_value_score": 8.9,
+      "league_id": "1359546418284494848",
+      "market_round": 16,
+      "nfl_team": "JAX",
+      "player": "Chris Rodriguez Jr.",
+      "player_id": "10219",
+      "position": "RB",
+      "redraft_ecr": 185.2,
+      "roster_id": "4",
+      "round_surplus": -3,
       "valuation_role": "secondary tiebreaker only"
     },
     {
@@ -2500,6 +2517,23 @@
       "valuation_role": "secondary tiebreaker only"
     },
     {
+      "is_my_roster": "True",
+      "keeper_cost_source": "FA/default round",
+      "keeper_eligible": true,
+      "keeper_round": 7,
+      "keeper_value_score": 4.8,
+      "league_id": "1359546418284494848",
+      "market_round": 17,
+      "nfl_team": "TB",
+      "player": "Sean Tucker",
+      "player_id": "9506",
+      "position": "RB",
+      "redraft_ecr": 252.6,
+      "roster_id": "1",
+      "round_surplus": -10,
+      "valuation_role": "secondary tiebreaker only"
+    },
+    {
       "is_my_roster": "False",
       "keeper_cost_source": "FA/default round",
       "keeper_eligible": true,
@@ -2651,23 +2685,6 @@
       "roster_id": "12",
       "round_surplus": null,
       "valuation_role": "secondary tiebreaker only"
-    },
-    {
-      "is_my_roster": "True",
-      "keeper_cost_source": "not keeper eligible",
-      "keeper_eligible": false,
-      "keeper_round": null,
-      "keeper_value_score": 0.0,
-      "league_id": "1359546418284494848",
-      "market_round": null,
-      "nfl_team": "PIT",
-      "player": "Payton Wilson",
-      "player_id": "11727",
-      "position": "LB",
-      "redraft_ecr": 13.5,
-      "roster_id": "1",
-      "round_surplus": null,
-      "valuation_role": "redraft-only; keeper ignored"
     },
     {
       "is_my_roster": "True",
@@ -3656,7 +3673,13 @@
       "valuation_role": "redraft-only; keeper ignored"
     }
   ],
-  "keeper_pick_collision_flags": [],
+  "keeper_pick_collision_flags": [
+    {
+      "keeper_round": 6,
+      "note": "No pick currently controlled in this keeper round; confirm league enforcement before trading around this slot.",
+      "season": 2027
+    }
+  ],
   "league": "12-Team 2-Keeper \u2014 League Is Rigged V2",
   "league_id": "1359546418284494848",
   "my_future_pick_inventory": [
@@ -3794,12 +3817,6 @@
     },
     {
       "original_roster_id": "1",
-      "round": 6,
-      "season": 2027,
-      "source": "own"
-    },
-    {
-      "original_roster_id": "1",
       "round": 7,
       "season": 2027,
       "source": "own"
@@ -3821,6 +3838,12 @@
       "round": 10,
       "season": 2027,
       "source": "own"
+    },
+    {
+      "original_roster_id": "2",
+      "round": 10,
+      "season": 2027,
+      "source": "acquired"
     },
     {
       "original_roster_id": "1",
@@ -4123,6 +4146,23 @@
     },
     {
       "is_my_roster": "True",
+      "keeper_cost_source": "FA/default round",
+      "keeper_eligible": true,
+      "keeper_round": 7,
+      "keeper_value_score": 13.9,
+      "league_id": "1359546418284494848",
+      "market_round": 9,
+      "nfl_team": "MIN",
+      "player": "T.J. Hockenson",
+      "player_id": "5844",
+      "position": "TE",
+      "redraft_ecr": 101.2,
+      "roster_id": "1",
+      "round_surplus": -2,
+      "valuation_role": "secondary tiebreaker only"
+    },
+    {
+      "is_my_roster": "True",
       "keeper_cost_source": "draft round",
       "keeper_eligible": true,
       "keeper_round": 3,
@@ -4151,23 +4191,6 @@
       "player_id": "9484",
       "position": "TE",
       "redraft_ecr": 113.6,
-      "roster_id": "1",
-      "round_surplus": -5,
-      "valuation_role": "secondary tiebreaker only"
-    },
-    {
-      "is_my_roster": "True",
-      "keeper_cost_source": "FA/default round",
-      "keeper_eligible": true,
-      "keeper_round": 7,
-      "keeper_value_score": 11.4,
-      "league_id": "1359546418284494848",
-      "market_round": 12,
-      "nfl_team": "LV",
-      "player": "Michael Mayer",
-      "player_id": "9482",
-      "position": "TE",
-      "redraft_ecr": 143.5,
       "roster_id": "1",
       "round_surplus": -5,
       "valuation_role": "secondary tiebreaker only"
@@ -4210,6 +4233,6 @@
     "max_keepers": 2,
     "notes": "This is a redraft league with a small keeper overlay, not a dynasty league. Current-season production, role, health, weekly scoring and replacement value must dominate every decision. Keeper surplus is only a secondary tiebreaker for QB/RB/WR/TE. IDP players are evaluated strictly for current-season redraft value and are not keeper candidates. Keepers retain their face-value draft round in future seasons. A free-agent pickup becomes a Round 7 keeper. Drake Maye is a Round 14 keeper. Future draft picks are tradable and may be used as trade currency. The league uses 1 DL, 1 LB, and 1 DB, with no team-defense slot."
   },
-  "status": "in_season",
+  "status": "post_season",
   "valuation_note": "Redraft-first policy: keeper value is informational and only a secondary tiebreaker for QB/RB/WR/TE. It does not feed weekly projections, roster power or projected finish. IDP is redraft-only and receives zero keeper value."
 }

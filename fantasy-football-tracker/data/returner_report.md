@@ -13,17 +13,20 @@ Current KR/PR role + 2025 return baseline. Dual-role status uses Sleeper offensi
 - Ronnie Rivers (RB LAR) — KR; offensive depth RB 3; proj return yds 69.7/g; HIGH confidence
 - Keaton Mitchell (RB LAC) — KR; offensive depth RB 2; proj return yds 45.5/g; HIGH confidence
 - Rashid Shaheed (WR SEA) — KR+PR; offensive depth RWR 3; proj return yds 43.6/g; HIGH confidence
-- Ameer Abdullah (RB JAX) — KR+PR; offensive depth RB 3; proj return yds 43.3/g; HIGH confidence
-- Sean Tucker (RB TB) — KR; offensive depth RB 3; proj return yds 35.1/g; HIGH confidence
+- Ameer Abdullah (RB JAX) — KR+PR; offensive depth RB 2; proj return yds 43.3/g; HIGH confidence
+- Sean Tucker (RB TB) — KR; offensive depth RB 3; proj return yds 35.1/g; HIGH confidence; yours: 10-Team Redraft — Big Tiger Takeover | 12-Team 2-Keeper — League Is Rigged V2
 - Anthony Gould (WR IND) — KR+PR; offensive depth SWR 2; proj return yds 32.5/g; HIGH confidence
 - Deebo Samuel Sr. (WR SF) — KR; offensive depth SWR 2; proj return yds 28.2/g; HIGH confidence
 - Trevor Etienne (RB CAR) — KR+PR; offensive depth RB 3; proj return yds 24.7/g; HIGH confidence
 - Emmett Johnson (RB KC) — KR+PR; offensive depth RB 2; proj return yds 22.0/g; MEDIUM confidence; yours: 10-Team Dynasty — Dynasty V2 | 10-Team Redraft — Big Tiger Takeover
-- Jaylen Wright (RB MIA) — KR; offensive depth RB 2; proj return yds 22.0/g; MEDIUM confidence
+- Rachaad White (RB WAS) — KR+PR; offensive depth RB 3; proj return yds 22.0/g; MEDIUM confidence
+- Jaylen Wright (RB MIA) — KR; offensive depth RB 1; proj return yds 22.0/g; MEDIUM confidence
 - Raheim Sanders (RB CLE) — KR; offensive depth RB 2; proj return yds 22.0/g; MEDIUM confidence; yours: 12-Team Dynasty — One League to Rule Them All
+- Devontez Walker (WR BAL) — KR; offensive depth RWR 3; proj return yds 22.0/g; MEDIUM confidence
 - Kalif Raymond (WR CHI) — KR+PR; offensive depth SWR 3; proj return yds 17.7/g; HIGH confidence
-- Kevin Coleman Jr. (WR MIA) — KR+PR; offensive depth SWR 3; proj return yds 9.8/g; MEDIUM confidence
 - Isaiah Davis (RB NYJ) — KR+PR; offensive depth RB 3; proj return yds 7.1/g; HIGH confidence
+- Tez Johnson (WR TB) — KR+PR; offensive depth SWR 3; proj return yds 7.0/g; MEDIUM confidence
+- Kevin Coleman Jr. (WR MIA) — KR+PR; offensive depth SWR 3; proj return yds 7.0/g; MEDIUM confidence
 - Julius Chestnut (RB TEN) — KR; offensive depth RB 3; proj return yds 5.1/g; HIGH confidence
 - Khalil Herbert (RB ATL) — KR; offensive depth RB 2; proj return yds 4.4/g; HIGH confidence
 - Josh Downs (WR KC) — PR; offensive depth LWR 2; proj return yds 4.2/g; HIGH confidence; yours: 12-Team Dynasty — One League to Rule Them All
@@ -32,7 +35,6 @@ Current KR/PR role + 2025 return baseline. Dual-role status uses Sleeper offensi
 ### 18-Team Chopped — Surviving the Chamber
 - KaVontae Turpin — +12.46 return pts/g (KR+PR, HIGH) — FA
 - Myles Price — +11.1 return pts/g (KR+PR, HIGH) — FA
-- Luke McCaffrey — +8.54 return pts/g (KR+PR, HIGH) — FA
 - Greg Dortch — +8.3 return pts/g (KR+PR, HIGH) — FA
 - DeAndre Carter — +8.25 return pts/g (KR+PR, HIGH) — FA
 - Ke'Shawn Williams — +7.59 return pts/g (KR+PR, HIGH) — FA
@@ -50,3 +52,4 @@ Current KR/PR role + 2025 return baseline. Dual-role status uses Sleeper offensi
 - Sean Tucker — +3.51 return pts/g (KR + OFF, HIGH) — FA
 - Anthony Gould — +3.25 return pts/g (KR+PR + OFF, HIGH) — FA
 - Barion Brown — +2.9 return pts/g (KR+PR, MEDIUM) — FA
+- Dohnte Meyers — +2.9 return pts/g (KR+PR, MEDIUM) — FA
