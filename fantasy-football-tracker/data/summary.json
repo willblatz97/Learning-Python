@@ -1,5 +1,5 @@
 {
-  "all_ownership_rows": 1128,
+  "all_ownership_rows": 1127,
   "configured_leagues": 5,
   "league_names": {
     "1359546418284494848": "League Is Rigged V2",
@@ -30,9 +30,9 @@
     "season_type": "regular",
     "week": 15
   },
-  "owned_player_rows": 101,
+  "owned_player_rows": 99,
   "sleeper_user_id": "779583277362245632",
   "sleeper_username": "blatzzy",
-  "snapshot_utc": "2026-12-16T09:42:40+00:00",
-  "transactions_rows": 67
+  "snapshot_utc": "2026-12-19T17:24:55+00:00",
+  "transactions_rows": 87
 }

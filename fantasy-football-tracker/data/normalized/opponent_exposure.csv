@@ -2,18 +2,18 @@ player_id,full_name,position,nfl_team,opponent_leagues,injury_status
 4034,Christian McCaffrey,RB,SF,2,
 7569,Nico Collins,WR,HOU,2,
 4881,Lamar Jackson,QB,BAL,2,IR
-11564,Drake Maye,QB,NE,1,Out
 11646,Jalen Coker,WR,CAR,1,
 12506,Harold Fannin Jr.,TE,CLE,1,
 13294,Makai Lemon,WR,PHI,1,
 13346,Denzel Boston,WR,CLE,1,Questionable
+1373,Geno Smith,QB,NYJ,1,
 1433,Brandon McManus,K,LAR,1,
 3214,Hunter Henry,TE,NE,1,
-4147,Samaje Perine,RB,CIN,1,
+4147,Samaje Perine,RB,CIN,1,Questionable
 6790,D'Andre Swift,RB,CHI,1,
-7523,Trevor Lawrence,QB,JAX,1,Questionable
-7611,Rhamondre Stevenson,RB,NE,1,
-9487,Parker Washington,WR,JAX,1,Questionable
+7523,Trevor Lawrence,QB,JAX,1,Out
+7611,Rhamondre Stevenson,RB,NE,1,Questionable
+9487,Parker Washington,WR,JAX,1,
 SEA,Seattle Seahawks,DEF,SEA,1,
 10232,Michael Wilson,WR,ARI,1,IR
 11565,J.J. McCarthy,QB,NYG,1,
@@ -21,8 +21,8 @@ SEA,Seattle Seahawks,DEF,SEA,1,
 11620,Rome Odunze,WR,CHI,1,
 11627,Troy Franklin,WR,DEN,1,
 11638,Ricky Pearsall,WR,SF,1,IR
-11647,Kimani Vidal,RB,LAC,1,Doubtful
-12509,Tre' Harris,WR,LAC,1,Questionable
+11647,Kimani Vidal,RB,LAC,1,Out
+12509,Tre' Harris,WR,LAC,1,Out
 12547,Kyle Williams,WR,NE,1,
 13274,Germie Bernard,WR,PIT,1,
 13308,Bauer Sharp,TE,TB,1,
@@ -46,6 +46,7 @@ SEA,Seattle Seahawks,DEF,SEA,1,
 10236,Dalton Kincaid,TE,BUF,1,
 11685,Kamari Lassiter,DB,HOU,1,
 11834,Devaughn Vele,WR,NO,1,
+12617,Demetrius Knight Jr.,LB,CIN,1,
 13376,Caleb Downs,DB,DAL,1,
 1466,Travis Kelce,TE,KC,1,
 3294,Dak Prescott,QB,DAL,1,
@@ -56,6 +57,5 @@ SEA,Seattle Seahawks,DEF,SEA,1,
 6118,Quinnen Williams,DT,DAL,1,
 7547,Amon-Ra St. Brown,WR,DET,1,
 7726,Derrick Barnes,LB,DET,1,
-8136,Rachaad White,RB,WAS,1,
 9226,De'Von Achane,RB,MIA,1,IR
 9228,Bryce Young,QB,CAR,1,

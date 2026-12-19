@@ -1,84 +1,64 @@
 snapshot_utc,target_sleeper_id,target_player,target_team,target_position,source_sleeper_id,source_player,source_team,source_position,ripple_points,side,confidence,reason
-2026-12-16T09:43:13+00:00,11648,Kedon Slovis,ARI,QB,13272,Carson Beck,ARI,QB,0.54,OFFENSE,HIGH,QB1 QUESTIONABLE/DNP: QB2 becomes relevant
-2026-12-16T09:43:13+00:00,13670,Harrison Wallace III,ARI,WR,13272,Carson Beck,ARI,QB,-0.2,OFFENSE,MEDIUM,QB1 QUESTIONABLE/DNP: pass-catcher efficiency risk with backup QB
-2026-12-16T09:43:13+00:00,13297,Reggie Virgil,ARI,WR,13272,Carson Beck,ARI,QB,-0.2,OFFENSE,MEDIUM,QB1 QUESTIONABLE/DNP: pass-catcher efficiency risk with backup QB
-2026-12-16T09:43:13+00:00,8130,Trey McBride,ARI,TE,13272,Carson Beck,ARI,QB,-0.2,OFFENSE,MEDIUM,QB1 QUESTIONABLE/DNP: pass-catcher efficiency risk with backup QB
-2026-12-16T09:43:13+00:00,5846,DK Metcalf,PIT,WR,11656,Nate Wiggins,BAL,CB,0.45,DEFENSE,MEDIUM,Opponent CB1 QUESTIONABLE/DNP: projected WR1 coverage matchup improves (not confirmed shadow)
-2026-12-16T09:43:13+00:00,13274,Germie Bernard,PIT,WR,11656,Nate Wiggins,BAL,CB,0.18,DEFENSE,MEDIUM,Opponent CB1 QUESTIONABLE/DNP: secondary WR matchup improves
-2026-12-16T09:43:13+00:00,12517,Colston Loveland,CHI,TE,7627,Greg Rousseau,BUF,LB,0.25,DEFENSE,MEDIUM,Starting linebacker QUESTIONABLE/DNP: TE coverage improves
-2026-12-16T09:43:13+00:00,6790,D'Andre Swift,CHI,RB,7627,Greg Rousseau,BUF,LB,0.16,DEFENSE,MEDIUM,Starting linebacker QUESTIONABLE/DNP: RB run/checkdown environment improves
-2026-12-16T09:43:13+00:00,4993,Mike Gesicki,CIN,TE,7674,Patrick Jones II,CAR,LB,0.25,DEFENSE,MEDIUM,Starting linebacker QUESTIONABLE/DNP: TE coverage improves
-2026-12-16T09:43:13+00:00,9224,Chase Brown,CIN,RB,7674,Patrick Jones II,CAR,LB,0.16,DEFENSE,MEDIUM,Starting linebacker QUESTIONABLE/DNP: RB run/checkdown environment improves
-2026-12-16T09:43:13+00:00,13322,Sam Roush,CHI,TE,12517,Colston Loveland,CHI,TE,0.85,OFFENSE,HIGH,TE1 OUT/IR: TE2 route/target opportunity rises
-2026-12-16T09:43:13+00:00,11620,Rome Odunze,CHI,WR,12517,Colston Loveland,CHI,TE,0.25,OFFENSE,MEDIUM,TE1 OUT/IR: WR1 target share can rise
-2026-12-16T09:43:13+00:00,4983,DJ Moore,BUF,WR,6314,Cam Lewis,CHI,FS,0.32,DEFENSE,MEDIUM,Starting safety DOUBTFUL: downfield coverage improves
-2026-12-16T09:43:13+00:00,10236,Dalton Kincaid,BUF,TE,6314,Cam Lewis,CHI,FS,0.4,DEFENSE,MEDIUM,Starting safety DOUBTFUL: TE middle/deep matchup improves
-2026-12-16T09:43:13+00:00,12469,Dylan Sampson,CLE,RB,12512,Quinshon Judkins,CLE,RB,0.7,OFFENSE,HIGH,RB1 QUESTIONABLE/DNP: backfield opportunity moves to RB2
-2026-12-16T09:43:13+00:00,12472,Raheim Sanders,CLE,RB,12512,Quinshon Judkins,CLE,RB,0.2,OFFENSE,MEDIUM,RB1 QUESTIONABLE/DNP: secondary backfield opportunity
-2026-12-16T09:43:13+00:00,8207,Tyler Goodson,DAL,RB,7588,Javonte Williams,DAL,RB,0.7,OFFENSE,HIGH,RB1 QUESTIONABLE/DNP: backfield opportunity moves to RB2
-2026-12-16T09:43:13+00:00,8800,Malik Davis,DAL,RB,7588,Javonte Williams,DAL,RB,0.2,OFFENSE,MEDIUM,RB1 QUESTIONABLE/DNP: secondary backfield opportunity
-2026-12-16T09:43:13+00:00,8137,George Pickens,DAL,WR,6786,CeeDee Lamb,DAL,WR,0.5,OFFENSE,HIGH,WR1 QUESTIONABLE/DNP: target concentration rises for next WR
-2026-12-16T09:43:13+00:00,11783,Ryan Flournoy,DAL,WR,6786,CeeDee Lamb,DAL,WR,0.25,OFFENSE,MEDIUM,WR1 QUESTIONABLE/DNP: WR3 role/targets can expand
-2026-12-16T09:43:13+00:00,8110,Jake Ferguson,DAL,TE,6786,CeeDee Lamb,DAL,WR,0.23,OFFENSE,MEDIUM,WR1 QUESTIONABLE/DNP: TE target share can rise
-2026-12-16T09:43:13+00:00,11593,Brevyn Spann-Ford,DAL,TE,8110,Jake Ferguson,DAL,TE,0.38,OFFENSE,HIGH,TE1 QUESTIONABLE/DNP: TE2 route/target opportunity rises
-2026-12-16T09:43:13+00:00,6786,CeeDee Lamb,DAL,WR,8110,Jake Ferguson,DAL,TE,0.11,OFFENSE,MEDIUM,TE1 QUESTIONABLE/DNP: WR1 target share can rise
-2026-12-16T09:43:13+00:00,11586,Blake Corum,LAR,RB,8331,Otito Ogbonnia,DAL,NT,0.2,DEFENSE,MEDIUM,Starting interior DL QUESTIONABLE/DNP: rushing matchup improves
-2026-12-16T09:43:13+00:00,11604,Brock Bowers,LV,TE,7765,Jonathon Cooper,DEN,LB,0.25,DEFENSE,MEDIUM,Starting linebacker QUESTIONABLE/DNP: TE coverage improves
-2026-12-16T09:43:13+00:00,12527,Ashton Jeanty,LV,RB,7765,Jonathon Cooper,DEN,LB,0.16,DEFENSE,MEDIUM,Starting linebacker QUESTIONABLE/DNP: RB run/checkdown environment improves
-2026-12-16T09:43:13+00:00,11729,Sione Vaki,DET,RB,9221,Jahmyr Gibbs,DET,RB,0.7,OFFENSE,HIGH,RB1 QUESTIONABLE/DNP: backfield opportunity moves to RB2
-2026-12-16T09:43:13+00:00,8205,Isiah Pacheco,DET,RB,9221,Jahmyr Gibbs,DET,RB,0.2,OFFENSE,MEDIUM,RB1 QUESTIONABLE/DNP: secondary backfield opportunity
-2026-12-16T09:43:13+00:00,12494,Kyle McCord,MIA,QB,11009,Karl Brooks,GB,EDGE,0.36,DEFENSE,MEDIUM,Top edge rusher DOUBTFUL: QB pressure environment improves
-2026-12-16T09:43:13+00:00,13296,Caleb Douglas,MIA,WR,11009,Karl Brooks,GB,EDGE,0.12,DEFENSE,LOW,Top edge rusher DOUBTFUL: more time helps primary WR routes
-2026-12-16T09:43:13+00:00,9480,Brenton Strange,JAX,TE,8349,Jake Hansen,HOU,LB,0.25,DEFENSE,MEDIUM,Starting linebacker QUESTIONABLE/DNP: TE coverage improves
-2026-12-16T09:43:13+00:00,12490,Bhayshul Tuten,JAX,RB,8349,Jake Hansen,HOU,LB,0.16,DEFENSE,MEDIUM,Starting linebacker QUESTIONABLE/DNP: RB run/checkdown environment improves
-2026-12-16T09:43:13+00:00,12522,Cam Ward,TEN,QB,5067,Arden Key,IND,EDGE,0.2,DEFENSE,MEDIUM,Top edge rusher QUESTIONABLE/DNP: QB pressure environment improves
-2026-12-16T09:43:13+00:00,13279,Carnell Tate,TEN,WR,5067,Arden Key,IND,EDGE,0.07,DEFENSE,LOW,Top edge rusher QUESTIONABLE/DNP: more time helps primary WR routes
-2026-12-16T09:43:13+00:00,12500,Quinn Ewers,JAX,QB,7523,Trevor Lawrence,JAX,QB,0.54,OFFENSE,HIGH,QB1 QUESTIONABLE/DNP: QB2 becomes relevant
-2026-12-16T09:43:13+00:00,9487,Parker Washington,JAX,WR,7523,Trevor Lawrence,JAX,QB,-0.2,OFFENSE,MEDIUM,QB1 QUESTIONABLE/DNP: pass-catcher efficiency risk with backup QB
-2026-12-16T09:43:13+00:00,5947,Jakobi Meyers,JAX,WR,7523,Trevor Lawrence,JAX,QB,-0.2,OFFENSE,MEDIUM,QB1 QUESTIONABLE/DNP: pass-catcher efficiency risk with backup QB
-2026-12-16T09:43:13+00:00,9480,Brenton Strange,JAX,TE,7523,Trevor Lawrence,JAX,QB,-0.2,OFFENSE,MEDIUM,QB1 QUESTIONABLE/DNP: pass-catcher efficiency risk with backup QB
-2026-12-16T09:43:13+00:00,5947,Jakobi Meyers,JAX,WR,9487,Parker Washington,JAX,WR,0.5,OFFENSE,HIGH,WR1 QUESTIONABLE/DNP: target concentration rises for next WR
-2026-12-16T09:43:13+00:00,13394,Josh Cameron,JAX,WR,9487,Parker Washington,JAX,WR,0.25,OFFENSE,MEDIUM,WR1 QUESTIONABLE/DNP: WR3 role/targets can expand
-2026-12-16T09:43:13+00:00,9480,Brenton Strange,JAX,TE,9487,Parker Washington,JAX,WR,0.23,OFFENSE,MEDIUM,WR1 QUESTIONABLE/DNP: TE target share can rise
-2026-12-16T09:43:13+00:00,7591,Justin Fields,KC,QB,4046,Patrick Mahomes,KC,QB,0.54,OFFENSE,HIGH,QB1 QUESTIONABLE/DNP: QB2 becomes relevant
-2026-12-16T09:43:13+00:00,10229,Rashee Rice,KC,WR,4046,Patrick Mahomes,KC,QB,-0.2,OFFENSE,MEDIUM,QB1 QUESTIONABLE/DNP: pass-catcher efficiency risk with backup QB
-2026-12-16T09:43:13+00:00,11624,Xavier Worthy,KC,WR,4046,Patrick Mahomes,KC,QB,-0.2,OFFENSE,MEDIUM,QB1 QUESTIONABLE/DNP: pass-catcher efficiency risk with backup QB
-2026-12-16T09:43:13+00:00,1466,Travis Kelce,KC,TE,4046,Patrick Mahomes,KC,QB,-0.2,OFFENSE,MEDIUM,QB1 QUESTIONABLE/DNP: pass-catcher efficiency risk with backup QB
-2026-12-16T09:43:13+00:00,8127,Charlie Kolar,LAC,TE,4033,David Njoku,LAC,TE,0.38,OFFENSE,HIGH,TE1 QUESTIONABLE/DNP: TE2 route/target opportunity rises
-2026-12-16T09:43:13+00:00,11635,Ladd McConkey,LAC,WR,4033,David Njoku,LAC,TE,0.11,OFFENSE,MEDIUM,TE1 QUESTIONABLE/DNP: WR1 target share can rise
-2026-12-16T09:43:13+00:00,6786,CeeDee Lamb,DAL,WR,12132,Josh Wallace,LAR,CB,0.45,DEFENSE,MEDIUM,Opponent CB1 QUESTIONABLE/DNP: projected WR1 coverage matchup improves (not confirmed shadow)
-2026-12-16T09:43:13+00:00,8137,George Pickens,DAL,WR,12132,Josh Wallace,LAR,CB,0.18,DEFENSE,MEDIUM,Opponent CB1 QUESTIONABLE/DNP: secondary WR matchup improves
-2026-12-16T09:43:13+00:00,11643,Jaylen Wright,MIA,RB,12495,Ollie Gordon II,MIA,RB,1.24,OFFENSE,HIGH,RB1 DOUBTFUL: backfield opportunity moves to RB2
-2026-12-16T09:43:13+00:00,13405,Kaytron Allen,MIA,RB,12495,Ollie Gordon II,MIA,RB,0.36,OFFENSE,MEDIUM,RB1 DOUBTFUL: secondary backfield opportunity
-2026-12-16T09:43:13+00:00,13311,Chris Bell,MIA,WR,13296,Caleb Douglas,MIA,WR,0.5,OFFENSE,HIGH,WR1 QUESTIONABLE/DNP: target concentration rises for next WR
-2026-12-16T09:43:13+00:00,13338,Kevin Coleman Jr.,MIA,WR,13296,Caleb Douglas,MIA,WR,0.25,OFFENSE,MEDIUM,WR1 QUESTIONABLE/DNP: WR3 role/targets can expand
-2026-12-16T09:43:13+00:00,8172,Greg Dulcich,MIA,TE,13296,Caleb Douglas,MIA,WR,0.23,OFFENSE,MEDIUM,WR1 QUESTIONABLE/DNP: TE target share can rise
-2026-12-16T09:43:13+00:00,7547,Amon-Ra St. Brown,DET,WR,7133,Isaiah Rodgers,MIN,CB,0.45,DEFENSE,MEDIUM,Opponent CB1 QUESTIONABLE/DNP: projected WR1 coverage matchup improves (not confirmed shadow)
-2026-12-16T09:43:13+00:00,8148,Jameson Williams,DET,WR,7133,Isaiah Rodgers,MIN,CB,0.18,DEFENSE,MEDIUM,Opponent CB1 QUESTIONABLE/DNP: secondary WR matchup improves
-2026-12-16T09:43:13+00:00,13295,Behren Morton,NE,QB,11292,Tommy DeVito,NE,QB,0.54,OFFENSE,HIGH,QB1 QUESTIONABLE/DNP: QB2 becomes relevant
-2026-12-16T09:43:13+00:00,8121,Romeo Doubs,NE,WR,11292,Tommy DeVito,NE,QB,-0.2,OFFENSE,MEDIUM,QB1 QUESTIONABLE/DNP: pass-catcher efficiency risk with backup QB
-2026-12-16T09:43:13+00:00,4177,Mack Hollins,NE,WR,11292,Tommy DeVito,NE,QB,-0.2,OFFENSE,MEDIUM,QB1 QUESTIONABLE/DNP: pass-catcher efficiency risk with backup QB
-2026-12-16T09:43:13+00:00,3214,Hunter Henry,NE,TE,11292,Tommy DeVito,NE,QB,-0.2,OFFENSE,MEDIUM,QB1 QUESTIONABLE/DNP: pass-catcher efficiency risk with backup QB
-2026-12-16T09:43:13+00:00,11562,Spencer Rattler,NO,QB,12545,Tyler Shough,NO,QB,1.2,OFFENSE,HIGH,QB1 OUT/IR: QB2 becomes relevant
-2026-12-16T09:43:13+00:00,8144,Chris Olave,NO,WR,12545,Tyler Shough,NO,QB,-0.45,OFFENSE,MEDIUM,QB1 OUT/IR: pass-catcher efficiency risk with backup QB
-2026-12-16T09:43:13+00:00,13281,Jordyn Tyson,NO,WR,12545,Tyler Shough,NO,QB,-0.45,OFFENSE,MEDIUM,QB1 OUT/IR: pass-catcher efficiency risk with backup QB
-2026-12-16T09:43:13+00:00,7002,Juwan Johnson,NO,TE,12545,Tyler Shough,NO,QB,-0.45,OFFENSE,MEDIUM,QB1 OUT/IR: pass-catcher efficiency risk with backup QB
-2026-12-16T09:43:13+00:00,13298,KC Concepcion Jr.,CLE,WR,7666,Jevón Holland,NYG,FS,0.18,DEFENSE,MEDIUM,Starting safety QUESTIONABLE/DNP: downfield coverage improves
-2026-12-16T09:43:13+00:00,12506,Harold Fannin Jr.,CLE,TE,7666,Jevón Holland,NYG,FS,0.23,DEFENSE,MEDIUM,Starting safety QUESTIONABLE/DNP: TE middle/deep matchup improves
-2026-12-16T09:43:13+00:00,1339,Zach Ertz,PHI,TE,5022,Dallas Goedert,PHI,TE,0.38,OFFENSE,HIGH,TE1 QUESTIONABLE/DNP: TE2 route/target opportunity rises
-2026-12-16T09:43:13+00:00,7525,DeVonta Smith,PHI,WR,5022,Dallas Goedert,PHI,TE,0.11,OFFENSE,MEDIUM,TE1 QUESTIONABLE/DNP: WR1 target share can rise
-2026-12-16T09:43:13+00:00,9488,Jaxon Smith-Njigba,SEA,WR,3415,Jonathan Jones,PHI,CB,0.45,DEFENSE,MEDIUM,Opponent CB1 QUESTIONABLE/DNP: projected WR1 coverage matchup improves (not confirmed shadow)
-2026-12-16T09:43:13+00:00,8676,Rashid Shaheed,SEA,WR,3415,Jonathan Jones,PHI,CB,0.18,DEFENSE,MEDIUM,Opponent CB1 QUESTIONABLE/DNP: secondary WR matchup improves
-2026-12-16T09:43:13+00:00,4943,Sam Darnold,SEA,QB,10888,Jalen Carter,PHI,EDGE,0.2,DEFENSE,MEDIUM,Top edge rusher QUESTIONABLE/DNP: QB pressure environment improves
-2026-12-16T09:43:13+00:00,9488,Jaxon Smith-Njigba,SEA,WR,10888,Jalen Carter,PHI,EDGE,0.07,DEFENSE,LOW,Top edge rusher QUESTIONABLE/DNP: more time helps primary WR routes
-2026-12-16T09:43:13+00:00,5022,Dallas Goedert,PHI,TE,2064,DeMarcus Lawrence,SEA,LB,0.25,DEFENSE,MEDIUM,Starting linebacker QUESTIONABLE/DNP: TE coverage improves
-2026-12-16T09:43:13+00:00,4866,Saquon Barkley,PHI,RB,2064,DeMarcus Lawrence,SEA,LB,0.16,DEFENSE,MEDIUM,Starting linebacker QUESTIONABLE/DNP: RB run/checkdown environment improves
-2026-12-16T09:43:13+00:00,5872,Deebo Samuel Sr.,SF,WR,2216,Mike Evans,SF,WR,0.5,OFFENSE,HIGH,WR1 QUESTIONABLE/DNP: target concentration rises for next WR
-2026-12-16T09:43:13+00:00,1479,Keenan Allen,SF,WR,2216,Mike Evans,SF,WR,0.25,OFFENSE,MEDIUM,WR1 QUESTIONABLE/DNP: WR3 role/targets can expand
-2026-12-16T09:43:13+00:00,4217,George Kittle,SF,TE,2216,Mike Evans,SF,WR,0.23,OFFENSE,MEDIUM,WR1 QUESTIONABLE/DNP: TE target share can rise
-2026-12-16T09:43:13+00:00,4033,David Njoku,LAC,TE,6056,Dre Greenlaw,SF,LB,0.25,DEFENSE,MEDIUM,Starting linebacker QUESTIONABLE/DNP: TE coverage improves
-2026-12-16T09:43:13+00:00,12507,Omarion Hampton,LAC,RB,6056,Dre Greenlaw,SF,LB,0.16,DEFENSE,MEDIUM,Starting linebacker QUESTIONABLE/DNP: RB run/checkdown environment improves
-2026-12-16T09:43:13+00:00,8144,Chris Olave,NO,WR,6888,Antoine Winfield Jr.,TB,FS,0.18,DEFENSE,MEDIUM,Starting safety QUESTIONABLE/DNP: downfield coverage improves
-2026-12-16T09:43:13+00:00,7002,Juwan Johnson,NO,TE,6888,Antoine Winfield Jr.,TB,FS,0.23,DEFENSE,MEDIUM,Starting safety QUESTIONABLE/DNP: TE middle/deep matchup improves
-2026-12-16T09:43:13+00:00,829,Andy Dalton,ATL,QB,5934,Charles Omenihu,WAS,EDGE,0.2,DEFENSE,MEDIUM,Top edge rusher QUESTIONABLE/DNP: QB pressure environment improves
-2026-12-16T09:43:13+00:00,8112,Drake London,ATL,WR,5934,Charles Omenihu,WAS,EDGE,0.07,DEFENSE,LOW,Top edge rusher QUESTIONABLE/DNP: more time helps primary WR routes
+2026-12-19T17:25:18+00:00,8146,Garrett Wilson,NYJ,WR,13672,Wydett Williams Jr.,ARI,FS,0.18,DEFENSE,MEDIUM,Starting safety QUESTIONABLE/DNP: downfield coverage improves
+2026-12-19T17:25:18+00:00,12498,Mason Taylor,NYJ,TE,13672,Wydett Williams Jr.,ARI,FS,0.23,DEFENSE,MEDIUM,Starting safety QUESTIONABLE/DNP: TE middle/deep matchup improves
+2026-12-19T17:25:18+00:00,5846,DK Metcalf,PIT,WR,11656,Nate Wiggins,BAL,CB,1.0,DEFENSE,MEDIUM,Opponent CB1 OUT/IR: projected WR1 coverage matchup improves (not confirmed shadow)
+2026-12-19T17:25:18+00:00,13274,Germie Bernard,PIT,WR,11656,Nate Wiggins,BAL,CB,0.4,DEFENSE,MEDIUM,Opponent CB1 OUT/IR: secondary WR matchup improves
+2026-12-19T17:25:18+00:00,7600,Pat Freiermuth,PIT,TE,12571,Mike Green,BAL,LB,0.25,DEFENSE,MEDIUM,Starting linebacker QUESTIONABLE/DNP: TE coverage improves
+2026-12-19T17:25:18+00:00,8228,Jaylen Warren,PIT,RB,12571,Mike Green,BAL,LB,0.16,DEFENSE,MEDIUM,Starting linebacker QUESTIONABLE/DNP: RB run/checkdown environment improves
+2026-12-19T17:25:18+00:00,12517,Colston Loveland,CHI,TE,7627,Greg Rousseau,BUF,LB,0.25,DEFENSE,MEDIUM,Starting linebacker QUESTIONABLE/DNP: TE coverage improves
+2026-12-19T17:25:18+00:00,6790,D'Andre Swift,CHI,RB,7627,Greg Rousseau,BUF,LB,0.16,DEFENSE,MEDIUM,Starting linebacker QUESTIONABLE/DNP: RB run/checkdown environment improves
+2026-12-19T17:25:18+00:00,4993,Mike Gesicki,CIN,TE,7674,Patrick Jones II,CAR,LB,0.55,DEFENSE,MEDIUM,Starting linebacker OUT/IR: TE coverage improves
+2026-12-19T17:25:18+00:00,9224,Chase Brown,CIN,RB,7674,Patrick Jones II,CAR,LB,0.35,DEFENSE,MEDIUM,Starting linebacker OUT/IR: RB run/checkdown environment improves
+2026-12-19T17:25:18+00:00,13322,Sam Roush,CHI,TE,12517,Colston Loveland,CHI,TE,0.85,OFFENSE,HIGH,TE1 OUT/IR: TE2 route/target opportunity rises
+2026-12-19T17:25:18+00:00,11620,Rome Odunze,CHI,WR,12517,Colston Loveland,CHI,TE,0.25,OFFENSE,MEDIUM,TE1 OUT/IR: WR1 target share can rise
+2026-12-19T17:25:18+00:00,4983,DJ Moore,BUF,WR,6314,Cam Lewis,CHI,FS,0.4,DEFENSE,MEDIUM,Starting safety OUT/IR: downfield coverage improves
+2026-12-19T17:25:18+00:00,10236,Dalton Kincaid,BUF,TE,6314,Cam Lewis,CHI,FS,0.5,DEFENSE,MEDIUM,Starting safety OUT/IR: TE middle/deep matchup improves
+2026-12-19T17:25:18+00:00,12472,Raheim Sanders,CLE,RB,12512,Quinshon Judkins,CLE,RB,1.55,OFFENSE,HIGH,RB1 OUT/IR: backfield opportunity moves to RB2
+2026-12-19T17:25:18+00:00,12469,Dylan Sampson,CLE,RB,12512,Quinshon Judkins,CLE,RB,0.45,OFFENSE,MEDIUM,RB1 OUT/IR: secondary backfield opportunity
+2026-12-19T17:25:18+00:00,11593,Brevyn Spann-Ford,DAL,TE,8110,Jake Ferguson,DAL,TE,0.38,OFFENSE,HIGH,TE1 QUESTIONABLE/DNP: TE2 route/target opportunity rises
+2026-12-19T17:25:18+00:00,6786,CeeDee Lamb,DAL,WR,8110,Jake Ferguson,DAL,TE,0.11,OFFENSE,MEDIUM,TE1 QUESTIONABLE/DNP: WR1 target share can rise
+2026-12-19T17:25:18+00:00,11604,Brock Bowers,LV,TE,7765,Jonathon Cooper,DEN,LB,0.55,DEFENSE,MEDIUM,Starting linebacker OUT/IR: TE coverage improves
+2026-12-19T17:25:18+00:00,12527,Ashton Jeanty,LV,RB,7765,Jonathon Cooper,DEN,LB,0.35,DEFENSE,MEDIUM,Starting linebacker OUT/IR: RB run/checkdown environment improves
+2026-12-19T17:25:18+00:00,12494,Kyle McCord,MIA,QB,11009,Karl Brooks,GB,EDGE,0.45,DEFENSE,MEDIUM,Top edge rusher OUT/IR: QB pressure environment improves
+2026-12-19T17:25:18+00:00,13296,Caleb Douglas,MIA,WR,11009,Karl Brooks,GB,EDGE,0.15,DEFENSE,LOW,Top edge rusher OUT/IR: more time helps primary WR routes
+2026-12-19T17:25:18+00:00,9480,Brenton Strange,JAX,TE,8349,Jake Hansen,HOU,LB,0.25,DEFENSE,MEDIUM,Starting linebacker QUESTIONABLE/DNP: TE coverage improves
+2026-12-19T17:25:18+00:00,12490,Bhayshul Tuten,JAX,RB,8349,Jake Hansen,HOU,LB,0.16,DEFENSE,MEDIUM,Starting linebacker QUESTIONABLE/DNP: RB run/checkdown environment improves
+2026-12-19T17:25:18+00:00,12522,Cam Ward,TEN,QB,5067,Arden Key,IND,EDGE,0.45,DEFENSE,MEDIUM,Top edge rusher OUT/IR: QB pressure environment improves
+2026-12-19T17:25:18+00:00,13279,Carnell Tate,TEN,WR,5067,Arden Key,IND,EDGE,0.15,DEFENSE,LOW,Top edge rusher OUT/IR: more time helps primary WR routes
+2026-12-19T17:25:18+00:00,12500,Quinn Ewers,JAX,QB,7523,Trevor Lawrence,JAX,QB,1.2,OFFENSE,HIGH,QB1 OUT/IR: QB2 becomes relevant
+2026-12-19T17:25:18+00:00,9487,Parker Washington,JAX,WR,7523,Trevor Lawrence,JAX,QB,-0.45,OFFENSE,MEDIUM,QB1 OUT/IR: pass-catcher efficiency risk with backup QB
+2026-12-19T17:25:18+00:00,5947,Jakobi Meyers,JAX,WR,7523,Trevor Lawrence,JAX,QB,-0.45,OFFENSE,MEDIUM,QB1 OUT/IR: pass-catcher efficiency risk with backup QB
+2026-12-19T17:25:18+00:00,9480,Brenton Strange,JAX,TE,7523,Trevor Lawrence,JAX,QB,-0.45,OFFENSE,MEDIUM,QB1 OUT/IR: pass-catcher efficiency risk with backup QB
+2026-12-19T17:25:18+00:00,6786,CeeDee Lamb,DAL,WR,12132,Josh Wallace,LAR,CB,1.0,DEFENSE,MEDIUM,Opponent CB1 OUT/IR: projected WR1 coverage matchup improves (not confirmed shadow)
+2026-12-19T17:25:18+00:00,8137,George Pickens,DAL,WR,12132,Josh Wallace,LAR,CB,0.4,DEFENSE,MEDIUM,Opponent CB1 OUT/IR: secondary WR matchup improves
+2026-12-19T17:25:18+00:00,11643,Jaylen Wright,MIA,RB,12495,Ollie Gordon II,MIA,RB,0.7,OFFENSE,HIGH,RB1 QUESTIONABLE/DNP: backfield opportunity moves to RB2
+2026-12-19T17:25:18+00:00,13405,Kaytron Allen,MIA,RB,12495,Ollie Gordon II,MIA,RB,0.2,OFFENSE,MEDIUM,RB1 QUESTIONABLE/DNP: secondary backfield opportunity
+2026-12-19T17:25:18+00:00,13121,Ben Yurosek,MIN,TE,5844,T.J. Hockenson,MIN,TE,0.38,OFFENSE,HIGH,TE1 QUESTIONABLE/DNP: TE2 route/target opportunity rises
+2026-12-19T17:25:18+00:00,6794,Justin Jefferson,MIN,WR,5844,T.J. Hockenson,MIN,TE,0.11,OFFENSE,MEDIUM,TE1 QUESTIONABLE/DNP: WR1 target share can rise
+2026-12-19T17:25:18+00:00,13295,Behren Morton,NE,QB,11292,Tommy DeVito,NE,QB,0.54,OFFENSE,HIGH,QB1 QUESTIONABLE/DNP: QB2 becomes relevant
+2026-12-19T17:25:18+00:00,8121,Romeo Doubs,NE,WR,11292,Tommy DeVito,NE,QB,-0.2,OFFENSE,MEDIUM,QB1 QUESTIONABLE/DNP: pass-catcher efficiency risk with backup QB
+2026-12-19T17:25:18+00:00,4177,Mack Hollins,NE,WR,11292,Tommy DeVito,NE,QB,-0.2,OFFENSE,MEDIUM,QB1 QUESTIONABLE/DNP: pass-catcher efficiency risk with backup QB
+2026-12-19T17:25:18+00:00,3214,Hunter Henry,NE,TE,11292,Tommy DeVito,NE,QB,-0.2,OFFENSE,MEDIUM,QB1 QUESTIONABLE/DNP: pass-catcher efficiency risk with backup QB
+2026-12-19T17:25:18+00:00,12491,Corey Kiner,NE,RB,7611,Rhamondre Stevenson,NE,RB,0.7,OFFENSE,HIGH,RB1 QUESTIONABLE/DNP: backfield opportunity moves to RB2
+2026-12-19T17:25:18+00:00,12969,Lan Larison,NE,RB,7611,Rhamondre Stevenson,NE,RB,0.2,OFFENSE,MEDIUM,RB1 QUESTIONABLE/DNP: secondary backfield opportunity
+2026-12-19T17:25:18+00:00,11562,Spencer Rattler,NO,QB,12545,Tyler Shough,NO,QB,1.2,OFFENSE,HIGH,QB1 OUT/IR: QB2 becomes relevant
+2026-12-19T17:25:18+00:00,8144,Chris Olave,NO,WR,12545,Tyler Shough,NO,QB,-0.45,OFFENSE,MEDIUM,QB1 OUT/IR: pass-catcher efficiency risk with backup QB
+2026-12-19T17:25:18+00:00,13281,Jordyn Tyson,NO,WR,12545,Tyler Shough,NO,QB,-0.45,OFFENSE,MEDIUM,QB1 OUT/IR: pass-catcher efficiency risk with backup QB
+2026-12-19T17:25:18+00:00,7002,Juwan Johnson,NO,TE,12545,Tyler Shough,NO,QB,-0.45,OFFENSE,MEDIUM,QB1 OUT/IR: pass-catcher efficiency risk with backup QB
+2026-12-19T17:25:18+00:00,1339,Zach Ertz,PHI,TE,5022,Dallas Goedert,PHI,TE,0.85,OFFENSE,HIGH,TE1 OUT/IR: TE2 route/target opportunity rises
+2026-12-19T17:25:18+00:00,7525,DeVonta Smith,PHI,WR,5022,Dallas Goedert,PHI,TE,0.25,OFFENSE,MEDIUM,TE1 OUT/IR: WR1 target share can rise
+2026-12-19T17:25:18+00:00,9488,Jaxon Smith-Njigba,SEA,WR,3415,Jonathan Jones,PHI,CB,0.45,DEFENSE,MEDIUM,Opponent CB1 QUESTIONABLE/DNP: projected WR1 coverage matchup improves (not confirmed shadow)
+2026-12-19T17:25:18+00:00,8676,Rashid Shaheed,SEA,WR,3415,Jonathan Jones,PHI,CB,0.18,DEFENSE,MEDIUM,Opponent CB1 QUESTIONABLE/DNP: secondary WR matchup improves
+2026-12-19T17:25:18+00:00,11435,Emanuel Wilson,SEA,RB,9753,Zach Charbonnet,SEA,RB,0.7,OFFENSE,HIGH,RB1 QUESTIONABLE/DNP: backfield opportunity moves to RB2
+2026-12-19T17:25:18+00:00,8223,Velus Jones Jr.,SEA,RB,9753,Zach Charbonnet,SEA,RB,0.2,OFFENSE,MEDIUM,RB1 QUESTIONABLE/DNP: secondary backfield opportunity
+2026-12-19T17:25:18+00:00,5022,Dallas Goedert,PHI,TE,2064,DeMarcus Lawrence,SEA,LB,0.55,DEFENSE,MEDIUM,Starting linebacker OUT/IR: TE coverage improves
+2026-12-19T17:25:18+00:00,4866,Saquon Barkley,PHI,RB,2064,DeMarcus Lawrence,SEA,LB,0.35,DEFENSE,MEDIUM,Starting linebacker OUT/IR: RB run/checkdown environment improves
+2026-12-19T17:25:18+00:00,5872,Deebo Samuel Sr.,SF,WR,2216,Mike Evans,SF,WR,1.1,OFFENSE,HIGH,WR1 OUT/IR: target concentration rises for next WR
+2026-12-19T17:25:18+00:00,1479,Keenan Allen,SF,WR,2216,Mike Evans,SF,WR,0.55,OFFENSE,MEDIUM,WR1 OUT/IR: WR3 role/targets can expand
+2026-12-19T17:25:18+00:00,4217,George Kittle,SF,TE,2216,Mike Evans,SF,WR,0.5,OFFENSE,MEDIUM,WR1 OUT/IR: TE target share can rise
+2026-12-19T17:25:18+00:00,9506,Sean Tucker,TB,RB,11584,Bucky Irving,TB,RB,1.55,OFFENSE,HIGH,RB1 OUT/IR: backfield opportunity moves to RB2
+2026-12-19T17:25:18+00:00,12787,Josh Williams,TB,RB,11584,Bucky Irving,TB,RB,0.45,OFFENSE,MEDIUM,RB1 OUT/IR: secondary backfield opportunity
+2026-12-19T17:25:18+00:00,8144,Chris Olave,NO,WR,6888,Antoine Winfield Jr.,TB,FS,0.4,DEFENSE,MEDIUM,Starting safety OUT/IR: downfield coverage improves
+2026-12-19T17:25:18+00:00,7002,Juwan Johnson,NO,TE,6888,Antoine Winfield Jr.,TB,FS,0.5,DEFENSE,MEDIUM,Starting safety OUT/IR: TE middle/deep matchup improves
+2026-12-19T17:25:18+00:00,829,Andy Dalton,ATL,QB,5934,Charles Omenihu,WAS,EDGE,0.45,DEFENSE,MEDIUM,Top edge rusher OUT/IR: QB pressure environment improves
+2026-12-19T17:25:18+00:00,8112,Drake London,ATL,WR,5934,Charles Omenihu,WAS,EDGE,0.15,DEFENSE,LOW,Top edge rusher OUT/IR: more time helps primary WR routes

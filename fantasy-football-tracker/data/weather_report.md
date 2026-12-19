@@ -6,7 +6,7 @@ Game times are interpreted from the nflverse schedule as Eastern Time, converted
 - SEA @ PHI — LOW — no material weather signal — pass +0.00, kick +0.00
 - CHI @ BUF — LOW — no material weather signal — pass +0.00, kick +0.00
 - CIN @ CAR — LOW — no material weather signal — pass +0.00, kick +0.00
-- MIA @ GB — MODERATE — wind 19 mph | gusts 37 mph — pass -0.75, kick -0.90
+- MIA @ GB — LOW — no material weather signal — pass +0.00, kick +0.00
 - JAX @ HOU — LOW — no material weather signal — pass +0.00, kick +0.00
 - CLE @ NYG — LOW — no material weather signal — pass +0.00, kick +0.00
 - BAL @ PIT — LOW — no material weather signal — pass +0.00, kick +0.00
@@ -17,4 +17,4 @@ Game times are interpreted from the nflverse schedule as Eastern Time, converted
 - DAL @ LAR — INDOOR — indoor — pass +0.00, kick +0.00
 - DEN @ LV — INDOOR — indoor — pass +0.00, kick +0.00
 - DET @ MIN — INDOOR — indoor — pass +0.00, kick +0.00
-- NE @ KC — HIGH — wind 21 mph | gusts 45 mph — pass -1.50, kick -1.70
+- NE @ KC — MODERATE — wind 19 mph | gusts 38 mph — pass -0.75, kick -0.90

@@ -1,11 +1,11 @@
 {
   "idp_stats_excluded_for_idp_layer": true,
   "league_rows_updated": {
-    "1359546418284494848": 158,
-    "1366076769534251008": 242,
-    "1370218620990263296": 284,
-    "1370453762442797056": 61,
-    "1389740418316374016": 147
+    "1359546418284494848": 150,
+    "1366076769534251008": 234,
+    "1370218620990263296": 272,
+    "1370453762442797056": 59,
+    "1389740418316374016": 144
   },
   "projection_rows": 3306,
   "return_stats_excluded_for_return_role_layer": [
@@ -16,10 +16,10 @@
     "st_td",
     "st_tkl_solo"
   ],
-  "rows_updated": 892,
+  "rows_updated": 859,
   "season": 2026,
-  "skipped_no_projection": 45,
-  "skipped_no_statline": 191,
+  "skipped_no_projection": 47,
+  "skipped_no_statline": 221,
   "source_url": "https://api.sleeper.com/projections/nfl/2026/15?season_type=regular&position%5B%5D=QB&position%5B%5D=RB&position%5B%5D=WR&position%5B%5D=TE&position%5B%5D=FLEX&position%5B%5D=K&position%5B%5D=DEF",
   "status": "ok",
   "week": 15

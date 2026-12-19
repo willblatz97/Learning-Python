@@ -1,20 +1,17 @@
 {
   "degraded_teams": [
+    "NE",
     "LAC",
-    "TEN",
-    "SEA",
-    "NE"
+    "CAR"
   ],
   "depth_source": "https://github.com/nflverse/nflverse-data/releases/download/depth_charts/depth_charts_2026.csv.gz",
-  "major_concern_teams": [
-    "HOU"
-  ],
+  "major_concern_teams": [],
   "mapped_starters": 159,
   "mapping_rate": 0.9938,
   "note": "Current depth-chart starters plus Sleeper injury designations are always available. Offensive-line IDs use public IDs first and a same-team Sleeper name fallback. Unmapped metadata carries zero injury penalty. Official 2026 injury-report data is automatically layered in when available.",
   "official_injury_report_available": true,
   "official_injury_source": "https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.csv",
-  "snapshot_utc": "2026-12-16T09:43:07+00:00",
+  "snapshot_utc": "2026-12-19T17:25:14+00:00",
   "starter_rows": 160,
   "teams": 32
 }

@@ -40,6 +40,15 @@
     },
     {
       "free_agent_leagues": 1,
+      "full_name": "Bucky Irving",
+      "my_leagues": 2,
+      "nfl_team": "TB",
+      "player_id": "11584",
+      "position": "RB",
+      "rostered_leagues": 4
+    },
+    {
+      "free_agent_leagues": 1,
       "full_name": "Caleb Douglas",
       "my_leagues": 0,
       "nfl_team": "MIA",
@@ -130,15 +139,6 @@
     },
     {
       "free_agent_leagues": 1,
-      "full_name": "Drake Maye",
-      "my_leagues": 1,
-      "nfl_team": "NE",
-      "player_id": "11564",
-      "position": "QB",
-      "rostered_leagues": 4
-    },
-    {
-      "free_agent_leagues": 1,
       "full_name": "Emeka Egbuka",
       "my_leagues": 1,
       "nfl_team": "TB",
@@ -215,15 +215,6 @@
       "my_leagues": 0,
       "nfl_team": "DET",
       "player_id": "3163",
-      "position": "QB",
-      "rostered_leagues": 4
-    },
-    {
-      "free_agent_leagues": 1,
-      "full_name": "Jayden Daniels",
-      "my_leagues": 1,
-      "nfl_team": "WAS",
-      "player_id": "11566",
       "position": "QB",
       "rostered_leagues": 4
     },
@@ -451,6 +442,15 @@
       "player_id": "7600",
       "position": "TE",
       "rostered_leagues": 4
+    },
+    {
+      "free_agent_leagues": 1,
+      "full_name": "Patrick Mahomes",
+      "my_leagues": 0,
+      "nfl_team": "KC",
+      "player_id": "4046",
+      "position": "QB",
+      "rostered_leagues": 4
     }
   ],
   "opponent_roster_ids": {
@@ -467,14 +467,14 @@
     ]
   },
   "players_faced_in_multiple_leagues": 3,
-  "players_owned_in_multiple_leagues": 16,
+  "players_owned_in_multiple_leagues": 15,
   "players_started_in_multiple_leagues": 4,
-  "snapshot_utc": "2026-12-16T09:42:40+00:00",
+  "snapshot_utc": "2026-12-19T17:24:55+00:00",
   "top_nfl_team_exposure": [
     {
       "nfl_team": "TB",
       "players_owned": "Bucky Irving | Chase McLaughlin | Emeka Egbuka | Sean Tucker | Tampa Bay Buccaneers",
-      "players_started": "Bucky Irving | Chase McLaughlin | Emeka Egbuka | Tampa Bay Buccaneers",
+      "players_started": "Chase McLaughlin | Emeka Egbuka | Sean Tucker | Tampa Bay Buccaneers",
       "roster_slots_across_leagues": 7,
       "starting_slots_across_leagues": 5,
       "unique_players_owned": 5
@@ -496,14 +496,6 @@
       "unique_players_owned": 4
     },
     {
-      "nfl_team": "HOU",
-      "players_owned": "C.J. Stroud | Dalton Schultz | Marvin Harrison Jr. | Tank Dell",
-      "players_started": "C.J. Stroud | Dalton Schultz | Tank Dell",
-      "roster_slots_across_leagues": 6,
-      "starting_slots_across_leagues": 3,
-      "unique_players_owned": 4
-    },
-    {
       "nfl_team": "MIN",
       "players_owned": "Blake Cashman | Kirk Cousins | T.J. Hockenson",
       "players_started": "Blake Cashman | Kirk Cousins | T.J. Hockenson",
@@ -518,6 +510,14 @@
       "roster_slots_across_leagues": 6,
       "starting_slots_across_leagues": 2,
       "unique_players_owned": 5
+    },
+    {
+      "nfl_team": "HOU",
+      "players_owned": "C.J. Stroud | Dalton Schultz | Marvin Harrison Jr. | Tank Dell",
+      "players_started": "C.J. Stroud | Dalton Schultz",
+      "roster_slots_across_leagues": 6,
+      "starting_slots_across_leagues": 2,
+      "unique_players_owned": 4
     },
     {
       "nfl_team": "KC",
@@ -536,6 +536,14 @@
       "unique_players_owned": 5
     },
     {
+      "nfl_team": "NYJ",
+      "players_owned": "David Bailey | Garrett Wilson | Geno Smith | Omar Cooper Jr.",
+      "players_started": "David Bailey | Omar Cooper Jr.",
+      "roster_slots_across_leagues": 5,
+      "starting_slots_across_leagues": 2,
+      "unique_players_owned": 4
+    },
+    {
       "nfl_team": "DEN",
       "players_owned": "Courtland Sutton | Jonah Coleman | Pat Bryant",
       "players_started": "Jonah Coleman | Pat Bryant",
@@ -547,7 +555,7 @@
       "nfl_team": "DET",
       "players_owned": "Amon-Ra St. Brown | Isiah Pacheco | Sione Vaki",
       "players_started": "Amon-Ra St. Brown | Sione Vaki",
-      "roster_slots_across_leagues": 4,
+      "roster_slots_across_leagues": 3,
       "starting_slots_across_leagues": 2,
       "unique_players_owned": 3
     },
@@ -558,26 +566,9 @@
       "roster_slots_across_leagues": 3,
       "starting_slots_across_leagues": 2,
       "unique_players_owned": 2
-    },
-    {
-      "nfl_team": "WAS",
-      "players_owned": "Drew Stevens | Jayden Daniels",
-      "players_started": "Drew Stevens | Jayden Daniels",
-      "roster_slots_across_leagues": 2,
-      "starting_slots_across_leagues": 2,
-      "unique_players_owned": 2
     }
   ],
   "top_owned_exposure": [
-    {
-      "exposure_pct": 40.0,
-      "full_name": "Bucky Irving",
-      "leagues_owned": 2,
-      "leagues_started": 2,
-      "nfl_team": "TB",
-      "player_id": "11584",
-      "position": "RB"
-    },
     {
       "exposure_pct": 40.0,
       "full_name": "Kenneth Walker III",
@@ -585,6 +576,15 @@
       "leagues_started": 2,
       "nfl_team": "KC",
       "player_id": "8151",
+      "position": "RB"
+    },
+    {
+      "exposure_pct": 40.0,
+      "full_name": "Sean Tucker",
+      "leagues_owned": 2,
+      "leagues_started": 2,
+      "nfl_team": "TB",
+      "player_id": "9506",
       "position": "RB"
     },
     {
@@ -634,6 +634,15 @@
     },
     {
       "exposure_pct": 40.0,
+      "full_name": "Omar Cooper Jr.",
+      "leagues_owned": 2,
+      "leagues_started": 1,
+      "nfl_team": "NYJ",
+      "player_id": "13276",
+      "position": "WR"
+    },
+    {
+      "exposure_pct": 40.0,
       "full_name": "Pat Bryant",
       "leagues_owned": 2,
       "leagues_started": 1,
@@ -643,29 +652,20 @@
     },
     {
       "exposure_pct": 40.0,
+      "full_name": "Bucky Irving",
+      "leagues_owned": 2,
+      "leagues_started": 0,
+      "nfl_team": "TB",
+      "player_id": "11584",
+      "position": "RB"
+    },
+    {
+      "exposure_pct": 40.0,
       "full_name": "Emmett Johnson",
       "leagues_owned": 2,
       "leagues_started": 0,
       "nfl_team": "KC",
       "player_id": "13337",
-      "position": "RB"
-    },
-    {
-      "exposure_pct": 40.0,
-      "full_name": "Isiah Pacheco",
-      "leagues_owned": 2,
-      "leagues_started": 0,
-      "nfl_team": "DET",
-      "player_id": "8205",
-      "position": "RB"
-    },
-    {
-      "exposure_pct": 40.0,
-      "full_name": "Sean Tucker",
-      "leagues_owned": 2,
-      "leagues_started": 0,
-      "nfl_team": "TB",
-      "player_id": "9506",
       "position": "RB"
     },
     {
@@ -705,15 +705,6 @@
       "position": "WR"
     },
     {
-      "exposure_pct": 40.0,
-      "full_name": "Omar Cooper Jr.",
-      "leagues_owned": 2,
-      "leagues_started": 0,
-      "nfl_team": "NYJ",
-      "player_id": "13276",
-      "position": "WR"
-    },
-    {
       "exposure_pct": 20.0,
       "full_name": "Evan Williams",
       "leagues_owned": 1,
@@ -748,7 +739,16 @@
       "nfl_team": "WAS",
       "player_id": "13968",
       "position": "K"
+    },
+    {
+      "exposure_pct": 20.0,
+      "full_name": "Blake Cashman",
+      "leagues_owned": 1,
+      "leagues_started": 1,
+      "nfl_team": "MIN",
+      "player_id": "6217",
+      "position": "LB"
     }
   ],
-  "unique_players_owned": 85
+  "unique_players_owned": 84
 }
