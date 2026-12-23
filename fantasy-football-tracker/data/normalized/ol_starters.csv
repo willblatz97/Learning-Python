@@ -1,161 +1,161 @@
 snapshot_utc,source_dt,team,slot,starter,sleeper_id,id_source,depth_rank,health_bucket,risk_weight,status_detail,official_injury_report_available
-2026-12-19T17:25:14+00:00,2026-12-19T17:01:18Z,ARI,LT,Josh Fryar,12798,Sleeper team+name fallback,1,HEALTHY,0.0,active,True
-2026-12-19T17:25:14+00:00,2026-12-19T17:01:18Z,ARI,LG,Isaac Seumalo,3248,Sleeper team+name fallback,1,HEALTHY,0.0,active | full participation in practice,True
-2026-12-19T17:25:14+00:00,2026-12-19T17:01:18Z,ARI,C,Hjalte Froholdt,6084,Sleeper team+name fallback,1,HEALTHY,0.0,active | full participation in practice,True
-2026-12-19T17:25:14+00:00,2026-12-19T17:01:18Z,ARI,RG,Isaiah Adams,11718,Sleeper team+name fallback,1,AT RISK,0.45,active | questionable | limited participation in practice,True
-2026-12-19T17:25:14+00:00,2026-12-19T17:01:18Z,ARI,RT,Jayden Williams,13581,Sleeper team+name fallback,1,HEALTHY,0.0,active | full participation in practice,True
-2026-12-19T17:25:14+00:00,2026-12-19T17:01:18Z,ATL,LT,Jake Matthews,2172,Sleeper team+name fallback,1,LIMITED,0.25,active | limited participation in practice,True
-2026-12-19T17:25:14+00:00,2026-12-19T17:01:18Z,ATL,LG,Matthew Bergeron,10910,Sleeper team+name fallback,1,HEALTHY,0.0,active | full participation in practice,True
-2026-12-19T17:25:14+00:00,2026-12-19T17:01:18Z,ATL,C,Corey Levin,4282,Sleeper team+name fallback,1,HEALTHY,0.0,active,True
-2026-12-19T17:25:14+00:00,2026-12-19T17:01:18Z,ATL,RG,Chris Lindstrom,5895,Sleeper team+name fallback,1,AT RISK,0.45,active | did not participate in practice,True
-2026-12-19T17:25:14+00:00,2026-12-19T17:01:18Z,ATL,RT,Jawaan Taylor,6121,Sleeper team+name fallback,1,HEALTHY,0.0,active | full participation in practice,True
-2026-12-19T17:25:14+00:00,2026-12-19T17:01:18Z,BAL,LT,Ronnie Stanley,3162,Sleeper team+name fallback,1,AT RISK,0.45,active | did not participate in practice,True
-2026-12-19T17:25:14+00:00,2026-12-19T17:01:18Z,BAL,LG,John Simpson,6875,Sleeper team+name fallback,1,HEALTHY,0.0,active | full participation in practice,True
-2026-12-19T17:25:14+00:00,2026-12-19T17:01:18Z,BAL,C,Cam Jurgens,8453,Sleeper team+name fallback,1,HEALTHY,0.0,active | full participation in practice,True
-2026-12-19T17:25:14+00:00,2026-12-19T17:01:18Z,BAL,RG,Olaivavega Ioane,,,1,UNMAPPED,0.0,listed starter; Sleeper metadata not mapped,True
-2026-12-19T17:25:14+00:00,2026-12-19T17:01:18Z,BAL,RT,Roger Rosengarten,11696,Sleeper team+name fallback,1,HEALTHY,0.0,active | full participation in practice,True
-2026-12-19T17:25:14+00:00,2026-12-19T17:01:18Z,BUF,LT,Dion Dawkins,4102,Sleeper team+name fallback,1,HEALTHY,0.0,active | full participation in practice,True
-2026-12-19T17:25:14+00:00,2026-12-19T17:01:18Z,BUF,LG,Alec Anderson,8774,Sleeper team+name fallback,1,HEALTHY,0.0,active | full participation in practice,True
-2026-12-19T17:25:14+00:00,2026-12-19T17:01:18Z,BUF,C,Connor McGovern,5913,Sleeper team+name fallback,1,HEALTHY,0.0,active | full participation in practice,True
-2026-12-19T17:25:14+00:00,2026-12-19T17:01:18Z,BUF,RG,O'Cyrus Torrence,10895,Sleeper team+name fallback,1,HEALTHY,0.0,active | full participation in practice,True
-2026-12-19T17:25:14+00:00,2026-12-19T17:01:18Z,BUF,RT,Spencer Brown,7691,Sleeper team+name fallback,1,HEALTHY,0.0,active | full participation in practice,True
-2026-12-19T17:25:14+00:00,2026-12-19T17:01:18Z,CAR,LT,Rasheed Walker,8511,Sleeper team+name fallback,1,AT RISK,0.45,active | questionable | limited participation in practice,True
-2026-12-19T17:25:14+00:00,2026-12-19T17:01:18Z,CAR,LG,Damien Lewis,7003,Sleeper team+name fallback,1,AT RISK,0.45,questionable | active | questionable | limited participation in practice,True
-2026-12-19T17:25:14+00:00,2026-12-19T17:01:18Z,CAR,C,Luke Fortner,8462,Sleeper team+name fallback,1,HEALTHY,0.0,active,True
-2026-12-19T17:25:14+00:00,2026-12-19T17:01:18Z,CAR,RG,Robert Hunt,7041,Sleeper team+name fallback,1,HEALTHY,0.0,active | full participation in practice,True
-2026-12-19T17:25:14+00:00,2026-12-19T17:01:18Z,CAR,RT,Monroe Freeling,13444,Sleeper team+name fallback,1,AT RISK,0.45,active | questionable | limited participation in practice,True
-2026-12-19T17:25:14+00:00,2026-12-19T17:01:18Z,CHI,LT,Theo Benedet,12208,Sleeper team+name fallback,1,HEALTHY,0.0,active | full participation in practice,True
-2026-12-19T17:25:14+00:00,2026-12-19T17:01:18Z,CHI,LG,Joe Thuney,3247,Sleeper team+name fallback,1,HEALTHY,0.0,active | full participation in practice,True
-2026-12-19T17:25:14+00:00,2026-12-19T17:01:18Z,CHI,C,Garrett Bradbury,5855,Sleeper team+name fallback,1,HEALTHY,0.0,active | full participation in practice,True
-2026-12-19T17:25:14+00:00,2026-12-19T17:01:18Z,CHI,RG,Jonah Jackson,6952,Sleeper team+name fallback,1,HEALTHY,0.0,active | full participation in practice,True
-2026-12-19T17:25:14+00:00,2026-12-19T17:01:18Z,CHI,RT,Darnell Wright,10887,Sleeper team+name fallback,1,AT RISK,0.45,active | questionable | did not participate in practice,True
-2026-12-19T17:25:14+00:00,2026-12-19T17:01:18Z,CIN,LT,Orlando Brown Jr.,4948,Sleeper team+name fallback,1,HEALTHY,0.0,active,True
-2026-12-19T17:25:14+00:00,2026-12-19T17:01:18Z,CIN,LG,Dylan Fairchild,12627,Sleeper team+name fallback,1,AT RISK,0.45,active | questionable | full participation in practice,True
-2026-12-19T17:25:14+00:00,2026-12-19T17:01:18Z,CIN,C,Ted Karras,3376,Sleeper team+name fallback,1,HEALTHY,0.0,active,True
-2026-12-19T17:25:14+00:00,2026-12-19T17:01:18Z,CIN,RG,Dalton Risner,5867,Sleeper team+name fallback,1,HEALTHY,0.0,active | full participation in practice,True
-2026-12-19T17:25:14+00:00,2026-12-19T17:01:18Z,CIN,RT,Amarius Mims,11666,Sleeper team+name fallback,1,HEALTHY,0.0,active,True
-2026-12-19T17:25:14+00:00,2026-12-19T17:01:18Z,CLE,LT,Spencer Fano,13450,Sleeper team+name fallback,1,HEALTHY,0.0,active,True
-2026-12-19T17:25:14+00:00,2026-12-19T17:01:18Z,CLE,LG,Zion Johnson,8445,Sleeper team+name fallback,1,HEALTHY,0.0,active | full participation in practice,True
-2026-12-19T17:25:14+00:00,2026-12-19T17:01:18Z,CLE,C,Elgton Jenkins,5877,Sleeper team+name fallback,1,HEALTHY,0.0,active | full participation in practice,True
-2026-12-19T17:25:14+00:00,2026-12-19T17:01:18Z,CLE,RG,Austin Barber,13473,Sleeper team+name fallback,1,HEALTHY,0.0,active | full participation in practice,True
-2026-12-19T17:25:14+00:00,2026-12-19T17:01:18Z,CLE,RT,Tytus Howard,5901,Sleeper team+name fallback,1,HEALTHY,0.0,active | full participation in practice,True
-2026-12-19T17:25:14+00:00,2026-12-19T17:01:18Z,DAL,LT,Tyler Guyton,11657,Sleeper team+name fallback,1,HEALTHY,0.0,active | full participation in practice,True
-2026-12-19T17:25:14+00:00,2026-12-19T17:01:18Z,DAL,LG,Tyler Smith,8449,Sleeper team+name fallback,1,HEALTHY,0.0,active | full participation in practice,True
-2026-12-19T17:25:14+00:00,2026-12-19T17:01:18Z,DAL,C,Cooper Beebe,11719,Sleeper team+name fallback,1,HEALTHY,0.0,active,True
-2026-12-19T17:25:14+00:00,2026-12-19T17:01:18Z,DAL,RG,Tyler Booker,12599,Sleeper team+name fallback,1,HEALTHY,0.0,active | full participation in practice,True
-2026-12-19T17:25:14+00:00,2026-12-19T17:01:18Z,DAL,RT,Terence Steele,6899,Sleeper team+name fallback,1,HEALTHY,0.0,active,True
-2026-12-19T17:25:14+00:00,2026-12-19T17:01:18Z,DEN,LT,Garett Bolles,4053,Sleeper team+name fallback,1,AT RISK,0.45,active | did not participate in practice,True
-2026-12-19T17:25:14+00:00,2026-12-19T17:01:18Z,DEN,LG,Ben Powers,5910,Sleeper team+name fallback,1,HEALTHY,0.0,active | full participation in practice,True
-2026-12-19T17:25:14+00:00,2026-12-19T17:01:18Z,DEN,C,Luke Wattenberg,8474,Sleeper team+name fallback,1,HEALTHY,0.0,active | full participation in practice,True
-2026-12-19T17:25:14+00:00,2026-12-19T17:01:18Z,DEN,RG,Quinn Meinerz,7699,Sleeper team+name fallback,1,HEALTHY,0.0,active,True
-2026-12-19T17:25:14+00:00,2026-12-19T17:01:18Z,DEN,RT,Mike McGlinchey,4966,Sleeper team+name fallback,1,HEALTHY,0.0,active,True
-2026-12-19T17:25:14+00:00,2026-12-19T17:01:18Z,DET,LT,Larry Borom,7838,Sleeper team+name fallback,1,HEALTHY,0.0,active,True
-2026-12-19T17:25:14+00:00,2026-12-19T17:01:18Z,DET,LG,Christian Mahogany,11788,Sleeper team+name fallback,1,HEALTHY,0.0,active | full participation in practice,True
-2026-12-19T17:25:14+00:00,2026-12-19T17:01:18Z,DET,C,Juice Scruggs,10893,Sleeper team+name fallback,1,HEALTHY,0.0,active | full participation in practice,True
-2026-12-19T17:25:14+00:00,2026-12-19T17:01:18Z,DET,RG,Tate Ratledge,12613,Sleeper team+name fallback,1,AT RISK,0.45,active | questionable | limited participation in practice,True
-2026-12-19T17:25:14+00:00,2026-12-19T17:01:18Z,DET,RT,Chris Hubbard,1407,Sleeper team+name fallback,1,HEALTHY,0.0,active,True
-2026-12-19T17:25:14+00:00,2026-12-19T17:01:18Z,GB,LT,Jordan Morgan,11660,Sleeper team+name fallback,1,HEALTHY,0.0,active | full participation in practice,True
-2026-12-19T17:25:14+00:00,2026-12-19T17:01:18Z,GB,LG,Laken Tomlinson,2333,Sleeper team+name fallback,1,HEALTHY,0.0,active,True
-2026-12-19T17:25:14+00:00,2026-12-19T17:01:18Z,GB,C,Sean Rhyan,8460,Sleeper team+name fallback,1,AT RISK,0.45,active | questionable | limited participation in practice,True
-2026-12-19T17:25:14+00:00,2026-12-19T17:01:18Z,GB,RG,Kevin Zeitler,1074,Sleeper team+name fallback,1,HEALTHY,0.0,active | full participation in practice,True
-2026-12-19T17:25:14+00:00,2026-12-19T17:01:18Z,GB,RT,Anthony Belton,12577,Sleeper team+name fallback,1,LIMITED,0.25,active | limited participation in practice,True
-2026-12-19T17:25:14+00:00,2026-12-19T17:01:18Z,HOU,LT,Aireontae Ersery,12600,Sleeper team+name fallback,1,AT RISK,0.45,questionable | active | questionable | full participation in practice,True
-2026-12-19T17:25:14+00:00,2026-12-19T17:01:18Z,HOU,LG,Keylan Rutledge,13442,Sleeper team+name fallback,1,HEALTHY,0.0,active | full participation in practice,True
-2026-12-19T17:25:14+00:00,2026-12-19T17:01:18Z,HOU,C,Evan Brown,5610,Sleeper team+name fallback,1,HEALTHY,0.0,active,True
-2026-12-19T17:25:14+00:00,2026-12-19T17:01:18Z,HOU,RG,Febechi Nwaiwu,13502,Sleeper team+name fallback,1,HEALTHY,0.0,active | full participation in practice,True
-2026-12-19T17:25:14+00:00,2026-12-19T17:01:18Z,HOU,RT,Trent Brown,2543,Sleeper team+name fallback,1,AT RISK,0.45,questionable | active | questionable | full participation in practice,True
-2026-12-19T17:25:14+00:00,2026-12-19T17:01:18Z,IND,LT,Bernhard Raimann,8459,Sleeper team+name fallback,1,HEALTHY,0.0,active | full participation in practice,True
-2026-12-19T17:25:14+00:00,2026-12-19T17:01:18Z,IND,LG,Jalen Farmer,13497,Sleeper team+name fallback,1,HEALTHY,0.0,active,True
-2026-12-19T17:25:14+00:00,2026-12-19T17:01:18Z,IND,C,Tanor Bortolini,11735,Sleeper team+name fallback,1,HEALTHY,0.0,active | full participation in practice,True
-2026-12-19T17:25:14+00:00,2026-12-19T17:01:18Z,IND,RG,Matt Goncalves,11709,Sleeper team+name fallback,1,HEALTHY,0.0,active | full participation in practice,True
-2026-12-19T17:25:14+00:00,2026-12-19T17:01:18Z,IND,RT,Jalen Travis,12642,Sleeper team+name fallback,1,HEALTHY,0.0,active | full participation in practice,True
-2026-12-19T17:25:14+00:00,2026-12-19T17:01:18Z,JAX,LT,Cole Van Lanen,7785,Sleeper team+name fallback,1,HEALTHY,0.0,active | full participation in practice,True
-2026-12-19T17:25:14+00:00,2026-12-19T17:01:18Z,JAX,LG,Emmanuel Pregnon,13475,Sleeper team+name fallback,1,LIMITED,0.25,active | limited participation in practice,True
-2026-12-19T17:25:14+00:00,2026-12-19T17:01:18Z,JAX,C,Jonah Monheim,12744,Sleeper team+name fallback,1,LIMITED,0.25,active | limited participation in practice,True
-2026-12-19T17:25:14+00:00,2026-12-19T17:01:18Z,JAX,RG,Ezra Cleveland,6922,Sleeper team+name fallback,1,HEALTHY,0.0,active | full participation in practice,True
-2026-12-19T17:25:14+00:00,2026-12-19T17:01:18Z,JAX,RT,Daniel Faalele,8469,Sleeper team+name fallback,1,HEALTHY,0.0,active,True
-2026-12-19T17:25:14+00:00,2026-12-19T17:01:18Z,KC,LT,Jaylon Moore,7834,Sleeper team+name fallback,1,AT RISK,0.45,questionable | active | limited participation in practice,True
-2026-12-19T17:25:14+00:00,2026-12-19T17:01:18Z,KC,LG,Kingsley Suamataia,11681,Sleeper team+name fallback,1,HEALTHY,0.0,active,True
-2026-12-19T17:25:14+00:00,2026-12-19T17:01:18Z,KC,C,Creed Humphrey,7644,Sleeper team+name fallback,1,HEALTHY,0.0,active | full participation in practice,True
-2026-12-19T17:25:14+00:00,2026-12-19T17:01:18Z,KC,RG,Trey Smith,7777,Sleeper team+name fallback,1,HEALTHY,0.0,active | full participation in practice,True
-2026-12-19T17:25:14+00:00,2026-12-19T17:01:18Z,KC,RT,Joshua Ezeudu,8455,Sleeper team+name fallback,1,HEALTHY,0.0,active | full participation in practice,True
-2026-12-19T17:25:14+00:00,2026-12-19T17:01:18Z,LAC,LT,Joe Alt,11673,Sleeper team+name fallback,1,UNAVAILABLE,1.0,active | out | did not participate in practice,True
-2026-12-19T17:25:14+00:00,2026-12-19T17:01:18Z,LAC,LG,Logan Taylor,13535,Sleeper team+name fallback,1,HEALTHY,0.0,active | full participation in practice,True
-2026-12-19T17:25:14+00:00,2026-12-19T17:01:18Z,LAC,C,Jake Slaughter,13451,Sleeper team+name fallback,1,HEALTHY,0.0,active,True
-2026-12-19T17:25:14+00:00,2026-12-19T17:01:18Z,LAC,RG,Kayode Awosika,7947,Sleeper team+name fallback,1,AT RISK,0.45,active | questionable | full participation in practice,True
-2026-12-19T17:25:14+00:00,2026-12-19T17:01:18Z,LAC,RT,Trey Pipkins III,6213,Sleeper team+name fallback,1,AT RISK,0.45,active | questionable | full participation in practice,True
-2026-12-19T17:25:14+00:00,2026-12-19T17:01:18Z,LAR,LT,Alaric Jackson,7872,Sleeper team+name fallback,1,AT RISK,0.45,active | did not participate in practice,True
-2026-12-19T17:25:14+00:00,2026-12-19T17:01:18Z,LAR,LG,Steve Avila,10912,Sleeper team+name fallback,1,HEALTHY,0.0,active | full participation in practice,True
-2026-12-19T17:25:14+00:00,2026-12-19T17:01:18Z,LAR,C,Coleman Shelton,5454,Sleeper team+name fallback,1,HEALTHY,0.0,active | full participation in practice,True
-2026-12-19T17:25:14+00:00,2026-12-19T17:01:18Z,LAR,RG,Kevin Dotson,7116,Sleeper team+name fallback,1,HEALTHY,0.0,active,True
-2026-12-19T17:25:14+00:00,2026-12-19T17:01:18Z,LAR,RT,David Quessenberry,1428,Sleeper team+name fallback,1,HEALTHY,0.0,active,True
-2026-12-19T17:25:14+00:00,2026-12-19T17:01:18Z,LV,LT,Kolton Miller,4986,Sleeper team+name fallback,1,HEALTHY,0.0,active | full participation in practice,True
-2026-12-19T17:25:14+00:00,2026-12-19T17:01:18Z,LV,LG,Spencer Burford,8465,Sleeper team+name fallback,1,HEALTHY,0.0,active | full participation in practice,True
-2026-12-19T17:25:14+00:00,2026-12-19T17:01:18Z,LV,C,Tyler Linderbaum,8450,Sleeper team+name fallback,1,HEALTHY,0.0,active,True
-2026-12-19T17:25:14+00:00,2026-12-19T17:01:18Z,LV,RG,Trey Zuhn III,13467,Sleeper team+name fallback,1,AT RISK,0.45,questionable | active | questionable | did not participate in practice,True
-2026-12-19T17:25:14+00:00,2026-12-19T17:01:18Z,LV,RT,DJ Glaze,11708,Sleeper team+name fallback,1,HEALTHY,0.0,active | full participation in practice,True
-2026-12-19T17:25:14+00:00,2026-12-19T17:01:18Z,MIA,LT,Patrick Paul,11680,Sleeper team+name fallback,1,HEALTHY,0.0,active,True
-2026-12-19T17:25:14+00:00,2026-12-19T17:01:18Z,MIA,LG,Kadyn Proctor,13448,Sleeper team+name fallback,1,HEALTHY,0.0,active | full participation in practice,True
-2026-12-19T17:25:14+00:00,2026-12-19T17:01:18Z,MIA,C,Aaron Brewer,7440,Sleeper team+name fallback,1,HEALTHY,0.0,active | full participation in practice,True
-2026-12-19T17:25:14+00:00,2026-12-19T17:01:18Z,MIA,RG,Jonah Savaiinaea,12598,Sleeper team+name fallback,1,HEALTHY,0.0,active | full participation in practice,True
-2026-12-19T17:25:14+00:00,2026-12-19T17:01:18Z,MIA,RT,Austin Jackson,6821,Sleeper team+name fallback,1,HEALTHY,0.0,active | full participation in practice,True
-2026-12-19T17:25:14+00:00,2026-12-19T17:01:18Z,MIN,LT,Christian Darrisaw,7631,Sleeper team+name fallback,1,AT RISK,0.45,active | did not participate in practice,True
-2026-12-19T17:25:14+00:00,2026-12-19T17:01:18Z,MIN,LG,Joe Huber,12774,Sleeper team+name fallback,1,HEALTHY,0.0,active | full participation in practice,True
-2026-12-19T17:25:14+00:00,2026-12-19T17:01:18Z,MIN,C,Blake Brandel,7129,Sleeper team+name fallback,1,HEALTHY,0.0,active,True
-2026-12-19T17:25:14+00:00,2026-12-19T17:01:18Z,MIN,RG,Will Fries,7758,Sleeper team+name fallback,1,HEALTHY,0.0,active,True
-2026-12-19T17:25:14+00:00,2026-12-19T17:01:18Z,MIN,RT,Brian O'Neill,5047,Sleeper team+name fallback,1,AT RISK,0.45,active | did not participate in practice,True
-2026-12-19T17:25:14+00:00,2026-12-19T17:01:18Z,NE,LT,Will Campbell,12570,Sleeper team+name fallback,1,AT RISK,0.45,questionable | active | limited participation in practice,True
-2026-12-19T17:25:14+00:00,2026-12-19T17:01:18Z,NE,LG,Alijah Vera-Tucker,7638,Sleeper team+name fallback,1,AT RISK,0.45,active | questionable | limited participation in practice,True
-2026-12-19T17:25:14+00:00,2026-12-19T17:01:18Z,NE,C,Jared Wilson,12592,Sleeper team+name fallback,1,AT RISK,0.45,active | questionable | limited participation in practice,True
-2026-12-19T17:25:14+00:00,2026-12-19T17:01:18Z,NE,RG,Matt Pryor,5363,Sleeper team+name fallback,1,AT RISK,0.45,questionable | active | limited participation in practice,True
-2026-12-19T17:25:14+00:00,2026-12-19T17:01:18Z,NE,RT,Morgan Moses,2098,Sleeper team+name fallback,1,AT RISK,0.45,questionable | active | limited participation in practice,True
-2026-12-19T17:25:14+00:00,2026-12-19T17:01:18Z,NO,LT,Kelvin Banks Jr.,12569,Sleeper team+name fallback,1,HEALTHY,0.0,active | full participation in practice,True
-2026-12-19T17:25:14+00:00,2026-12-19T17:01:18Z,NO,LG,David Edwards,5904,Sleeper team+name fallback,1,HEALTHY,0.0,active | full participation in practice,True
-2026-12-19T17:25:14+00:00,2026-12-19T17:01:18Z,NO,C,Erik McCoy,5875,Sleeper team+name fallback,1,HEALTHY,0.0,active | full participation in practice,True
-2026-12-19T17:25:14+00:00,2026-12-19T17:01:18Z,NO,RG,Cesar Ruiz,6816,Sleeper team+name fallback,1,HEALTHY,0.0,active | full participation in practice,True
-2026-12-19T17:25:14+00:00,2026-12-19T17:01:18Z,NO,RT,Taliese Fuaga,11670,Sleeper team+name fallback,1,HEALTHY,0.0,active | full participation in practice,True
-2026-12-19T17:25:14+00:00,2026-12-19T17:01:18Z,NYG,LT,Andrew Thomas,6810,Sleeper team+name fallback,1,HEALTHY,0.0,active | full participation in practice,True
-2026-12-19T17:25:14+00:00,2026-12-19T17:01:18Z,NYG,LG,Jon Runyan Jr.,6980,Sleeper team+name fallback,1,HEALTHY,0.0,active,True
-2026-12-19T17:25:14+00:00,2026-12-19T17:01:18Z,NYG,C,John Michael Schmitz Jr.,10896,Sleeper team+name fallback,1,AT RISK,0.45,active | did not participate in practice,True
-2026-12-19T17:25:14+00:00,2026-12-19T17:01:18Z,NYG,RG,Josh Sills,8713,Sleeper team+name fallback,1,HEALTHY,0.0,active,True
-2026-12-19T17:25:14+00:00,2026-12-19T17:01:18Z,NYG,RT,Jermaine Eluemunor,4190,Sleeper team+name fallback,1,LIMITED,0.25,active | limited participation in practice,True
-2026-12-19T17:25:14+00:00,2026-12-19T17:01:18Z,NYJ,LT,Olu Fashanu,11671,Sleeper team+name fallback,1,HEALTHY,0.0,active,True
-2026-12-19T17:25:14+00:00,2026-12-19T17:01:18Z,NYJ,LG,Dylan Parham,8458,Sleeper team+name fallback,1,HEALTHY,0.0,active | full participation in practice,True
-2026-12-19T17:25:14+00:00,2026-12-19T17:01:18Z,NYJ,C,Josh Myers,7645,Sleeper team+name fallback,1,HEALTHY,0.0,active,True
-2026-12-19T17:25:14+00:00,2026-12-19T17:01:18Z,NYJ,RG,Joe Tippmann,10907,Sleeper team+name fallback,1,HEALTHY,0.0,active,True
-2026-12-19T17:25:14+00:00,2026-12-19T17:01:18Z,NYJ,RT,Armand Membou,12572,Sleeper team+name fallback,1,HEALTHY,0.0,active,True
-2026-12-19T17:25:14+00:00,2026-12-19T17:01:18Z,PHI,LT,Jordan Mailata,5362,Sleeper team+name fallback,1,HEALTHY,0.0,active | full participation in practice,True
-2026-12-19T17:25:14+00:00,2026-12-19T17:01:18Z,PHI,LG,Landon Dickerson,7665,Sleeper team+name fallback,1,HEALTHY,0.0,active | full participation in practice,True
-2026-12-19T17:25:14+00:00,2026-12-19T17:01:18Z,PHI,C,Drew Kendall,12663,Sleeper team+name fallback,1,AT RISK,0.45,questionable | active | questionable | limited participation in practice,True
-2026-12-19T17:25:14+00:00,2026-12-19T17:01:18Z,PHI,RG,Tyler Steen,10920,Sleeper team+name fallback,1,HEALTHY,0.0,active | full participation in practice,True
-2026-12-19T17:25:14+00:00,2026-12-19T17:01:18Z,PHI,RT,Markel Bell,13465,Sleeper team+name fallback,1,HEALTHY,0.0,active | full participation in practice,True
-2026-12-19T17:25:14+00:00,2026-12-19T17:01:18Z,PIT,LT,Troy Fautanu,11664,Sleeper team+name fallback,1,AT RISK,0.45,active | questionable | full participation in practice,True
-2026-12-19T17:25:14+00:00,2026-12-19T17:01:18Z,PIT,LG,Spencer Anderson,11028,Sleeper team+name fallback,1,HEALTHY,0.0,active,True
-2026-12-19T17:25:14+00:00,2026-12-19T17:01:18Z,PIT,C,Zach Frazier,11690,Sleeper team+name fallback,1,HEALTHY,0.0,active | full participation in practice,True
-2026-12-19T17:25:14+00:00,2026-12-19T17:01:18Z,PIT,RG,Brock Hoffman,8790,Sleeper team+name fallback,1,HEALTHY,0.0,active,True
-2026-12-19T17:25:14+00:00,2026-12-19T17:01:18Z,PIT,RT,Max Iheanachor,13443,Sleeper team+name fallback,1,HEALTHY,0.0,active,True
-2026-12-19T17:25:14+00:00,2026-12-19T17:01:18Z,SEA,LT,Charles Cross,8446,Sleeper team+name fallback,1,HEALTHY,0.0,active | full participation in practice,True
-2026-12-19T17:25:14+00:00,2026-12-19T17:01:18Z,SEA,LG,Quenton Nelson,4970,Sleeper team+name fallback,1,LIMITED,0.25,active | limited participation in practice,True
-2026-12-19T17:25:14+00:00,2026-12-19T17:01:18Z,SEA,C,Jalen Sundell,12082,Sleeper team+name fallback,1,HEALTHY,0.0,active,True
-2026-12-19T17:25:14+00:00,2026-12-19T17:01:18Z,SEA,RG,Grey Zabel,12563,Sleeper team+name fallback,1,HEALTHY,0.0,active | full participation in practice,True
-2026-12-19T17:25:14+00:00,2026-12-19T17:01:18Z,SEA,RT,Abraham Lucas,8457,Sleeper team+name fallback,1,HEALTHY,0.0,active | full participation in practice,True
-2026-12-19T17:25:14+00:00,2026-12-19T17:01:18Z,SF,LT,Trent Williams,734,Sleeper team+name fallback,1,HEALTHY,0.0,active | full participation in practice,True
-2026-12-19T17:25:14+00:00,2026-12-19T17:01:18Z,SF,LG,Connor Colby,12742,Sleeper team+name fallback,1,HEALTHY,0.0,active,True
-2026-12-19T17:25:14+00:00,2026-12-19T17:01:18Z,SF,C,Jake Brendel,3439,Sleeper team+name fallback,1,HEALTHY,0.0,active,True
-2026-12-19T17:25:14+00:00,2026-12-19T17:01:18Z,SF,RG,Dominick Puni,11723,Sleeper team+name fallback,1,AT RISK,0.45,active | questionable | limited participation in practice,True
-2026-12-19T17:25:14+00:00,2026-12-19T17:01:18Z,SF,RT,Vederian Lowe,8482,Sleeper team+name fallback,1,HEALTHY,0.0,active,True
-2026-12-19T17:25:14+00:00,2026-12-19T17:01:18Z,TB,LT,Tristan Wirfs,6793,Sleeper team+name fallback,1,HEALTHY,0.0,active | full participation in practice,True
-2026-12-19T17:25:14+00:00,2026-12-19T17:01:18Z,TB,LG,Ben Bredeson,6934,Sleeper team+name fallback,1,HEALTHY,0.0,active,True
-2026-12-19T17:25:14+00:00,2026-12-19T17:01:18Z,TB,C,Graham Barton,11659,Sleeper team+name fallback,1,HEALTHY,0.0,active,True
-2026-12-19T17:25:14+00:00,2026-12-19T17:01:18Z,TB,RG,Cody Mauch,10902,Sleeper team+name fallback,1,AT RISK,0.45,active | questionable | full participation in practice,True
-2026-12-19T17:25:14+00:00,2026-12-19T17:01:18Z,TB,RT,Luke Goedeke,8454,Sleeper team+name fallback,1,AT RISK,0.45,active | questionable | limited participation in practice,True
-2026-12-19T17:25:14+00:00,2026-12-19T17:01:18Z,TEN,LT,Dan Moore Jr.,7714,Sleeper team+name fallback,1,HEALTHY,0.0,active | full participation in practice,True
-2026-12-19T17:25:14+00:00,2026-12-19T17:01:18Z,TEN,LG,Chandler Zavala,10953,Sleeper team+name fallback,1,AT RISK,0.45,active | questionable | full participation in practice,True
-2026-12-19T17:25:14+00:00,2026-12-19T17:01:18Z,TEN,C,Austin Schlottmann,5439,Sleeper team+name fallback,1,HEALTHY,0.0,active,True
-2026-12-19T17:25:14+00:00,2026-12-19T17:01:18Z,TEN,RG,Atonio Mafi,10987,Sleeper team+name fallback,1,HEALTHY,0.0,active,True
-2026-12-19T17:25:14+00:00,2026-12-19T17:01:18Z,TEN,RT,JC Latham,11672,Sleeper team+name fallback,1,AT RISK,0.45,questionable | active | questionable | full participation in practice,True
-2026-12-19T17:25:14+00:00,2026-12-19T17:01:18Z,WAS,LT,Brandon Coleman,11702,Sleeper team+name fallback,1,HEALTHY,0.0,active | full participation in practice,True
-2026-12-19T17:25:14+00:00,2026-12-19T17:01:18Z,WAS,LG,Chris Paul,8522,Sleeper team+name fallback,1,HEALTHY,0.0,active | full participation in practice,True
-2026-12-19T17:25:14+00:00,2026-12-19T17:01:18Z,WAS,C,Lucas Patrick,3888,Sleeper team+name fallback,1,HEALTHY,0.0,active | full participation in practice,True
-2026-12-19T17:25:14+00:00,2026-12-19T17:01:18Z,WAS,RG,Sam Cosmi,7652,Sleeper team+name fallback,1,AT RISK,0.45,questionable | active | questionable | limited participation in practice,True
-2026-12-19T17:25:14+00:00,2026-12-19T17:01:18Z,WAS,RT,Josh Conerly Jr.,12558,Sleeper team+name fallback,1,HEALTHY,0.0,active | full participation in practice,True
+2026-12-23T01:58:41+00:00,2026-12-22T17:01:11Z,ARI,LT,Josh Fryar,12798,Sleeper team+name fallback,1,HEALTHY,0.0,active,True
+2026-12-23T01:58:41+00:00,2026-12-22T17:01:11Z,ARI,LG,Isaac Seumalo,3248,Sleeper team+name fallback,1,AT RISK,0.45,questionable | active | full participation in practice,True
+2026-12-23T01:58:41+00:00,2026-12-22T17:01:11Z,ARI,C,Jon Gaines II,10946,Sleeper team+name fallback,1,HEALTHY,0.0,active | full participation in practice,True
+2026-12-23T01:58:41+00:00,2026-12-22T17:01:11Z,ARI,RG,Isaiah Adams,11718,Sleeper team+name fallback,1,AT RISK,0.45,active | questionable | limited participation in practice,True
+2026-12-23T01:58:41+00:00,2026-12-22T17:01:11Z,ARI,RT,Elijah Wilkinson,4592,Sleeper team+name fallback,1,HEALTHY,0.0,active | full participation in practice,True
+2026-12-23T01:58:41+00:00,2026-12-22T17:01:11Z,ATL,LT,Jake Matthews,2172,Sleeper team+name fallback,1,LIMITED,0.25,active | limited participation in practice,True
+2026-12-23T01:58:41+00:00,2026-12-22T17:01:11Z,ATL,LG,Matthew Bergeron,10910,Sleeper team+name fallback,1,HEALTHY,0.0,active | full participation in practice,True
+2026-12-23T01:58:41+00:00,2026-12-22T17:01:11Z,ATL,C,Corey Levin,4282,Sleeper team+name fallback,1,HEALTHY,0.0,active,True
+2026-12-23T01:58:41+00:00,2026-12-22T17:01:11Z,ATL,RG,Chris Lindstrom,5895,Sleeper team+name fallback,1,AT RISK,0.45,active | did not participate in practice,True
+2026-12-23T01:58:41+00:00,2026-12-22T17:01:11Z,ATL,RT,Jawaan Taylor,6121,Sleeper team+name fallback,1,HEALTHY,0.0,active | full participation in practice,True
+2026-12-23T01:58:41+00:00,2026-12-22T17:01:11Z,BAL,LT,Ronnie Stanley,3162,Sleeper team+name fallback,1,AT RISK,0.45,active | did not participate in practice,True
+2026-12-23T01:58:41+00:00,2026-12-22T17:01:11Z,BAL,LG,John Simpson,6875,Sleeper team+name fallback,1,HEALTHY,0.0,active | full participation in practice,True
+2026-12-23T01:58:41+00:00,2026-12-22T17:01:11Z,BAL,C,Cam Jurgens,8453,Sleeper team+name fallback,1,HEALTHY,0.0,active | full participation in practice,True
+2026-12-23T01:58:41+00:00,2026-12-22T17:01:11Z,BAL,RG,Olaivavega Ioane,,,1,UNMAPPED,0.0,listed starter; Sleeper metadata not mapped,True
+2026-12-23T01:58:41+00:00,2026-12-22T17:01:11Z,BAL,RT,Roger Rosengarten,11696,Sleeper team+name fallback,1,AT RISK,0.45,questionable | active | full participation in practice,True
+2026-12-23T01:58:41+00:00,2026-12-22T17:01:11Z,BUF,LT,Dion Dawkins,4102,Sleeper team+name fallback,1,HEALTHY,0.0,active | full participation in practice,True
+2026-12-23T01:58:41+00:00,2026-12-22T17:01:11Z,BUF,LG,Alec Anderson,8774,Sleeper team+name fallback,1,HEALTHY,0.0,active | full participation in practice,True
+2026-12-23T01:58:41+00:00,2026-12-22T17:01:11Z,BUF,C,Connor McGovern,5913,Sleeper team+name fallback,1,HEALTHY,0.0,active | full participation in practice,True
+2026-12-23T01:58:41+00:00,2026-12-22T17:01:11Z,BUF,RG,O'Cyrus Torrence,10895,Sleeper team+name fallback,1,HEALTHY,0.0,active | full participation in practice,True
+2026-12-23T01:58:41+00:00,2026-12-22T17:01:11Z,BUF,RT,Spencer Brown,7691,Sleeper team+name fallback,1,HEALTHY,0.0,active | full participation in practice,True
+2026-12-23T01:58:41+00:00,2026-12-22T17:01:11Z,CAR,LT,Rasheed Walker,8511,Sleeper team+name fallback,1,AT RISK,0.45,active | questionable | limited participation in practice,True
+2026-12-23T01:58:41+00:00,2026-12-22T17:01:11Z,CAR,LG,Robert Hunt,7041,Sleeper team+name fallback,1,HEALTHY,0.0,active | full participation in practice,True
+2026-12-23T01:58:41+00:00,2026-12-22T17:01:11Z,CAR,C,Luke Fortner,8462,Sleeper team+name fallback,1,HEALTHY,0.0,active,True
+2026-12-23T01:58:41+00:00,2026-12-22T17:01:11Z,CAR,RG,Damien Lewis,7003,Sleeper team+name fallback,1,AT RISK,0.45,active | questionable | limited participation in practice,True
+2026-12-23T01:58:41+00:00,2026-12-22T17:01:11Z,CAR,RT,Monroe Freeling,13444,Sleeper team+name fallback,1,AT RISK,0.45,active | questionable | limited participation in practice,True
+2026-12-23T01:58:41+00:00,2026-12-22T17:01:11Z,CHI,LT,Theo Benedet,12208,Sleeper team+name fallback,1,HEALTHY,0.0,active | full participation in practice,True
+2026-12-23T01:58:41+00:00,2026-12-22T17:01:11Z,CHI,LG,Joe Thuney,3247,Sleeper team+name fallback,1,HEALTHY,0.0,active | full participation in practice,True
+2026-12-23T01:58:41+00:00,2026-12-22T17:01:11Z,CHI,C,Garrett Bradbury,5855,Sleeper team+name fallback,1,HEALTHY,0.0,active | full participation in practice,True
+2026-12-23T01:58:41+00:00,2026-12-22T17:01:11Z,CHI,RG,Jonah Jackson,6952,Sleeper team+name fallback,1,AT RISK,0.45,questionable | active | full participation in practice,True
+2026-12-23T01:58:41+00:00,2026-12-22T17:01:11Z,CHI,RT,Darnell Wright,10887,Sleeper team+name fallback,1,AT RISK,0.45,active | questionable | did not participate in practice,True
+2026-12-23T01:58:41+00:00,2026-12-22T17:01:11Z,CIN,LT,Orlando Brown Jr.,4948,Sleeper team+name fallback,1,HEALTHY,0.0,active,True
+2026-12-23T01:58:41+00:00,2026-12-22T17:01:11Z,CIN,LG,Dylan Fairchild,12627,Sleeper team+name fallback,1,AT RISK,0.45,active | questionable | full participation in practice,True
+2026-12-23T01:58:41+00:00,2026-12-22T17:01:11Z,CIN,C,Ted Karras,3376,Sleeper team+name fallback,1,HEALTHY,0.0,active,True
+2026-12-23T01:58:41+00:00,2026-12-22T17:01:11Z,CIN,RG,Dalton Risner,5867,Sleeper team+name fallback,1,HEALTHY,0.0,active | full participation in practice,True
+2026-12-23T01:58:41+00:00,2026-12-22T17:01:11Z,CIN,RT,Amarius Mims,11666,Sleeper team+name fallback,1,HEALTHY,0.0,active,True
+2026-12-23T01:58:41+00:00,2026-12-22T17:01:11Z,CLE,LT,Spencer Fano,13450,Sleeper team+name fallback,1,HEALTHY,0.0,active,True
+2026-12-23T01:58:41+00:00,2026-12-22T17:01:11Z,CLE,LG,Zion Johnson,8445,Sleeper team+name fallback,1,HEALTHY,0.0,active | full participation in practice,True
+2026-12-23T01:58:41+00:00,2026-12-22T17:01:11Z,CLE,C,Elgton Jenkins,5877,Sleeper team+name fallback,1,HEALTHY,0.0,active | full participation in practice,True
+2026-12-23T01:58:41+00:00,2026-12-22T17:01:11Z,CLE,RG,Austin Barber,13473,Sleeper team+name fallback,1,HEALTHY,0.0,active | full participation in practice,True
+2026-12-23T01:58:41+00:00,2026-12-22T17:01:11Z,CLE,RT,Tytus Howard,5901,Sleeper team+name fallback,1,AT RISK,0.45,questionable | active | full participation in practice,True
+2026-12-23T01:58:41+00:00,2026-12-22T17:01:11Z,DAL,LT,Tyler Guyton,11657,Sleeper team+name fallback,1,HEALTHY,0.0,active | full participation in practice,True
+2026-12-23T01:58:41+00:00,2026-12-22T17:01:11Z,DAL,LG,Tyler Smith,8449,Sleeper team+name fallback,1,HEALTHY,0.0,active | full participation in practice,True
+2026-12-23T01:58:41+00:00,2026-12-22T17:01:11Z,DAL,C,Cooper Beebe,11719,Sleeper team+name fallback,1,HEALTHY,0.0,active,True
+2026-12-23T01:58:41+00:00,2026-12-22T17:01:11Z,DAL,RG,Tyler Booker,12599,Sleeper team+name fallback,1,HEALTHY,0.0,active | full participation in practice,True
+2026-12-23T01:58:41+00:00,2026-12-22T17:01:11Z,DAL,RT,Terence Steele,6899,Sleeper team+name fallback,1,HEALTHY,0.0,active,True
+2026-12-23T01:58:41+00:00,2026-12-22T17:01:11Z,DEN,LT,Garett Bolles,4053,Sleeper team+name fallback,1,AT RISK,0.45,active | did not participate in practice,True
+2026-12-23T01:58:41+00:00,2026-12-22T17:01:11Z,DEN,LG,Ben Powers,5910,Sleeper team+name fallback,1,HEALTHY,0.0,active | full participation in practice,True
+2026-12-23T01:58:41+00:00,2026-12-22T17:01:11Z,DEN,C,Luke Wattenberg,8474,Sleeper team+name fallback,1,HEALTHY,0.0,active | full participation in practice,True
+2026-12-23T01:58:41+00:00,2026-12-22T17:01:11Z,DEN,RG,Quinn Meinerz,7699,Sleeper team+name fallback,1,HEALTHY,0.0,active,True
+2026-12-23T01:58:41+00:00,2026-12-22T17:01:11Z,DEN,RT,Mike McGlinchey,4966,Sleeper team+name fallback,1,AT RISK,0.45,questionable | active,True
+2026-12-23T01:58:41+00:00,2026-12-22T17:01:11Z,DET,LT,Chris Hubbard,1407,Sleeper team+name fallback,1,HEALTHY,0.0,active,True
+2026-12-23T01:58:41+00:00,2026-12-22T17:01:11Z,DET,LG,Christian Mahogany,11788,Sleeper team+name fallback,1,HEALTHY,0.0,active | full participation in practice,True
+2026-12-23T01:58:41+00:00,2026-12-22T17:01:11Z,DET,C,Juice Scruggs,10893,Sleeper team+name fallback,1,HEALTHY,0.0,active | full participation in practice,True
+2026-12-23T01:58:41+00:00,2026-12-22T17:01:11Z,DET,RG,Tate Ratledge,12613,Sleeper team+name fallback,1,AT RISK,0.45,active | questionable | limited participation in practice,True
+2026-12-23T01:58:41+00:00,2026-12-22T17:01:11Z,DET,RT,Larry Borom,7838,Sleeper team+name fallback,1,HEALTHY,0.0,active,True
+2026-12-23T01:58:41+00:00,2026-12-22T17:01:11Z,GB,LT,Jordan Morgan,11660,Sleeper team+name fallback,1,HEALTHY,0.0,active | full participation in practice,True
+2026-12-23T01:58:41+00:00,2026-12-22T17:01:11Z,GB,LG,Laken Tomlinson,2333,Sleeper team+name fallback,1,HEALTHY,0.0,active,True
+2026-12-23T01:58:41+00:00,2026-12-22T17:01:11Z,GB,C,Sean Rhyan,8460,Sleeper team+name fallback,1,AT RISK,0.45,active | questionable | limited participation in practice,True
+2026-12-23T01:58:41+00:00,2026-12-22T17:01:11Z,GB,RG,Kevin Zeitler,1074,Sleeper team+name fallback,1,HEALTHY,0.0,active | full participation in practice,True
+2026-12-23T01:58:41+00:00,2026-12-22T17:01:11Z,GB,RT,Anthony Belton,12577,Sleeper team+name fallback,1,LIMITED,0.25,active | limited participation in practice,True
+2026-12-23T01:58:41+00:00,2026-12-22T17:01:11Z,HOU,LT,Aireontae Ersery,12600,Sleeper team+name fallback,1,AT RISK,0.45,active | questionable | full participation in practice,True
+2026-12-23T01:58:41+00:00,2026-12-22T17:01:11Z,HOU,LG,Keylan Rutledge,13442,Sleeper team+name fallback,1,HEALTHY,0.0,active | full participation in practice,True
+2026-12-23T01:58:41+00:00,2026-12-22T17:01:11Z,HOU,C,Evan Brown,5610,Sleeper team+name fallback,1,HEALTHY,0.0,active,True
+2026-12-23T01:58:41+00:00,2026-12-22T17:01:11Z,HOU,RG,Ed Ingram,8452,Sleeper team+name fallback,1,UNAVAILABLE,1.0,out | active | out | did not participate in practice,True
+2026-12-23T01:58:41+00:00,2026-12-22T17:01:11Z,HOU,RT,Braden Smith,5060,Sleeper team+name fallback,1,HEALTHY,0.0,active | full participation in practice,True
+2026-12-23T01:58:41+00:00,2026-12-22T17:01:11Z,IND,LT,Bernhard Raimann,8459,Sleeper team+name fallback,1,HEALTHY,0.0,active | full participation in practice,True
+2026-12-23T01:58:41+00:00,2026-12-22T17:01:11Z,IND,LG,Jalen Farmer,13497,Sleeper team+name fallback,1,HEALTHY,0.0,active,True
+2026-12-23T01:58:41+00:00,2026-12-22T17:01:11Z,IND,C,Tanor Bortolini,11735,Sleeper team+name fallback,1,HEALTHY,0.0,active | full participation in practice,True
+2026-12-23T01:58:41+00:00,2026-12-22T17:01:11Z,IND,RG,Matt Goncalves,11709,Sleeper team+name fallback,1,HEALTHY,0.0,active | full participation in practice,True
+2026-12-23T01:58:41+00:00,2026-12-22T17:01:11Z,IND,RT,Jalen Travis,12642,Sleeper team+name fallback,1,HEALTHY,0.0,active | full participation in practice,True
+2026-12-23T01:58:41+00:00,2026-12-22T17:01:11Z,JAX,LT,Wyatt Milum,12633,Sleeper team+name fallback,1,HEALTHY,0.0,active | full participation in practice,True
+2026-12-23T01:58:41+00:00,2026-12-22T17:01:11Z,JAX,LG,Emmanuel Pregnon,13475,Sleeper team+name fallback,1,LIMITED,0.25,active | limited participation in practice,True
+2026-12-23T01:58:41+00:00,2026-12-22T17:01:11Z,JAX,C,Jonah Monheim,12744,Sleeper team+name fallback,1,LIMITED,0.25,active | limited participation in practice,True
+2026-12-23T01:58:41+00:00,2026-12-22T17:01:11Z,JAX,RG,Ezra Cleveland,6922,Sleeper team+name fallback,1,HEALTHY,0.0,active | full participation in practice,True
+2026-12-23T01:58:41+00:00,2026-12-22T17:01:11Z,JAX,RT,Daniel Faalele,8469,Sleeper team+name fallback,1,AT RISK,0.45,questionable | active,True
+2026-12-23T01:58:41+00:00,2026-12-22T17:01:11Z,KC,LT,Jaylon Moore,7834,Sleeper team+name fallback,1,UNAVAILABLE,1.0,out | active | questionable | limited participation in practice,True
+2026-12-23T01:58:41+00:00,2026-12-22T17:01:11Z,KC,LG,Kingsley Suamataia,11681,Sleeper team+name fallback,1,HEALTHY,0.0,active,True
+2026-12-23T01:58:41+00:00,2026-12-22T17:01:11Z,KC,C,Creed Humphrey,7644,Sleeper team+name fallback,1,HEALTHY,0.0,active | full participation in practice,True
+2026-12-23T01:58:41+00:00,2026-12-22T17:01:11Z,KC,RG,Trey Smith,7777,Sleeper team+name fallback,1,HEALTHY,0.0,active | full participation in practice,True
+2026-12-23T01:58:41+00:00,2026-12-22T17:01:11Z,KC,RT,Joshua Ezeudu,8455,Sleeper team+name fallback,1,HEALTHY,0.0,active | full participation in practice,True
+2026-12-23T01:58:41+00:00,2026-12-22T17:01:11Z,LAC,LT,Joe Alt,11673,Sleeper team+name fallback,1,UNAVAILABLE,1.0,active | out | did not participate in practice,True
+2026-12-23T01:58:41+00:00,2026-12-22T17:01:11Z,LAC,LG,Logan Taylor,13535,Sleeper team+name fallback,1,HEALTHY,0.0,active | full participation in practice,True
+2026-12-23T01:58:41+00:00,2026-12-22T17:01:11Z,LAC,C,Jake Slaughter,13451,Sleeper team+name fallback,1,HEALTHY,0.0,active,True
+2026-12-23T01:58:41+00:00,2026-12-22T17:01:11Z,LAC,RG,Kayode Awosika,7947,Sleeper team+name fallback,1,AT RISK,0.45,active | questionable | full participation in practice,True
+2026-12-23T01:58:41+00:00,2026-12-22T17:01:11Z,LAC,RT,Trey Pipkins III,6213,Sleeper team+name fallback,1,AT RISK,0.45,active | questionable | full participation in practice,True
+2026-12-23T01:58:41+00:00,2026-12-22T17:01:11Z,LAR,LT,Alaric Jackson,7872,Sleeper team+name fallback,1,AT RISK,0.45,active | did not participate in practice,True
+2026-12-23T01:58:41+00:00,2026-12-22T17:01:11Z,LAR,LG,Steve Avila,10912,Sleeper team+name fallback,1,HEALTHY,0.0,active | full participation in practice,True
+2026-12-23T01:58:41+00:00,2026-12-22T17:01:11Z,LAR,C,Coleman Shelton,5454,Sleeper team+name fallback,1,HEALTHY,0.0,active | full participation in practice,True
+2026-12-23T01:58:41+00:00,2026-12-22T17:01:11Z,LAR,RG,Kevin Dotson,7116,Sleeper team+name fallback,1,HEALTHY,0.0,active,True
+2026-12-23T01:58:41+00:00,2026-12-22T17:01:11Z,LAR,RT,David Quessenberry,1428,Sleeper team+name fallback,1,HEALTHY,0.0,active,True
+2026-12-23T01:58:41+00:00,2026-12-22T17:01:11Z,LV,LT,Kolton Miller,4986,Sleeper team+name fallback,1,HEALTHY,0.0,active | full participation in practice,True
+2026-12-23T01:58:41+00:00,2026-12-22T17:01:11Z,LV,LG,Spencer Burford,8465,Sleeper team+name fallback,1,HEALTHY,0.0,active | full participation in practice,True
+2026-12-23T01:58:41+00:00,2026-12-22T17:01:11Z,LV,C,Tyler Linderbaum,8450,Sleeper team+name fallback,1,HEALTHY,0.0,active,True
+2026-12-23T01:58:41+00:00,2026-12-22T17:01:11Z,LV,RG,Trey Zuhn III,13467,Sleeper team+name fallback,1,AT RISK,0.45,questionable | active | questionable | did not participate in practice,True
+2026-12-23T01:58:41+00:00,2026-12-22T17:01:11Z,LV,RT,DJ Glaze,11708,Sleeper team+name fallback,1,HEALTHY,0.0,active | full participation in practice,True
+2026-12-23T01:58:41+00:00,2026-12-22T17:01:11Z,MIA,LT,Patrick Paul,11680,Sleeper team+name fallback,1,HEALTHY,0.0,active,True
+2026-12-23T01:58:41+00:00,2026-12-22T17:01:11Z,MIA,LG,Kadyn Proctor,13448,Sleeper team+name fallback,1,HEALTHY,0.0,active | full participation in practice,True
+2026-12-23T01:58:41+00:00,2026-12-22T17:01:11Z,MIA,C,Aaron Brewer,7440,Sleeper team+name fallback,1,HEALTHY,0.0,active | full participation in practice,True
+2026-12-23T01:58:41+00:00,2026-12-22T17:01:11Z,MIA,RG,Jonah Savaiinaea,12598,Sleeper team+name fallback,1,AT RISK,0.45,questionable | active | full participation in practice,True
+2026-12-23T01:58:41+00:00,2026-12-22T17:01:11Z,MIA,RT,Austin Jackson,6821,Sleeper team+name fallback,1,HEALTHY,0.0,active | full participation in practice,True
+2026-12-23T01:58:41+00:00,2026-12-22T17:01:11Z,MIN,LT,Christian Darrisaw,7631,Sleeper team+name fallback,1,AT RISK,0.45,active | did not participate in practice,True
+2026-12-23T01:58:41+00:00,2026-12-22T17:01:11Z,MIN,LG,Joe Huber,12774,Sleeper team+name fallback,1,HEALTHY,0.0,active | full participation in practice,True
+2026-12-23T01:58:41+00:00,2026-12-22T17:01:11Z,MIN,C,Blake Brandel,7129,Sleeper team+name fallback,1,HEALTHY,0.0,active,True
+2026-12-23T01:58:41+00:00,2026-12-22T17:01:11Z,MIN,RG,Will Fries,7758,Sleeper team+name fallback,1,HEALTHY,0.0,active,True
+2026-12-23T01:58:41+00:00,2026-12-22T17:01:11Z,MIN,RT,Brian O'Neill,5047,Sleeper team+name fallback,1,AT RISK,0.45,active | did not participate in practice,True
+2026-12-23T01:58:41+00:00,2026-12-22T17:01:11Z,NE,LT,Will Campbell,12570,Sleeper team+name fallback,1,HEALTHY,0.0,active | full participation in practice,True
+2026-12-23T01:58:41+00:00,2026-12-22T17:01:11Z,NE,LG,Alijah Vera-Tucker,7638,Sleeper team+name fallback,1,AT RISK,0.45,active | questionable | limited participation in practice,True
+2026-12-23T01:58:41+00:00,2026-12-22T17:01:11Z,NE,C,Jared Wilson,12592,Sleeper team+name fallback,1,AT RISK,0.45,active | questionable | limited participation in practice,True
+2026-12-23T01:58:41+00:00,2026-12-22T17:01:11Z,NE,RG,Matt Pryor,5363,Sleeper team+name fallback,1,HEALTHY,0.0,active | full participation in practice,True
+2026-12-23T01:58:41+00:00,2026-12-22T17:01:11Z,NE,RT,Morgan Moses,2098,Sleeper team+name fallback,1,HEALTHY,0.0,active | full participation in practice,True
+2026-12-23T01:58:41+00:00,2026-12-22T17:01:11Z,NO,LT,Kelvin Banks Jr.,12569,Sleeper team+name fallback,1,HEALTHY,0.0,active | full participation in practice,True
+2026-12-23T01:58:41+00:00,2026-12-22T17:01:11Z,NO,LG,David Edwards,5904,Sleeper team+name fallback,1,HEALTHY,0.0,active | full participation in practice,True
+2026-12-23T01:58:41+00:00,2026-12-22T17:01:11Z,NO,C,Erik McCoy,5875,Sleeper team+name fallback,1,HEALTHY,0.0,active | full participation in practice,True
+2026-12-23T01:58:41+00:00,2026-12-22T17:01:11Z,NO,RG,Cesar Ruiz,6816,Sleeper team+name fallback,1,HEALTHY,0.0,active | full participation in practice,True
+2026-12-23T01:58:41+00:00,2026-12-22T17:01:11Z,NO,RT,Taliese Fuaga,11670,Sleeper team+name fallback,1,HEALTHY,0.0,active | full participation in practice,True
+2026-12-23T01:58:41+00:00,2026-12-22T17:01:11Z,NYG,LT,Andrew Thomas,6810,Sleeper team+name fallback,1,HEALTHY,0.0,active | full participation in practice,True
+2026-12-23T01:58:41+00:00,2026-12-22T17:01:11Z,NYG,LG,Jon Runyan Jr.,6980,Sleeper team+name fallback,1,AT RISK,0.45,questionable | active,True
+2026-12-23T01:58:41+00:00,2026-12-22T17:01:11Z,NYG,C,John Michael Schmitz Jr.,10896,Sleeper team+name fallback,1,AT RISK,0.45,active | did not participate in practice,True
+2026-12-23T01:58:41+00:00,2026-12-22T17:01:11Z,NYG,RG,Francis Mauigoa,13449,Sleeper team+name fallback,1,UNAVAILABLE,1.0,out | active | out | did not participate in practice,True
+2026-12-23T01:58:41+00:00,2026-12-22T17:01:11Z,NYG,RT,Jermaine Eluemunor,4190,Sleeper team+name fallback,1,LIMITED,0.25,active | limited participation in practice,True
+2026-12-23T01:58:41+00:00,2026-12-22T17:01:11Z,NYJ,LT,Olu Fashanu,11671,Sleeper team+name fallback,1,HEALTHY,0.0,active,True
+2026-12-23T01:58:41+00:00,2026-12-22T17:01:11Z,NYJ,LG,Dylan Parham,8458,Sleeper team+name fallback,1,AT RISK,0.45,questionable | active | full participation in practice,True
+2026-12-23T01:58:41+00:00,2026-12-22T17:01:11Z,NYJ,C,Josh Myers,7645,Sleeper team+name fallback,1,HEALTHY,0.0,active,True
+2026-12-23T01:58:41+00:00,2026-12-22T17:01:11Z,NYJ,RG,Joe Tippmann,10907,Sleeper team+name fallback,1,HEALTHY,0.0,active,True
+2026-12-23T01:58:41+00:00,2026-12-22T17:01:11Z,NYJ,RT,Armand Membou,12572,Sleeper team+name fallback,1,HEALTHY,0.0,active,True
+2026-12-23T01:58:41+00:00,2026-12-22T17:01:11Z,PHI,LT,Jordan Mailata,5362,Sleeper team+name fallback,1,HEALTHY,0.0,active | full participation in practice,True
+2026-12-23T01:58:41+00:00,2026-12-22T17:01:11Z,PHI,LG,Landon Dickerson,7665,Sleeper team+name fallback,1,AT RISK,0.45,questionable | active | full participation in practice,True
+2026-12-23T01:58:41+00:00,2026-12-22T17:01:11Z,PHI,C,Willie Lampkin,13004,Sleeper team+name fallback,1,HEALTHY,0.0,active | full participation in practice,True
+2026-12-23T01:58:41+00:00,2026-12-22T17:01:11Z,PHI,RG,Tyler Steen,10920,Sleeper team+name fallback,1,HEALTHY,0.0,active | full participation in practice,True
+2026-12-23T01:58:41+00:00,2026-12-22T17:01:11Z,PHI,RT,Markel Bell,13465,Sleeper team+name fallback,1,HEALTHY,0.0,active | full participation in practice,True
+2026-12-23T01:58:41+00:00,2026-12-22T17:01:11Z,PIT,LT,Troy Fautanu,11664,Sleeper team+name fallback,1,AT RISK,0.45,active | questionable | full participation in practice,True
+2026-12-23T01:58:41+00:00,2026-12-22T17:01:11Z,PIT,LG,Spencer Anderson,11028,Sleeper team+name fallback,1,HEALTHY,0.0,active,True
+2026-12-23T01:58:41+00:00,2026-12-22T17:01:11Z,PIT,C,Zach Frazier,11690,Sleeper team+name fallback,1,HEALTHY,0.0,active | full participation in practice,True
+2026-12-23T01:58:41+00:00,2026-12-22T17:01:11Z,PIT,RG,Brock Hoffman,8790,Sleeper team+name fallback,1,HEALTHY,0.0,active,True
+2026-12-23T01:58:41+00:00,2026-12-22T17:01:11Z,PIT,RT,Max Iheanachor,13443,Sleeper team+name fallback,1,HEALTHY,0.0,active,True
+2026-12-23T01:58:41+00:00,2026-12-22T17:01:11Z,SEA,LT,Charles Cross,8446,Sleeper team+name fallback,1,HEALTHY,0.0,active | full participation in practice,True
+2026-12-23T01:58:41+00:00,2026-12-22T17:01:11Z,SEA,LG,Quenton Nelson,4970,Sleeper team+name fallback,1,AT RISK,0.45,questionable | active | limited participation in practice,True
+2026-12-23T01:58:41+00:00,2026-12-22T17:01:11Z,SEA,C,Jalen Sundell,12082,Sleeper team+name fallback,1,HEALTHY,0.0,active,True
+2026-12-23T01:58:41+00:00,2026-12-22T17:01:11Z,SEA,RG,Grey Zabel,12563,Sleeper team+name fallback,1,HEALTHY,0.0,active | full participation in practice,True
+2026-12-23T01:58:41+00:00,2026-12-22T17:01:11Z,SEA,RT,Abraham Lucas,8457,Sleeper team+name fallback,1,HEALTHY,0.0,active | full participation in practice,True
+2026-12-23T01:58:41+00:00,2026-12-22T17:01:11Z,SF,LT,Trent Williams,734,Sleeper team+name fallback,1,HEALTHY,0.0,active | full participation in practice,True
+2026-12-23T01:58:41+00:00,2026-12-22T17:01:11Z,SF,LG,Connor Colby,12742,Sleeper team+name fallback,1,HEALTHY,0.0,active,True
+2026-12-23T01:58:41+00:00,2026-12-22T17:01:11Z,SF,C,Jake Brendel,3439,Sleeper team+name fallback,1,HEALTHY,0.0,active,True
+2026-12-23T01:58:41+00:00,2026-12-22T17:01:11Z,SF,RG,Dominick Puni,11723,Sleeper team+name fallback,1,AT RISK,0.45,active | questionable | limited participation in practice,True
+2026-12-23T01:58:41+00:00,2026-12-22T17:01:11Z,SF,RT,Vederian Lowe,8482,Sleeper team+name fallback,1,HEALTHY,0.0,active,True
+2026-12-23T01:58:41+00:00,2026-12-22T17:01:11Z,TB,LT,Tristan Wirfs,6793,Sleeper team+name fallback,1,AT RISK,0.45,questionable | active | full participation in practice,True
+2026-12-23T01:58:41+00:00,2026-12-22T17:01:11Z,TB,LG,Ben Bredeson,6934,Sleeper team+name fallback,1,HEALTHY,0.0,active,True
+2026-12-23T01:58:41+00:00,2026-12-22T17:01:11Z,TB,C,Graham Barton,11659,Sleeper team+name fallback,1,HEALTHY,0.0,active,True
+2026-12-23T01:58:41+00:00,2026-12-22T17:01:11Z,TB,RG,Cody Mauch,10902,Sleeper team+name fallback,1,AT RISK,0.45,active | questionable | full participation in practice,True
+2026-12-23T01:58:41+00:00,2026-12-22T17:01:11Z,TB,RT,Luke Goedeke,8454,Sleeper team+name fallback,1,AT RISK,0.45,active | questionable | limited participation in practice,True
+2026-12-23T01:58:41+00:00,2026-12-22T17:01:11Z,TEN,LT,Dan Moore Jr.,7714,Sleeper team+name fallback,1,HEALTHY,0.0,active | full participation in practice,True
+2026-12-23T01:58:41+00:00,2026-12-22T17:01:11Z,TEN,LG,Peter Skoronski,10886,Sleeper team+name fallback,1,AT RISK,0.45,active | questionable | full participation in practice,True
+2026-12-23T01:58:41+00:00,2026-12-22T17:01:11Z,TEN,C,Austin Schlottmann,5439,Sleeper team+name fallback,1,HEALTHY,0.0,active,True
+2026-12-23T01:58:41+00:00,2026-12-22T17:01:11Z,TEN,RG,Atonio Mafi,10987,Sleeper team+name fallback,1,HEALTHY,0.0,active,True
+2026-12-23T01:58:41+00:00,2026-12-22T17:01:11Z,TEN,RT,JC Latham,11672,Sleeper team+name fallback,1,AT RISK,0.45,active | questionable | full participation in practice,True
+2026-12-23T01:58:41+00:00,2026-12-22T17:01:11Z,WAS,LT,Brandon Coleman,11702,Sleeper team+name fallback,1,HEALTHY,0.0,active | full participation in practice,True
+2026-12-23T01:58:41+00:00,2026-12-22T17:01:11Z,WAS,LG,Chris Paul,8522,Sleeper team+name fallback,1,HEALTHY,0.0,active | full participation in practice,True
+2026-12-23T01:58:41+00:00,2026-12-22T17:01:11Z,WAS,C,Lucas Patrick,3888,Sleeper team+name fallback,1,HEALTHY,0.0,active | full participation in practice,True
+2026-12-23T01:58:41+00:00,2026-12-22T17:01:11Z,WAS,RG,Sam Cosmi,7652,Sleeper team+name fallback,1,AT RISK,0.45,questionable | active | questionable | limited participation in practice,True
+2026-12-23T01:58:41+00:00,2026-12-22T17:01:11Z,WAS,RT,Josh Conerly Jr.,12558,Sleeper team+name fallback,1,HEALTHY,0.0,active | full participation in practice,True

@@ -1,15 +1,15 @@
-# Projection Comparison — Week 15
+# Projection Comparison — Week 16
 
 Our model = Sleeper raw-stat baseline re-scored through the exact league rules, then adjusted by the War Room layers.
 Sleeper = Sleeper raw projected stat lines scored through the same league settings for an apples-to-apples baseline.
 
 | League | Team | Our model | Sleeper | Delta | Coverage |
 |---|---|---:|---:|---:|---:|
-| League Is Rigged V2 | Third Reich & Long | 197.64 | 184.95 | +12.69 | 100.0% |
-| Dynasty V2 | Route 66ers | 150.78 | 137.14* | — | 88.9% |
-| One League to Rule Them All | Nazgûl Nation | 158.32 | 145.91 | +12.41 | 100.0% |
-| Surviving the Chamber | Third Reich & Long | 0.00 | 0.00* | — | 0.0% |
-| Big Tiger Takeover | Third Reich & Long | 166.89 | 154.83 | +12.06 | 100.0% |
+| League Is Rigged V2 | Third Reich & Long | 159.43 | 164.05 | -4.62 | 100.0% |
+| Dynasty V2 | Route 66ers | 129.76 | 131.02* | — | 88.9% |
+| One League to Rule Them All | Nazgûl Nation | 155.57 | 145.32 | +10.25 | 100.0% |
+| Surviving the Chamber | Third Reich & Long | 0.00 | 149.00* | — | 88.9% |
+| Big Tiger Takeover | Third Reich & Long | 147.51 | 133.46* | — | 90.0% |
 
 *Partial means Sleeper did not provide a usable weekly stat line for every starter; the total is not a full team comparison.
 
@@ -17,8 +17,8 @@ Sleeper = Sleeper raw projected stat lines scored through the same league settin
 
 | League | League context | IDP | Usage | OL | Weather | Injury ripple | Returns |
 |---|---:|---:|---:|---:|---:|---:|---:|
-| League Is Rigged V2 | +4.60 | -1.98 | +6.48 | -1.15 | +0.00 | +1.85 | +0.00 |
-| Dynasty V2 | +3.50 | +0.00 | +11.16 | -1.18 | -0.09 | +0.25 | +0.00 |
-| One League to Rule Them All | +4.20 | +0.00 | +9.33 | -1.34 | +0.00 | +0.22 | +0.00 |
+| League Is Rigged V2 | -10.00 | -8.90 | +6.50 | -1.36 | +0.00 | +2.25 | +0.00 |
+| Dynasty V2 | -9.40 | +0.00 | +8.73 | -1.39 | -0.35 | +1.13 | +0.00 |
+| One League to Rule Them All | +3.60 | +0.00 | +7.30 | -1.86 | +0.00 | +1.21 | +0.00 |
 | Surviving the Chamber | +0.00 | +0.00 | +0.00 | +0.00 | +0.00 | +0.00 | +0.00 |
-| Big Tiger Takeover | +5.30 | +0.00 | +6.90 | -1.60 | -0.09 | +1.55 | +0.00 |
+| Big Tiger Takeover | +4.80 | +0.00 | +9.33 | -1.90 | -0.63 | +2.45 | +0.00 |

@@ -1,33 +1,33 @@
 snapshot_utc,source_dt,team,ol_health_score,ol_grade,healthy_starters,at_risk_starters,unavailable_starters,pass_game_adjustment,run_game_adjustment,lt,lg,c,rg,rt,concerns,official_injury_report_available
-2026-12-19T17:25:14+00:00,2026-12-19T17:01:18Z,NE,55.0,DEGRADED,0,5,0,-1.04,-0.82,Will Campbell,Alijah Vera-Tucker,Jared Wilson,Matt Pryor,Morgan Moses,LT Will Campbell (AT RISK) | LG Alijah Vera-Tucker (AT RISK) | C Jared Wilson (AT RISK) | RG Matt Pryor (AT RISK) | RT Morgan Moses (AT RISK),True
-2026-12-19T17:25:14+00:00,2026-12-19T17:01:18Z,LAC,59.4,DEGRADED,2,2,1,-1.24,-0.55,Joe Alt,Logan Taylor,Jake Slaughter,Kayode Awosika,Trey Pipkins III,LT Joe Alt (UNAVAILABLE) | RG Kayode Awosika (AT RISK) | RT Trey Pipkins III (AT RISK),True
-2026-12-19T17:25:14+00:00,2026-12-19T17:01:18Z,CAR,71.7,DEGRADED,2,3,0,-0.81,-0.42,Rasheed Walker,Damien Lewis,Luke Fortner,Robert Hunt,Monroe Freeling,LT Rasheed Walker (AT RISK) | LG Damien Lewis (AT RISK) | RT Monroe Freeling (AT RISK),True
-2026-12-19T17:25:14+00:00,2026-12-19T17:01:18Z,HOU,80.0,MINOR CONCERN,3,2,0,-0.7,-0.22,Aireontae Ersery,Keylan Rutledge,Evan Brown,Febechi Nwaiwu,Trent Brown,LT Aireontae Ersery (AT RISK) | RT Trent Brown (AT RISK),True
-2026-12-19T17:25:14+00:00,2026-12-19T17:01:18Z,MIN,80.0,MINOR CONCERN,3,2,0,-0.7,-0.22,Christian Darrisaw,Joe Huber,Blake Brandel,Will Fries,Brian O'Neill,LT Christian Darrisaw (AT RISK) | RT Brian O'Neill (AT RISK),True
-2026-12-19T17:25:14+00:00,2026-12-19T17:01:18Z,TB,81.7,MINOR CONCERN,3,2,0,-0.46,-0.31,Tristan Wirfs,Ben Bredeson,Graham Barton,Cody Mauch,Luke Goedeke,RG Cody Mauch (AT RISK) | RT Luke Goedeke (AT RISK),True
-2026-12-19T17:25:14+00:00,2026-12-19T17:01:18Z,TEN,81.7,MINOR CONCERN,3,2,0,-0.46,-0.31,Dan Moore Jr.,Chandler Zavala,Austin Schlottmann,Atonio Mafi,JC Latham,LG Chandler Zavala (AT RISK) | RT JC Latham (AT RISK),True
-2026-12-19T17:25:14+00:00,2026-12-19T17:01:18Z,ATL,86.1,MINOR CONCERN,3,2,0,-0.31,-0.26,Jake Matthews,Matthew Bergeron,Corey Levin,Chris Lindstrom,Jawaan Taylor,LT Jake Matthews (LIMITED) | RG Chris Lindstrom (AT RISK),True
-2026-12-19T17:25:14+00:00,2026-12-19T17:01:18Z,GB,86.1,MINOR CONCERN,3,2,0,-0.31,-0.26,Jordan Morgan,Laken Tomlinson,Sean Rhyan,Kevin Zeitler,Anthony Belton,C Sean Rhyan (AT RISK) | RT Anthony Belton (LIMITED),True
-2026-12-19T17:25:14+00:00,2026-12-19T17:01:18Z,NYG,86.1,MINOR CONCERN,3,2,0,-0.31,-0.26,Andrew Thomas,Jon Runyan Jr.,John Michael Schmitz Jr.,Josh Sills,Jermaine Eluemunor,C John Michael Schmitz Jr. (AT RISK) | RT Jermaine Eluemunor (LIMITED),True
-2026-12-19T17:25:14+00:00,2026-12-19T17:01:18Z,BAL,90.0,HEALTHY,4,1,0,-0.35,-0.11,Ronnie Stanley,John Simpson,Cam Jurgens,Olaivavega Ioane,Roger Rosengarten,LT Ronnie Stanley (AT RISK),True
-2026-12-19T17:25:14+00:00,2026-12-19T17:01:18Z,CHI,90.0,HEALTHY,4,1,0,-0.35,-0.11,Theo Benedet,Joe Thuney,Garrett Bradbury,Jonah Jackson,Darnell Wright,RT Darnell Wright (AT RISK),True
-2026-12-19T17:25:14+00:00,2026-12-19T17:01:18Z,DEN,90.0,HEALTHY,4,1,0,-0.35,-0.11,Garett Bolles,Ben Powers,Luke Wattenberg,Quinn Meinerz,Mike McGlinchey,LT Garett Bolles (AT RISK),True
-2026-12-19T17:25:14+00:00,2026-12-19T17:01:18Z,KC,90.0,HEALTHY,4,1,0,-0.35,-0.11,Jaylon Moore,Kingsley Suamataia,Creed Humphrey,Trey Smith,Joshua Ezeudu,LT Jaylon Moore (AT RISK),True
-2026-12-19T17:25:14+00:00,2026-12-19T17:01:18Z,LAR,90.0,HEALTHY,4,1,0,-0.35,-0.11,Alaric Jackson,Steve Avila,Coleman Shelton,Kevin Dotson,David Quessenberry,LT Alaric Jackson (AT RISK),True
-2026-12-19T17:25:14+00:00,2026-12-19T17:01:18Z,PIT,90.0,HEALTHY,4,1,0,-0.35,-0.11,Troy Fautanu,Spencer Anderson,Zach Frazier,Brock Hoffman,Max Iheanachor,LT Troy Fautanu (AT RISK),True
-2026-12-19T17:25:14+00:00,2026-12-19T17:01:18Z,JAX,90.7,HEALTHY,3,2,0,-0.12,-0.23,Cole Van Lanen,Emmanuel Pregnon,Jonah Monheim,Ezra Cleveland,Daniel Faalele,LG Emmanuel Pregnon (LIMITED) | C Jonah Monheim (LIMITED),True
-2026-12-19T17:25:14+00:00,2026-12-19T17:01:18Z,ARI,91.7,HEALTHY,4,1,0,-0.11,-0.2,Josh Fryar,Isaac Seumalo,Hjalte Froholdt,Isaiah Adams,Jayden Williams,RG Isaiah Adams (AT RISK),True
-2026-12-19T17:25:14+00:00,2026-12-19T17:01:18Z,CIN,91.7,HEALTHY,4,1,0,-0.11,-0.2,Orlando Brown Jr.,Dylan Fairchild,Ted Karras,Dalton Risner,Amarius Mims,LG Dylan Fairchild (AT RISK),True
-2026-12-19T17:25:14+00:00,2026-12-19T17:01:18Z,DET,91.7,HEALTHY,4,1,0,-0.11,-0.2,Larry Borom,Christian Mahogany,Juice Scruggs,Tate Ratledge,Chris Hubbard,RG Tate Ratledge (AT RISK),True
-2026-12-19T17:25:14+00:00,2026-12-19T17:01:18Z,LV,91.7,HEALTHY,4,1,0,-0.11,-0.2,Kolton Miller,Spencer Burford,Tyler Linderbaum,Trey Zuhn III,DJ Glaze,RG Trey Zuhn III (AT RISK),True
-2026-12-19T17:25:14+00:00,2026-12-19T17:01:18Z,PHI,91.7,HEALTHY,4,1,0,-0.11,-0.2,Jordan Mailata,Landon Dickerson,Drew Kendall,Tyler Steen,Markel Bell,C Drew Kendall (AT RISK),True
-2026-12-19T17:25:14+00:00,2026-12-19T17:01:18Z,SF,91.7,HEALTHY,4,1,0,-0.11,-0.2,Trent Williams,Connor Colby,Jake Brendel,Dominick Puni,Vederian Lowe,RG Dominick Puni (AT RISK),True
-2026-12-19T17:25:14+00:00,2026-12-19T17:01:18Z,WAS,91.7,HEALTHY,4,1,0,-0.11,-0.2,Brandon Coleman,Chris Paul,Lucas Patrick,Sam Cosmi,Josh Conerly Jr.,RG Sam Cosmi (AT RISK),True
-2026-12-19T17:25:14+00:00,2026-12-19T17:01:18Z,SEA,95.4,HEALTHY,4,1,0,-0.06,-0.11,Charles Cross,Quenton Nelson,Jalen Sundell,Grey Zabel,Abraham Lucas,LG Quenton Nelson (LIMITED),True
-2026-12-19T17:25:14+00:00,2026-12-19T17:01:18Z,BUF,100.0,HEALTHY,5,0,0,-0.0,-0.0,Dion Dawkins,Alec Anderson,Connor McGovern,O'Cyrus Torrence,Spencer Brown,none,True
-2026-12-19T17:25:14+00:00,2026-12-19T17:01:18Z,CLE,100.0,HEALTHY,5,0,0,-0.0,-0.0,Spencer Fano,Zion Johnson,Elgton Jenkins,Austin Barber,Tytus Howard,none,True
-2026-12-19T17:25:14+00:00,2026-12-19T17:01:18Z,DAL,100.0,HEALTHY,5,0,0,-0.0,-0.0,Tyler Guyton,Tyler Smith,Cooper Beebe,Tyler Booker,Terence Steele,none,True
-2026-12-19T17:25:14+00:00,2026-12-19T17:01:18Z,IND,100.0,HEALTHY,5,0,0,-0.0,-0.0,Bernhard Raimann,Jalen Farmer,Tanor Bortolini,Matt Goncalves,Jalen Travis,none,True
-2026-12-19T17:25:14+00:00,2026-12-19T17:01:18Z,MIA,100.0,HEALTHY,5,0,0,-0.0,-0.0,Patrick Paul,Kadyn Proctor,Aaron Brewer,Jonah Savaiinaea,Austin Jackson,none,True
-2026-12-19T17:25:14+00:00,2026-12-19T17:01:18Z,NO,100.0,HEALTHY,5,0,0,-0.0,-0.0,Kelvin Banks Jr.,David Edwards,Erik McCoy,Cesar Ruiz,Taliese Fuaga,none,True
-2026-12-19T17:25:14+00:00,2026-12-19T17:01:18Z,NYJ,100.0,HEALTHY,5,0,0,-0.0,-0.0,Olu Fashanu,Dylan Parham,Josh Myers,Joe Tippmann,Armand Membou,none,True
+2026-12-23T01:58:41+00:00,2026-12-22T17:01:11Z,NYG,59.3,DEGRADED,1,3,1,-0.67,-0.92,Andrew Thomas,Jon Runyan Jr.,John Michael Schmitz Jr.,Francis Mauigoa,Jermaine Eluemunor,LG Jon Runyan Jr. (AT RISK) | C John Michael Schmitz Jr. (AT RISK) | RG Francis Mauigoa (UNAVAILABLE) | RT Jermaine Eluemunor (LIMITED),True
+2026-12-23T01:58:41+00:00,2026-12-22T17:01:11Z,LAC,59.4,DEGRADED,2,2,1,-1.24,-0.55,Joe Alt,Logan Taylor,Jake Slaughter,Kayode Awosika,Trey Pipkins III,LT Joe Alt (UNAVAILABLE) | RG Kayode Awosika (AT RISK) | RT Trey Pipkins III (AT RISK),True
+2026-12-23T01:58:41+00:00,2026-12-22T17:01:11Z,HOU,71.5,DEGRADED,3,1,1,-0.6,-0.56,Aireontae Ersery,Keylan Rutledge,Evan Brown,Ed Ingram,Braden Smith,LT Aireontae Ersery (AT RISK) | RG Ed Ingram (UNAVAILABLE),True
+2026-12-23T01:58:41+00:00,2026-12-22T17:01:11Z,CAR,71.7,DEGRADED,2,3,0,-0.81,-0.42,Rasheed Walker,Robert Hunt,Luke Fortner,Damien Lewis,Monroe Freeling,LT Rasheed Walker (AT RISK) | RG Damien Lewis (AT RISK) | RT Monroe Freeling (AT RISK),True
+2026-12-23T01:58:41+00:00,2026-12-22T17:01:11Z,TB,71.7,DEGRADED,2,3,0,-0.81,-0.42,Tristan Wirfs,Ben Bredeson,Graham Barton,Cody Mauch,Luke Goedeke,LT Tristan Wirfs (AT RISK) | RG Cody Mauch (AT RISK) | RT Luke Goedeke (AT RISK),True
+2026-12-23T01:58:41+00:00,2026-12-22T17:01:11Z,KC,77.8,MINOR CONCERN,4,0,1,-0.78,-0.24,Jaylon Moore,Kingsley Suamataia,Creed Humphrey,Trey Smith,Joshua Ezeudu,LT Jaylon Moore (UNAVAILABLE),True
+2026-12-23T01:58:41+00:00,2026-12-22T17:01:11Z,BAL,80.0,MINOR CONCERN,3,2,0,-0.7,-0.22,Ronnie Stanley,John Simpson,Cam Jurgens,Olaivavega Ioane,Roger Rosengarten,LT Ronnie Stanley (AT RISK) | RT Roger Rosengarten (AT RISK),True
+2026-12-23T01:58:41+00:00,2026-12-22T17:01:11Z,DEN,80.0,MINOR CONCERN,3,2,0,-0.7,-0.22,Garett Bolles,Ben Powers,Luke Wattenberg,Quinn Meinerz,Mike McGlinchey,LT Garett Bolles (AT RISK) | RT Mike McGlinchey (AT RISK),True
+2026-12-23T01:58:41+00:00,2026-12-22T17:01:11Z,MIN,80.0,MINOR CONCERN,3,2,0,-0.7,-0.22,Christian Darrisaw,Joe Huber,Blake Brandel,Will Fries,Brian O'Neill,LT Christian Darrisaw (AT RISK) | RT Brian O'Neill (AT RISK),True
+2026-12-23T01:58:41+00:00,2026-12-22T17:01:11Z,JAX,80.7,MINOR CONCERN,2,3,0,-0.48,-0.33,Wyatt Milum,Emmanuel Pregnon,Jonah Monheim,Ezra Cleveland,Daniel Faalele,LG Emmanuel Pregnon (LIMITED) | C Jonah Monheim (LIMITED) | RT Daniel Faalele (AT RISK),True
+2026-12-23T01:58:41+00:00,2026-12-22T17:01:11Z,CHI,81.7,MINOR CONCERN,3,2,0,-0.46,-0.31,Theo Benedet,Joe Thuney,Garrett Bradbury,Jonah Jackson,Darnell Wright,RG Jonah Jackson (AT RISK) | RT Darnell Wright (AT RISK),True
+2026-12-23T01:58:41+00:00,2026-12-22T17:01:11Z,TEN,81.7,MINOR CONCERN,3,2,0,-0.46,-0.31,Dan Moore Jr.,Peter Skoronski,Austin Schlottmann,Atonio Mafi,JC Latham,LG Peter Skoronski (AT RISK) | RT JC Latham (AT RISK),True
+2026-12-23T01:58:41+00:00,2026-12-22T17:01:11Z,ARI,83.3,MINOR CONCERN,3,2,0,-0.23,-0.41,Josh Fryar,Isaac Seumalo,Jon Gaines II,Isaiah Adams,Elijah Wilkinson,LG Isaac Seumalo (AT RISK) | RG Isaiah Adams (AT RISK),True
+2026-12-23T01:58:41+00:00,2026-12-22T17:01:11Z,NE,83.3,MINOR CONCERN,3,2,0,-0.23,-0.41,Will Campbell,Alijah Vera-Tucker,Jared Wilson,Matt Pryor,Morgan Moses,LG Alijah Vera-Tucker (AT RISK) | C Jared Wilson (AT RISK),True
+2026-12-23T01:58:41+00:00,2026-12-22T17:01:11Z,ATL,86.1,MINOR CONCERN,3,2,0,-0.31,-0.26,Jake Matthews,Matthew Bergeron,Corey Levin,Chris Lindstrom,Jawaan Taylor,LT Jake Matthews (LIMITED) | RG Chris Lindstrom (AT RISK),True
+2026-12-23T01:58:41+00:00,2026-12-22T17:01:11Z,GB,86.1,MINOR CONCERN,3,2,0,-0.31,-0.26,Jordan Morgan,Laken Tomlinson,Sean Rhyan,Kevin Zeitler,Anthony Belton,C Sean Rhyan (AT RISK) | RT Anthony Belton (LIMITED),True
+2026-12-23T01:58:41+00:00,2026-12-22T17:01:11Z,CLE,90.0,HEALTHY,4,1,0,-0.35,-0.11,Spencer Fano,Zion Johnson,Elgton Jenkins,Austin Barber,Tytus Howard,RT Tytus Howard (AT RISK),True
+2026-12-23T01:58:41+00:00,2026-12-22T17:01:11Z,LAR,90.0,HEALTHY,4,1,0,-0.35,-0.11,Alaric Jackson,Steve Avila,Coleman Shelton,Kevin Dotson,David Quessenberry,LT Alaric Jackson (AT RISK),True
+2026-12-23T01:58:41+00:00,2026-12-22T17:01:11Z,PIT,90.0,HEALTHY,4,1,0,-0.35,-0.11,Troy Fautanu,Spencer Anderson,Zach Frazier,Brock Hoffman,Max Iheanachor,LT Troy Fautanu (AT RISK),True
+2026-12-23T01:58:41+00:00,2026-12-22T17:01:11Z,CIN,91.7,HEALTHY,4,1,0,-0.11,-0.2,Orlando Brown Jr.,Dylan Fairchild,Ted Karras,Dalton Risner,Amarius Mims,LG Dylan Fairchild (AT RISK),True
+2026-12-23T01:58:41+00:00,2026-12-22T17:01:11Z,DET,91.7,HEALTHY,4,1,0,-0.11,-0.2,Chris Hubbard,Christian Mahogany,Juice Scruggs,Tate Ratledge,Larry Borom,RG Tate Ratledge (AT RISK),True
+2026-12-23T01:58:41+00:00,2026-12-22T17:01:11Z,LV,91.7,HEALTHY,4,1,0,-0.11,-0.2,Kolton Miller,Spencer Burford,Tyler Linderbaum,Trey Zuhn III,DJ Glaze,RG Trey Zuhn III (AT RISK),True
+2026-12-23T01:58:41+00:00,2026-12-22T17:01:11Z,MIA,91.7,HEALTHY,4,1,0,-0.11,-0.2,Patrick Paul,Kadyn Proctor,Aaron Brewer,Jonah Savaiinaea,Austin Jackson,RG Jonah Savaiinaea (AT RISK),True
+2026-12-23T01:58:41+00:00,2026-12-22T17:01:11Z,NYJ,91.7,HEALTHY,4,1,0,-0.11,-0.2,Olu Fashanu,Dylan Parham,Josh Myers,Joe Tippmann,Armand Membou,LG Dylan Parham (AT RISK),True
+2026-12-23T01:58:41+00:00,2026-12-22T17:01:11Z,PHI,91.7,HEALTHY,4,1,0,-0.11,-0.2,Jordan Mailata,Landon Dickerson,Willie Lampkin,Tyler Steen,Markel Bell,LG Landon Dickerson (AT RISK),True
+2026-12-23T01:58:41+00:00,2026-12-22T17:01:11Z,SEA,91.7,HEALTHY,4,1,0,-0.11,-0.2,Charles Cross,Quenton Nelson,Jalen Sundell,Grey Zabel,Abraham Lucas,LG Quenton Nelson (AT RISK),True
+2026-12-23T01:58:41+00:00,2026-12-22T17:01:11Z,SF,91.7,HEALTHY,4,1,0,-0.11,-0.2,Trent Williams,Connor Colby,Jake Brendel,Dominick Puni,Vederian Lowe,RG Dominick Puni (AT RISK),True
+2026-12-23T01:58:41+00:00,2026-12-22T17:01:11Z,WAS,91.7,HEALTHY,4,1,0,-0.11,-0.2,Brandon Coleman,Chris Paul,Lucas Patrick,Sam Cosmi,Josh Conerly Jr.,RG Sam Cosmi (AT RISK),True
+2026-12-23T01:58:41+00:00,2026-12-22T17:01:11Z,BUF,100.0,HEALTHY,5,0,0,-0.0,-0.0,Dion Dawkins,Alec Anderson,Connor McGovern,O'Cyrus Torrence,Spencer Brown,none,True
+2026-12-23T01:58:41+00:00,2026-12-22T17:01:11Z,DAL,100.0,HEALTHY,5,0,0,-0.0,-0.0,Tyler Guyton,Tyler Smith,Cooper Beebe,Tyler Booker,Terence Steele,none,True
+2026-12-23T01:58:41+00:00,2026-12-22T17:01:11Z,IND,100.0,HEALTHY,5,0,0,-0.0,-0.0,Bernhard Raimann,Jalen Farmer,Tanor Bortolini,Matt Goncalves,Jalen Travis,none,True
+2026-12-23T01:58:41+00:00,2026-12-22T17:01:11Z,NO,100.0,HEALTHY,5,0,0,-0.0,-0.0,Kelvin Banks Jr.,David Edwards,Erik McCoy,Cesar Ruiz,Taliese Fuaga,none,True
